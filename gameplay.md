@@ -1,6 +1,6 @@
 # The Last Lantern: Cách chơi
 
-> Trạng thái: **bản nháp chờ duyệt**.
+> Trạng thái: **đã duyệt**. Mở đầu và chương 1 đã có trong `index.html`.
 
 ## 1. Vòng chơi
 
@@ -61,7 +61,7 @@ Chiếc đèn 3D nằm giữa bàn, đổi ngay theo từng lựa chọn. Kéo c
 | Bước | Lựa chọn | Thao tác |
 |---|---|---|
 | **Khung** | Tròn · Củ tỏi · Kim cương · Ông sao | Chọn khung, 12 nan tre bung ra như chiếc ô (riêng ông sao ghép từ các thanh tre) |
-| **Lụa** | Đỏ son · Vàng sợi mì · Xanh nước sông · Hồng sen · Trắng ngà · Chàm | Chọn lụa, kéo ngang để căng quanh khung |
+| **Lụa** | Vermilion · Marigold · Teal · Lotus pink · Ivory · Indigo | Chọn lụa, kéo ngang để căng quanh khung |
 | **Lời ước** | 4 câu, riêng cho từng khách | Chọn câu, chữ hiện dần trên dải giấy |
 | **Thắp đèn** | Xác nhận hoặc quay lại sửa | Giữ để châm lửa |
 
@@ -70,6 +70,8 @@ Chiếc đèn 3D nằm giữa bàn, đổi ngay theo từng lựa chọn. Kéo c
 - Mỗi phần đúng được 1 điểm, tối đa 3 điểm mỗi đèn.
 - Từ 2 điểm là **đèn thật lòng**, dưới 2 điểm là **đèn đẹp**.
 - Có 96 cách ghép mỗi đèn (4 × 6 × 4). Chọn bừa thì 12,5% ra đèn thật lòng.
+
+Tên lụa trong game là tên trung tính (*Teal*, *Marigold*) chứ không phải "xanh nước sông" hay "vàng sợi mì", để không lộ đáp án.
 
 **Phản hồi:** đèn thật lòng có ngọn lửa ấm hơn, nhạc thêm một bè và khách ngừng nói một nhịp. Không hiện chữ "đúng" hay "sai".
 
@@ -109,18 +111,19 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 
 ## 6. Lưu và tải
 
-- **Tự lưu** sau mỗi câu thoại, thêm **6 ô lưu tay** có tên cảnh, giờ trong truyện và ngày lưu.
+- **Tự lưu** sau mỗi câu thoại, thêm **6 ô lưu tay** có tên cảnh, giờ trong truyện và ngày lưu, và một ô lưu nhanh (F6, F9).
 - Lưu bằng `localStorage` của trình duyệt. Đã thử với file mở bằng `file://` trên Chromium: đóng trình duyệt mở lại vẫn còn. Edge và Firefox sẽ thử ở bước 5.
 - Nếu trình duyệt chặn lưu, game báo rõ và vẫn chơi được đến hết.
 - Mỗi bản lưu có số phiên bản và được kiểm tra trước khi tải. Bản lưu hỏng bị bỏ qua, không làm treo game.
 - Bản lưu ghi mã câu thoại thay vì nội dung chữ, nên đổi ngôn ngữ giữa chừng vẫn đúng chỗ.
 
-**Chơi lại:** sau khi xem một kết, menu mở phần *Chapters* để vào thẳng từng chương, giữ nguyên các đèn đã làm trước đó.
+**Chơi lại (làm ở bước 4):** sau khi xem một kết, menu mở phần *Chapters* để vào thẳng từng chương, giữ nguyên các đèn đã làm trước đó.
 
 ## 7. Ngôn ngữ
 
-- Bản gốc tiếng Anh. Tiếng Séc thêm sau khi chốt kịch bản.
-- Nút đổi ngôn ngữ ở menu chính và menu tạm dừng, đổi ngay không cần tải lại.
+- Bản gốc tiếng Anh. Tiếng Séc thêm sau khi chốt kịch bản. **Tiếng Việt bổ sung sau tiếng Séc**, bạn tự rà được.
+- Bản dịch là bảng tra theo câu tiếng Anh trong `index.html` (`TR`). Câu nào chưa dịch thì tự hiện tiếng Anh.
+- Nút đổi ngôn ngữ ở menu chính và menu tạm dừng, đổi ngay không cần tải lại. Nút chỉ hiện khi có từ hai ngôn ngữ.
 - Lần đầu mở, trình duyệt tiếng Séc hoặc Slovak sẽ được đề nghị bản tiếng Séc.
 - Tên riêng và từ Việt giữ nguyên dấu: Hội An, bà, cao lầu, Tết Trung Thu.
 - Màn About ghi rõ bản tiếng Séc do AI dịch. **Cần nhờ người bản ngữ rà lại trước khi nộp.**
@@ -139,12 +142,12 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 
 **About / Credits** gồm:
 
-- Tác giả: *[chờ bạn cho tên hiển thị]*
+- Tác giả: **Kingvua009** (tên thật chỉ ghi trong email đăng ký)
 - Dòng bắt buộc: *"Made for the Ren'Ai competition at Akicon 2027."* (sẽ sửa nếu ban tổ chức trả lời khác)
 - Công cụ: three.js r188 (giấy phép MIT, kèm nguyên văn), Web Audio API
 - Mã nền tảng đồ họa và âm thanh: của tác giả, phát triển từ dự án *Relaxing 3D Aquarium*
 - Hình và nhạc: tạo bằng code trong file, không dùng tài nguyên bên ngoài
-- Khai báo AI: *[chờ bạn chốt; thể lệ bắt buộc ghi rõ tên dịch vụ và mô hình]*
+- Khai báo AI: đúng một dòng, nằm ở `CREDIT.ai` trong `index.html`. Trước khi nộp cần thêm tên mô hình, vì thể lệ yêu cầu cả dịch vụ lẫn mô hình
 - Bản tiếng Séc: dịch bằng AI, tên người rà lại nếu có
 
 ## 10. Tiêu chí kiểm tra (bước 5)
@@ -155,3 +158,5 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mở bằng `file://` khi ngắt mạng: không có yêu cầu mạng nào, không có lỗi trong console.
 - Chơi trọn vẹn chỉ bằng chuột, rồi chỉ bằng bàn phím.
 - Đo thời lượng một lượt chơi: 25–30 phút.
+
+**Đã chạy cho mở đầu và chương 1:** 432 đường đi, câu nào cũng tới được; chơi trọn chỉ bằng chuột và chỉ bằng bàn phím; lưu, tải, tua, từ chối bản lưu hỏng; chơi trọn khi máy không có WebGL2; không có yêu cầu mạng, không có lỗi console. Tất cả trên Chromium.

@@ -1,6 +1,6 @@
 # The Last Lantern: Cốt truyện
 
-> Trạng thái: **bản nháp chờ duyệt**. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
+> Trạng thái: **đã duyệt**. Mở đầu và chương 1 đã có trong `index.html`. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
 
 ## 1. Tóm tắt
 
@@ -56,7 +56,7 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 
 ## 4. Dàn ý
 
-Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn.
+Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn. Mở đầu và chương 1 hiện dài 1.760–1.900 từ tùy nhánh.
 
 ### Mở đầu: "Closing Time" (17:45, khoảng 600 từ)
 
@@ -76,7 +76,7 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 Ông Tư đòi một chiếc đèn vàng thật to cho khách du lịch chụp ảnh. Càng nói, ông càng nhắc đến vợ. Hơn năm mươi năm trước, đèn của cô gái ấy rơi xuống sông, ông lặn xuống vớt rồi mang bộ khung ướt đến nhờ bà Lành bồi lại. Giờ bà Nhàn không nhớ ông là ai. Mỗi lần ông nói "tôi là chồng bà", bà khóc như vừa mất thứ gì. Tuần trước ông chỉ nói tên mình, và bà cười.
 
 > **ÔNG TƯ:** She asked if I had a boat.
-> **ÔNG TƯ:** Fifty years I've been answering the wrong question.
+> **ÔNG TƯ:** Two years, I've been answering the wrong question.
 
 | | Đáp án | Manh mối trong lời kể | Bẫy |
 |---|---|---|---|
@@ -86,7 +86,8 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 
 - **Đèn thật lòng:** từ cửa tiệm, Mai thấy bà Nhàn với tay về phía chiếc đèn. *"Whose is this?" "Yours. It fell in the water." "And who are you?" "Tư. I have a boat."*
 - **Đèn đẹp:** bà Nhàn khen đèn đẹp rồi nhìn đi chỗ khác. Ông Tư nói mai ông sẽ tự giới thiệu lại, giọng nhẹ hẳn.
-- **Trang sổ:** *"25 September 1988. H. One lantern, dumpling frame. Not collected."*
+- **"Đã trả" nghĩa là gì:** trận lụt năm 1999, ông chèo thuyền vào tận trong tiệm cứu bà Lành. Bà đứng trên cầu thang, nước ngang lưng, giơ một tá đèn cũ lên khỏi đầu và không chịu bỏ: *"Those are ordered."* Đó chính là những chiếc đèn của H.
+- **Trang sổ:** *"25 September 1988. H. One lantern. Dumpling frame. Paper. Pink, if I can get it. Paid. Not collected."* Khung bánh ú trên bàn vẫn còn tươi tre: có người mới làm hè này.
 
 *Văn hóa: hoa đăng trên sông Hoài, "lá lành đùm lá rách", vạch nước lụt.*
 
@@ -197,5 +198,6 @@ Trong mỗi kết, những vị khách đã nhận đèn thật lòng xuất hi�
 **Cần người rà lại**
 
 - Giờ phố cổ tắt điện đêm Trung Thu. Truyện để 19:00 theo một trang du lịch, chưa có nguồn chính thức.
+- Các năm lũ sơn trên tường tiệm: 1964, 1999, 2009, 2013, 2017, 2020. Mực nước cao thấp là minh họa.
 - Tuyến xe Hội An đi Sài Gòn lúc 5:40 là chi tiết hư cấu.
 - Nhà máy dệt để không tên, chỉ nói "northern Bohemia". Nhờ người Séc xem giọng của Věra và việc lao động nước ngoài bị cho nghỉ sớm khoảng năm 1990.

@@ -1,6 +1,6 @@
 # The Last Lantern: Hình ảnh
 
-> Trạng thái: **bản nháp chờ duyệt**.
+> Trạng thái: **đã duyệt**. Mở đầu và chương 1 đã có trong `index.html`.
 
 ## 1. Phong cách
 
@@ -22,13 +22,14 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 **Lấy từ file công nghệ của bạn:** cách bố trí ánh sáng theo tâm trạng (hoàng hôn, trăng) và hòa màu giữa hai trạng thái, chất liệu giấy phát sáng của chiếc đèn Zen, lửa chập chờn, hạt sáng instanced, các mức chất lượng tự chọn theo máy, màn chờ có thanh tiến độ. File gốc viết shader bằng TSL cho WebGPU, nên phần shader được viết lại bằng GLSL.
 
-**Kết quả bản thử** (một cảnh ven sông với đèn, trăng và mặt nước phản chiếu):
+**Số đo hiện tại** (mở đầu và chương 1):
 
 | | |
 |---|---|
-| Đóng gói | Một file HTML, 549 KB gồm cả three.js |
+| Đóng gói | Một file HTML, 728 KB gồm cả three.js |
+| Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 50 (ven sông, tính cả phản chiếu) |
 | Mở bằng `file://`, ngắt mạng | Chạy, không có yêu cầu mạng nào |
-| Tốc độ | Mới đo trên máy chủ không có GPU: 109 ms mỗi khung ở 1280×720. **Chưa đo trên máy Windows thật** |
+| Tốc độ | **Chưa đo trên máy Windows thật.** Lần đầu mở, game tự đo và hạ chất lượng nếu máy chậm |
 
 **Giấy phép:** three.js dùng MIT, được phát hành miễn phí, chỉ cần giữ nguyên dòng bản quyền. Dòng này nằm trong mã và trong màn About.
 
@@ -66,12 +67,12 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 ## 4. Nhân vật
 
-SVG nửa người, cao khoảng 80% màn hình. Mỗi người có một hình khối và một màu để nhận ra ngay.
+SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung thoại. Viền sáng và bóng của từng lớp giấy do bộ lọc SVG tự tạo. Mỗi người có một hình khối và một màu để nhận ra ngay.
 
 | Nhân vật | Hình khối | Trang phục, đạo cụ | Màu | Biểu cảm |
 |---|---|---|---|---|
-| **Mai** | Mảnh, tóc ngắn buộc vội | Áo khoác jean, tạp dề của bà quá khổ | Chàm, kem | Thường, cười, bối rối, buồn, xúc động |
-| **Ông Tư** | Vai rộng, lưng còng, nón lá sau lưng | Áo bà ba bạc màu, khăn vắt vai | Xanh sông | Hồ hởi, lảng tránh, lặng, cười thật |
+| **Mai** | Mảnh, tóc buộc vội, nơ đỏ | Áo khoác jean, tạp dề của bà quá khổ | Chàm, nâu đất | Thường, cười, bối rối, buồn, xúc động |
+| **Ông Tư** | Vai rộng, lưng còng, nón lá sau lưng | Áo bà ba bạc màu, khăn vắt vai | Xanh sông | Hồ hởi, lảng tránh, lặng, cười thật, rưng rưng |
 | **Vy** | Góc cạnh, hay nghiêng người | Áo thun quán mì, ba lô căng phồng | Vàng, đỏ | Láu lỉnh, nói dối, vỡ òa, nhẹ nhõm |
 | **Věra** | Khối thẳng như cánh cửa | Áo khoác xám cài kín, túi xách ôm trước ngực | Xám, **lót đỏ** | Nghiêm, ngạc nhiên, xấu hổ, ấm |
 | **Hạnh** | Giống Mai, chậm hơn | Khăn len, thước dây trên cổ | Hồng sen trầm | Khép, run, mở |
@@ -92,7 +93,7 @@ SVG nửa người, cao khoảng 80% màn hình. Mỗi người có một hình 
 | 5 | **Gác xép** | Cao trào | 38 chiếc đèn gấp trong bóng tối, bung và sáng dần theo năm |
 | 6 | **Cửa sổ Praha** | Kết 2 | Tuyết rơi, khung cửa sổ đầy đèn |
 
-Cảnh 4 đã dựng thử. Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, trời. Nhờ vậy file nhẹ và đồng nhất.
+Cảnh 1 đến 4 đã xong. Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, trời. Nhờ vậy file nhẹ và đồng nhất.
 
 ### Đèn lồng
 
@@ -124,7 +125,7 @@ Cảnh 4 đã dựng thử. Các cảnh dùng chung một bộ phận: nhà, đ�
 - **Sổ đặt hàng:** giấy dó, chữ mực nâu, con dấu son "Not collected".
 - **Giờ trong truyện** ở góc trái trên, nhắc người chơi rằng trời sắp sáng.
 - **Chữ:** dùng font có sẵn trên Windows, không nhúng font ngoài nên không vướng giấy phép. Lời thoại: Palatino Linotype hoặc Georgia. Nút bấm: Segoe UI. Các font này sẽ được thử với dấu tiếng Việt và tiếng Séc.
-- **Bố cục:** thiết kế cho 16:9, tự co giãn từ 1280×720 đến 4K.
+- **Bố cục:** thiết kế cho 16:9, tự co giãn. Đã xem ở 900×600, 1024×768, 1280×720, 1366×768 và 1720×720.
 
 ## 7. Ảnh quảng bá
 

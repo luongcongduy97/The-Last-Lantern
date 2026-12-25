@@ -1,6 +1,6 @@
 # The Last Lantern: Nhạc và âm thanh
 
-> Trạng thái: **bản nháp chờ duyệt**. Toàn bộ âm thanh tạo bằng Web Audio trong `index.html`, không dùng file thu sẵn. Giai điệu đều viết mới.
+> Trạng thái: **đã duyệt**. Đã có trong `index.html`: *Lành*, *Closing Time*, *The Boatman*, *Bamboo and Silk*, *Not Collected*, ba tiếng nền (phố, tiệm, sông) và các hiệu ứng của chương 1. Toàn bộ âm thanh tạo bằng Web Audio trong `index.html`, không dùng file thu sẵn. Giai điệu đều viết mới.
 
 ## 1. Ý tưởng chính: một câu nhạc chưa hết
 
@@ -32,11 +32,11 @@ Thang ngũ cung Rê (D F G A C), nhịp 4/4, 66 BPM:
 |---|---|---|---|---|
 | Menu chính | *Lành* | 66 | Đàn tranh, nền ấm | Mời gọi, bỏ ngỏ |
 | Mở đầu | *Closing Time* | 60 | Nền ấm, vài nốt đàn tranh rời | Trống trải |
-| Chương 1 | *The Boatman* | 72, nhịp 6/8 | Đàn tranh rải như mái chèo, sáo trúc | Đung đưa, hóm hỉnh |
+| Chương 1 | *The Boatman* | 68, nhịp 6/8 | Đàn tranh rải như mái chèo, sáo trúc | Đung đưa, hóm hỉnh |
 | Chương 2 | *Afters* | 96 | Đàn tranh gảy gấp, trống lân xa | Bồn chồn, trẻ |
 | Chương 3 | *Red Lining* | 56 | Piano nỉ, đàn bầu vào sau | Lạnh rồi ấm |
 | Làm đèn | *Bamboo and Silk* | 66 | Ba bè mở dần theo khung, lụa, lời ước | Tập trung, dễ chịu |
-| Đọc sổ | *Not Collected* | tự do | Đàn bầu độc tấu | Riêng tư |
+| Đọc sổ | *Not Collected* | 50 | Đàn bầu độc tấu | Riêng tư |
 | Lá thư | *The Rest of the Sentence* | 60 | Bắt đầu gần như im lặng, **nốt D4 cuối vang lên** | Khép lại |
 | Kết 1 | *Downstream* | 66 | Đàn tranh, sáo, tiếng phố | Buông |
 | Kết 2 | *Carried* | 66 | Piano nỉ và đàn tranh cùng chơi "Lành" | Hai nơi thành một |
@@ -77,7 +77,7 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 
 **Dùng lại từ file công nghệ của bạn** (*Relaxing 3D Aquarium*):
 
-- Chuỗi tổng: gain → compressor (ngưỡng −3 dB, tỉ lệ 4) → loa, để nền nhẹ không bị đẩy thành tiếng rít.
+- Chuỗi tổng: gain → compressor (ngưỡng −9 dB, tỉ lệ 5) → loa, để nền nhẹ không bị đẩy thành tiếng rít.
 - `audNoise`: nhiễu nâu và hồng có điểm lặp không nghe tiếng "cạch".
 - `audBell`, `noiseBurst`, `audEnd`: chuông, nhiễu ngắn, và tự ngắt kết nối khi hết tiếng để không tích tụ.
 - Chỉ mở âm thanh sau cú bấm đầu tiên, tạm dừng khi tab bị ẩn, nhớ âm lượng.
@@ -86,7 +86,7 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 
 - Bộ xếp nhạc: hẹn giờ nốt trước 0,2 giây bằng đồng hồ của `AudioContext`, không trôi nhịp khi hình bị giật.
 - Karplus-Strong tính sẵn lúc tải, khoảng 12 nốt.
-- Vang bằng `ConvolverNode`, dùng xung tự sinh: tiệm 0,8 giây, ven sông 2,2 giây.
+- Vang bằng `ConvolverNode`, dùng một xung tự sinh dài 2,2 giây.
 - Ba bus riêng cho nhạc, hiệu ứng, tiếng nền, nối với ba thanh âm lượng.
 
-**Giới hạn:** tối đa 32 tiếng cùng lúc, đỉnh không vượt −1 dBFS. Khi có lời thoại, nhạc giảm 3 dB.
+**Giới hạn:** đỉnh không vượt −1 dBFS. Khi có lời thoại, nhạc giảm 3 dB. Đã đo: năm bản nhạc có đỉnh từ −10 đến −7 dB và độ lớn đều nhau (RMS −23 đến −20 dB).
