@@ -1,6 +1,6 @@
 # The Last Lantern: Các cảnh then chốt (bản đề xuất v2)
 
-> Trạng thái: **đề xuất, chưa duyệt**. Đọc `story-v2.md` trước. File này viết đủ lời những cảnh mang manh mối và cú twist, bằng tiếng Anh vì đó là bản gốc của game, theo đúng cú pháp kịch bản trong `index.html`. Chỗ ghi `; ...` là giữ nguyên lời hiện có.
+> Trạng thái: **đã chốt hướng, chưa đưa vào game**. Đọc `story-v2.md` trước. File này viết đủ lời những cảnh mang manh mối và cú twist, bằng tiếng Anh vì đó là bản gốc của game, theo đúng cú pháp kịch bản trong `index.html`. Chỗ ghi `; ...` là giữ nguyên lời hiện có.
 
 Lệnh mới duy nhất là `@join` (ghép hai mảnh giấy). Các trang sổ, cảnh, tranh và tiếng động mới được liệt kê ở `story-v2.md`, mục 9.
 
@@ -31,6 +31,7 @@ MAI(smile): Hi, Bà.
 ; ... "bà" nghĩa là gì, 49 ngày
 : On the wall by the telephone somebody's written a number in felt pen, in big, round, schoolgirl writing. *00 420.*
 : I know that one. That's home. There's nothing after it.
+: Underneath, plugged into the wall, there's a little white box with a green light on it, blinking.
 @sfx phone
 HANH: Are you there?
 MAI(normal): I'm there. Are you at work?
@@ -332,6 +333,8 @@ MAI(moved): It's a list. She was getting the house ready.
 [x] Air the blue blanket
 [x] Two bowls, two pairs of chopsticks
 [x] Third stair: take an inch off. She trips
+[x] Timer for the door, the 25th
+[ ] Ask the noodle man to drive me to the airport
 [ ] Pink. Ask Đà Nẵng
 [ ] Ring H.
 6 August
@@ -393,7 +396,7 @@ HANH: My hands won't do anything, Mai. You open it. You read it to me.
 @layer 0
 @ledger letter
 HANH: Yes.
-HANH: Yes, I've eaten.
+HANH: Yes, *Mẹ*. I've eaten.
 : I don't think she's talking to me.
 ```
 
@@ -410,7 +413,7 @@ I made the one you asked for. I've made it three times now. They don't fold, so 
 
 Have you eaten?
 
-                                                       Mother
+                                                       Mẹ
 ```
 
 **Ghép trang.** Người chơi kéo lá thư đặt vào mép trang 1988. Nốt D4 còn thiếu của cả game vang lên khi hai mép khít nhau.
@@ -544,7 +547,6 @@ HANH: Smaller stitches.
 : I come out with a lantern in each hand.
 : The one by the door has gone out.
 MAI(confused): Huh.
-: I put my hand on it. It's cold.
 @if count 2
 @if true vy
 : Somebody's moved table four. It was three doors down. Now it's in the middle of the road, with two bowls on it, and Vy's dad is strolling away from it with his hands in his pockets, looking at the moon.
@@ -557,19 +559,37 @@ MAI(confused): Huh.
 : But she hasn't hung up. I can hear water.
 @end
 MAI(normal): Mum, did you light this?
-HANH: Tuesday I did. And Wednesday, and last night. I had to stand on a bucket.
+HANH: Tuesday I did. And Wednesday, and last night. I put a candle in. I had to stand on a bucket.
 MAI(normal): And tonight?
 HANH: It was on when I got here. I thought it was you.
 : It was on when I got here.
+: I find out how things are put together. It's what I do for a living. I put down what I'm carrying, and I lift the old lantern off its hook, and I look inside.
+: There are three candle ends in a row. Tuesday. Wednesday. Last night.
+: Above them there's a bulb. It's still warm.
+: There's a wire. It goes in over the door, and along the beam, and down the wall by the telephone, behind Vy's big round numbers. It stops at the little white box. The green light isn't blinking any more.
+: There's a strip of paper tape along the top.
+@ledger timer
+MAI(moved): It's a timer, Mum. It's Bà's. She set it in August.
+HANH: What did she want with a timer? She was always in.
+MAI(moved): She wasn't going to be in. She was going to the airport, to fetch you.
+: For a while there's nothing in the phone at all.
+HANH: She'd have been there since breakfast.
 : It's two minutes past twelve. So the forty-ninth day was yesterday.
-: I find out how things are put together. It's what I do for a living. I decide not to look for the switch.
 MAI(moved): *Bà đi bình an.*
-: It means *go safely*. In the phone I can hear somebody else saying it.
+: It means *go safely*.
+HANH: *Mẹ đi bình an.*
 @mood hung
 @sfx warm
 @music whole
 @layer 1
-: I take the old lantern down, and I hang the new one on the same hook. It's three pieces sewn together, and it clicks when it turns.
+: I hang the new one on the same hook. It's three pieces sewn together, and it clicks when it turns.
+```
+
+Dải băng giấy dán trên hộp hẹn giờ:
+
+```
+25 Sept. 5.30 to midnight.
+In case the plane's late.
 ```
 
 **Giao hàng (từ 2 đèn thật lòng).**
@@ -709,6 +729,7 @@ TU: Ask me what?
 MUM(glad): It doesn't say.
 : He pulls up a stool.
 ; ... Hạnh trả lại tiền cọc gấp đôi: "She says she's paid more for less."
+: At half past five Mum goes and finds the bucket.
 : That night, when everybody's asleep, I go down to close up. I've got my hand on the door.
 : Then I think about it, and I go to bed, and I leave the light on.
 @ledger e3
