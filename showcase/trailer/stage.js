@@ -2,8 +2,10 @@
 (() => { const T = window.__TR, sm = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }, L = (a, b, u) => a + (b - a) * u, L3 = (a, b, u) => a.map((v, i) => L(v, b[i], u));
   Object.assign(T, { LK: .62, sm, L, L3, ease: { io: sm, lin: x => x, out: x => 1 - Math.pow(1 - x, 2.4), in: x => x * x },
     begin() { document.getElementById('splash').hidden = true; document.getElementById('menu').hidden = true; document.getElementById('hud').hidden = true; mode = 'trailer'; GFX.focus(0); },
+    // the woman in plum and pink who waits on the river bank is a clue of the story: she never appears in promotion pictures
+    hide(c, n) { if (n !== 'river') return; const h = c.s.children.find(q => Math.abs(q.position.x + 3.75) < .01 && Math.abs(q.position.z + 7.45) < .01); if (!h) throw new Error('river bank figure not found'); h.visible = false; },
     // bare 3D scene, no interface
-    scene(n, mood = '', o = {}) { T.begin(); document.body.classList.toggle('bare', !o.ui); GFX.show(n, mood, true); document.getElementById('gl').dataset.scene = n; S.st.scene = n; S.st.mood = mood; if (o.made) S.v.made = o.made; S.st.gift = o.gift || ''; dress(); const c = GFX.scene; if (o.cam) T.cam(o.cam); if (o.sway != null) c.pan = o.sway; return c; },
+    scene(n, mood = '', o = {}) { T.begin(); document.body.classList.toggle('bare', !o.ui); GFX.show(n, mood, true); document.getElementById('gl').dataset.scene = n; S.st.scene = n; S.st.mood = mood; if (o.made) S.v.made = o.made; S.st.gift = o.gift || ''; dress(); const c = GFX.scene; T.hide(c, n); if (o.cam) T.cam(o.cam); if (o.sway != null) c.pan = o.sway; return c; },
     cam(c) { GFX.scene.cam = { p: c.p.slice(), t: c.t.slice(), f: c.f || 38 }; },
     // slow camera move from a to b over D ms, started when the shot starts
     move(a, b, D, e = 'io') { const t0 = performance.now(); T.path = () => { const u = T.ease[e](Math.min(1, (performance.now() - t0) / D)); T.cam({ p: L3(a.p, b.p, u), t: L3(a.t, b.t, u), f: L(a.f || 38, b.f || a.f || 38, u) }); }; T.path(); },

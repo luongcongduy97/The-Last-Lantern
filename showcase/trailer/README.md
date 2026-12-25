@@ -13,7 +13,8 @@ A music-only trailer with English on screen, filmed frame by frame from the real
 | `kit.mjs` | opens the game with a virtual clock, so every frame is exact |
 | `capture.mjs`, `titles.mjs`, `thumb.mjs`, `music.mjs`, `render.mjs` | film, captions, thumbnail, score, final join |
 | `music/one-note-short.wav` | the original score, made by `music.mjs` in a few seconds (not in git) |
-| `stills/` | the two live pictures used in the thumbnail |
+| `itch.mjs` | the itch.io cover and five screenshots, written to `../itch/` |
+| `stills/` | the live pictures used in the thumbnail and the cover |
 
 ## Make it again
 

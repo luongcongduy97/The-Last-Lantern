@@ -24,7 +24,7 @@
 
 ## Kept out on purpose
 
-`story.md` says the pitch never mentions the twist, so these stay out of the picture as well: the view from the attic window, the woman at table four, the woman on the boat at dawn, Prague, the pink street, and the 1988 page (it names a colour). In M13 the book is framed so that the 2007 line stays outside the picture.
+`story.md` says the pitch never mentions the twist, so these stay out of the picture as well: the view from the attic window, the woman at table four, the woman on the boat at dawn, Prague, the pink street, and the 1988 page (it names a colour). The woman in plum and pink on the river bank is hidden from X15 and from the itch.io screenshot; in the game she stands there. In M13 the book is framed so that the 2007 line stays outside the picture.
 
 ## Why the last note is missing
 
