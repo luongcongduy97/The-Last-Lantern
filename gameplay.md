@@ -1,6 +1,6 @@
 # The Last Lantern: Cách chơi
 
-> Trạng thái: **đã duyệt**. Toàn bộ game đã có trong `index.html`, gồm bản tiếng Anh và tiếng Séc. Chưa có bản tiếng Việt.
+> Trạng thái: **đã duyệt**. Toàn bộ game đã có trong `index.html`, gồm bản tiếng Anh, tiếng Séc và tiếng Việt.
 
 ## 1. Vòng chơi
 
@@ -129,12 +129,12 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 
 ## 7. Ngôn ngữ
 
-- Bản gốc tiếng Anh. **Đã có bản tiếng Séc đầy đủ.** Tiếng Việt bổ sung sau, bạn tự rà được.
-- Bản dịch là bảng tra theo câu tiếng Anh trong `index.html` (tìm `[TIẾNG SÉC]`). Câu nào chưa dịch thì tự hiện tiếng Anh, nên **sửa câu tiếng Anh thì phải sửa cả khóa trong bảng**.
-- Nút đổi ngôn ngữ **English | Čeština** nằm ở góc trên bên phải của màn hình mở đầu và menu chính, trong menu tạm dừng (Esc) và trong Settings. Đổi ngay, không cần tải lại, giữ nguyên chỗ đang đọc, kể cả khi đang chọn câu, đọc sổ hay làm đèn. Game nhớ lựa chọn cho lần sau.
-- Lần đầu mở, trình duyệt tiếng Séc hoặc Slovak vào thẳng bản tiếng Séc, các ngôn ngữ khác vào bản tiếng Anh.
+- Bản gốc tiếng Anh. **Đã có đủ bản tiếng Séc và tiếng Việt.**
+- Bản dịch là bảng tra theo câu tiếng Anh trong `index.html` (tìm `[TIẾNG SÉC]` và `[TIẾNG VIỆT]`). Câu nào chưa dịch thì tự hiện tiếng Anh, nên **sửa câu tiếng Anh thì phải sửa cả khóa trong hai bảng**. Khóa dạng `HANH|câu` là bản dịch riêng khi đúng nhân vật đó nói.
+- Nút đổi ngôn ngữ **English | Čeština | Tiếng Việt** nằm ở góc trên bên phải của màn hình mở đầu và menu chính, trong menu tạm dừng (Esc) và trong Settings. Đổi ngay, không cần tải lại, giữ nguyên chỗ đang đọc, kể cả khi đang chọn câu, đọc sổ hay làm đèn. Game nhớ lựa chọn cho lần sau.
+- Lần đầu mở, trình duyệt tiếng Séc hoặc Slovak vào thẳng bản tiếng Séc, trình duyệt tiếng Việt vào bản tiếng Việt, các ngôn ngữ khác vào bản tiếng Anh.
 - Tên riêng và từ Việt giữ nguyên dấu: Hội An, bà, cao lầu, Tết Trung Thu.
-- Màn About ghi rõ bản tiếng Séc do AI dịch. **Cần nhờ người bản ngữ rà lại trước khi nộp**, rồi sửa hoặc bỏ dòng đó.
+- Màn About ghi rõ hai bản dịch do AI làm. **Cần người bản ngữ rà lại trước khi nộp** (bản tiếng Việt bạn tự rà được), rồi sửa hoặc bỏ dòng đó.
 
 **Quy ước của bản tiếng Séc** (sửa bản dịch thì giữ, vì cú lật dựa vào đây):
 
@@ -147,6 +147,21 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 | *Late is still a kind of arriving.* | *Pozdě je taky přijít.* | Cố ý hơi sai ngữ pháp: đó là thứ tiếng Séc của Hạnh |
 | *if you go, / go warm.* | *když už jdeš, / obleč se teple.* | Câu bị cắt đôi vẫn khít, nửa sau bắt đầu bằng chữ thường |
 | Xưng hô | Mai gọi *vy* với ông Tư và Věra, *ty* với mẹ và Vy. Ông Tư gọi Mai và Hạnh là *ty*, nhưng gọi bà Nhàn là *vy* khi tự giới thiệu. Věra và Hạnh gọi nhau *ty* | |
+
+**Quy ước của bản tiếng Việt:**
+
+| Chỗ | Bản Việt | Lý do |
+|---|---|---|
+| *I'm at the shop.* | *Mẹ đang ở tiệm.* | Đúng cho cả tiệm may lẫn tiệm đèn |
+| *Last customer. / What's she wearing?* | *Khách cuối rồi ạ. / **Bà ấy** mặc gì?* | Mai không để lộ khách là nữ, vậy mà Hạnh biết |
+| *Pleased to meet you. / How do you do.* | *Hân hạnh được làm quen. / Hân hạnh.* | Trong câu có sẵn chữ *Hạnh* |
+| *Save me a bowl.* | *Để dành con một tô.* | Đúng năm chữ, vì lời kể nói tấm thẻ có năm chữ |
+| *if you go, / go warm. / stay gone* | *nếu có đi, / thì mặc cho ấm. / đi thì đi luôn đi* | Nửa sau mở đầu bằng *thì* nên nghe là biết đang giữa câu |
+| *facing the wrong way* | *ngồi ngược* | Dùng cho Hạnh trên đò, cả hai lần |
+| *after / afters* (Vy) | *để sau / hết chữ sau* | Giữ trò chơi chữ |
+| Câu Mai giải nghĩa tiếng Việt cho người nước ngoài | Viết lại, không dịch sát | *"Bà means grandmother"* vô lý với người Việt |
+| Xưng hô | Mai: *con* với mẹ, bà và ông Tư, *chị* với Vy, *cháu* với Věra. Ông Tư: *ông* với Mai, *chú* với Hạnh, *tôi* với bà Nhàn. Věra gọi Mai là *cô*, Hạnh gọi Věra là *chị* | *Con* là lúc nói tiếng Việt, *cháu* là lúc nói tiếng Séc |
+| Tên lụa | Đỏ son, vàng cúc, xanh cổ vịt, hồng sen, trắng ngà, chàm | Tên trung tính, không lộ đáp án |
 
 ## 8. Tùy chọn
 
@@ -168,13 +183,13 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mã nền tảng đồ họa và âm thanh: của tác giả, phát triển từ dự án *Relaxing 3D Aquarium*
 - Hình và nhạc: tạo bằng code trong file, không dùng tài nguyên bên ngoài
 - Khai báo AI: đúng một dòng ghi cả dịch vụ lẫn mô hình, nằm ở `CREDIT.ai` trong `index.html`, hiện ở màn About và màn kết
-- Bản tiếng Séc: dịch bằng AI, thêm tên người rà lại nếu có
+- Bản tiếng Séc và tiếng Việt: dịch bằng AI, thêm tên người rà lại nếu có
 
 ## 10. Tiêu chí kiểm tra (bước 5)
 
 - Chạy tự động mọi tổ hợp nhánh: 3 đèn × 2 kết quả × lựa chọn cuối. Cả ba kết đều tới được, không có câu thoại mồ côi.
-- Mọi câu có đủ bản tiếng Anh và tiếng Séc.
-- Lưu và tải ở mọi điểm, trong cả hai ngôn ngữ.
+- Mọi câu có đủ bản tiếng Anh, tiếng Séc và tiếng Việt.
+- Lưu và tải ở mọi điểm, trong cả ba ngôn ngữ.
 - Mở bằng `file://` khi ngắt mạng: không có yêu cầu mạng nào, không có lỗi trong console.
 - Chơi trọn vẹn chỉ bằng chuột, rồi chỉ bằng bàn phím.
 - Đo thời lượng một lượt chơi với người thật. Một lượt dài 7.000–7.600 từ, ước tính 35–40 phút tính cả bốn lần làm đèn.
@@ -185,9 +200,9 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Chơi trọn bằng giao diện thật 5 lượt, tới cả ba kết: chỉ bằng chuột và chỉ bằng bàn phím, có WebGL2 và không có WebGL2. Không có yêu cầu mạng, không có lỗi console.
 - Kéo ghép trang giấy bằng chuột và bằng phím; lưu nhanh, tải lại trang rồi chơi tiếp; quay lại lựa chọn cuối; từ chối bản lưu của v1.
 
-**Đã chạy cho bản tiếng Séc, trên Chromium:**
+**Đã chạy cho bản tiếng Séc và tiếng Việt, trên Chromium:**
 
-- Chơi trọn 5 lượt bằng tiếng Séc, tới cả ba kết. Không câu nào rơi về tiếng Anh, không lỗi console.
+- Chơi trọn 5 lượt bằng mỗi thứ tiếng, tới cả ba kết. Không câu nào rơi về tiếng Anh, không lỗi console.
 - Đổi ngôn ngữ khi đang đọc, đang chọn câu, ở từng trang sổ, đang đọc thư, đang ghép giấy, đang làm đèn và ở màn kết: chữ đổi ngay, tiến độ giữ nguyên.
 - Lưu bằng tiếng Anh rồi tải bằng tiếng Séc; bản lưu cũ từ trước khi có tiếng Séc vẫn tải được.
 
