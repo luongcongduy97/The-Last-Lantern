@@ -1,6 +1,6 @@
 # Storyboard
 
-84 seconds, 80 beats a minute. A beat is 0.75 s, and every cut falls on one. No shot is longer than 6.6 s, transitions included.
+82.5 seconds, 80 beats a minute. A beat is 0.75 s, and every cut falls on one. No shot is longer than 6.6 s, transitions included.
 
 | # | Cut at | Shot | On screen | Music |
 |---|---|---|---|---|
@@ -11,16 +11,16 @@
 | U04 | 0:18 | Ông Tư at the counter | *First guest: a boatman* | Flute over a rocking three |
 | V05 | 0:22.5 | Vy | *Second guest: a runaway* | Moon lute, wood block, 3+3+2 |
 | V06 | 0:26.25 | Věra | *Third guest: a stranger* | Felt piano and a sigh on the monochord |
-| L07 | 0:30 | A real choice from chapter 1 | *Choose what to say. Or when to say nothing.* | Bamboo ticks. *(Say nothing.)* is picked and **the music stops** |
-| C08 | 0:36 | The frame springs open | *Make a lantern from what they told you…* | Bamboo keys |
-| C09 | 0:39.75 | Silk is stretched and changed | *…and what they almost told you.* | + strings |
-| C10 | 0:43.5 | The wish is written, the flame is lit | *Then light it.* | + voices; the peak lands on the flame |
-| M12 | 0:48 | Empty street, slow push to the lantern by the door | *She has been gone for forty-nine nights. So who lit the lantern by her door?* | A heartbeat |
-| M13 | 0:54 | The tally: not collected, not collected… | *One order was never collected.* | One piano note keeps count |
-| M14 | 0:58.5 | The attic, folded lanterns with year tags | *One lantern a year. Thirty-eight years.* | Rising |
-| X15–X20 | 1:03 | Boat · star · morning · star lantern · river lanterns · red lantern | *Three guests. Three endings. No wrong ones.* | Lion drums, a cut every two beats |
-| G98 | 1:12 | The patchwork lantern over the river, dark, then lit | **The Last Lantern** | Silence, then the game's theme |
-| E99 | 1:18 | The same picture, resting | *Ask them. Then listen.* A visual novel · about 40 minutes · three endings | The theme stops one note short |
+| L07 | 0:30 | A real choice from chapter 1 | *Choose what to say. Or when to say nothing.* | Bamboo ticks, one string for each answer, a bell when *(Say nothing.)* is picked |
+| C08 | 0:34.5 | The frame springs open | *Make a lantern from what they told you…* | Bamboo keys |
+| C09 | 0:38.25 | Silk is stretched and changed | *…and what they almost told you.* | + strings |
+| C10 | 0:42 | The wish is written, the flame is lit | *Then light it.* | + voices; the peak lands on the flame |
+| M12 | 0:46.5 | Empty street, slow push to the lantern by the door | *She has been gone for forty-nine nights. So who lit the lantern by her door?* | A heartbeat |
+| M13 | 0:52.5 | The tally: not collected, not collected… | *One order was never collected.* | One piano note keeps count |
+| M14 | 0:57 | The attic, folded lanterns with year tags | *One lantern a year. Thirty-eight years.* | Rising |
+| X15–X20 | 1:01.5 | Boat · star · morning · star lantern · river lanterns · red lantern | *Three guests. Three endings. No wrong ones.* | Lion drums, a cut every two beats |
+| G98 | 1:10.5 | The patchwork lantern over the river, dark, then lit | **The Last Lantern** | The drums ring out, then the game's theme |
+| E99 | 1:16.5 | The same picture, resting | *Ask them. Then listen.* A visual novel · about 40 minutes · three endings | The theme stops one note short |
 
 ## Kept out on purpose
 

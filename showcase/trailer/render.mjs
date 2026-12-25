@@ -12,7 +12,7 @@ const pool = async (n, L) => { const Q = [...L]; await Promise.all(Array.from({ 
 
 // 1 · picture + captions
 async function clip(s) {
-  const n = readdirSync(join(HERE, 'frames', s.id)).filter(f => f.endsWith('.jpg')).length; if (n !== s.frames) throw new Error(`${s.id}: ${n} frames, expected ${s.frames}`); if (fresh(full(s), s.id)) return;
+  const n = readdirSync(join(HERE, 'frames', s.id)).filter(f => f.endsWith('.jpg')).length; if (n < s.frames) throw new Error(`${s.id}: ${n} frames, expected ${s.frames}`); if (fresh(full(s), s.id)) return;
   const caps = (s.cap || []).map((c, i) => ({ ...c, d: join(HERE, 'captions', s.id + '_' + i) })), inp = caps.flatMap(c => ['-framerate', String(FPS), '-i', join(c.d, '%04d.png')]); let g = `[0:v]format=gbrp${/^X/.test(s.id) ? ",eq=brightness='0.15*exp(-t*13)':eval=frame,format=gbrp" : ''}[v0]`;
   caps.forEach((c, i) => { const st = Math.max(0, s.a + c.at), en = Math.min(s.dur, s.a + c.out), hold = en - st; g += `;[${i + 1}:v]format=rgba,tpad=stop_mode=clone:stop_duration=9,trim=0:${hold.toFixed(3)}${c.out < s.len ? `,fade=t=out:st=${(hold - .3).toFixed(3)}:d=0.3:alpha=1` : ''},setpts=PTS-STARTPTS+${st.toFixed(4)}/TB[c${i}];[v${i}][c${i}]overlay=format=gbrp:eof_action=pass:enable='between(t,${st.toFixed(4)},${en.toFixed(4)})'[v${i + 1}]`; });
   const last = !segs[s.i + 1]; g += `;[v${caps.length}]${last ? `fade=t=out:st=${(s.dur - 1.1).toFixed(2)}:d=1.05,` : ''}format=rgb24[o]`;

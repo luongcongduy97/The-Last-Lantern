@@ -1,10 +1,10 @@
 # The Last Lantern: trailer
 
-A music-only trailer with English on screen, filmed frame by frame from the real game. 1920x1080, 60 fps, 84 seconds.
+A music-only trailer with English on screen, filmed frame by frame from the real game. 1920x1080, 60 fps, 82.5 seconds.
 
 | File | What it is |
 |---|---|
-| `the-last-lantern-trailer.mp4` | the finished video, made by `render.mjs` (91 MB, not in git) |
+| `the-last-lantern-trailer.mp4` | the finished video, made by `render.mjs` (about 90 MB, not in git) |
 | `thumbnail.jpg` / `thumbnail.png` | the YouTube thumbnail (1280x720 / 1920x1080), also the first shot |
 | `storyboard.md` | what the viewer sees and hears, and what was left out |
 | `shots.mjs` | the timeline: order, length in beats, transitions, captions |

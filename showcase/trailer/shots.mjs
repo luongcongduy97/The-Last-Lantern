@@ -11,7 +11,7 @@ export const SEGMENTS = [
   { id: 'U04', beats: 6, tin: 'burn', cap: [{ k: 'First guest', t: 'A boatman', at: .4, out: 4.2, pos: 'gap' }] },
   { id: 'V05', beats: 5, tin: 'fade', cap: [{ k: 'Second guest', t: 'A runaway', at: .3, out: 3.5, pos: 'gap' }] },
   { id: 'V06', beats: 5, tin: 'fade', cap: [{ k: 'Third guest', t: 'A stranger', at: .3, out: 3.5, pos: 'gap' }] },
-  { id: 'L07', beats: 8, tin: 'fade', cap: [{ k: 'Listen', t: 'Choose what to say.', at: .3, out: 2.7, pos: 'top' }, { k: 'Listen', t: 'Or when to say nothing.', at: 3.0, out: 5.7, pos: 'top' }] },
+  { id: 'L07', beats: 6, tin: 'fade', cap: [{ k: 'Listen', t: 'Choose what to say.', at: .2, out: 1.95, pos: 'top' }, { k: 'Listen', t: 'Or when to say nothing.', at: 2.05, out: 4.25, pos: 'top' }] },
   { id: 'C08', beats: 5, tin: 'burn', cap: [{ k: 'Build', t: 'Make a lantern from what they told you…', at: .3, out: 3.5, pos: 'bench' }] },
   { id: 'C09', beats: 5, tin: 'cut', cap: [{ k: 'Build', t: '…and what they almost told you.', at: .2, out: 3.5, pos: 'bench' }] },
   { id: 'C10', beats: 6, tin: 'cut', cap: [{ k: 'Build', t: 'Then light it.', at: .9, out: 4.2, pos: 'bench' }] },
