@@ -17,7 +17,7 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 | Lớp | Công nghệ | Dùng cho |
 |---|---|---|
 | Bối cảnh, đèn, nước | three.js r188, `WebGLRenderer`, shader GLSL | Phố, tiệm, sông, minigame |
-| Nhân vật | SVG vẽ trong file | Chân dung, biểu cảm, bóng của bà |
+| Nhân vật | SVG vẽ trong file, in thành ảnh rồi uốn trên lưới bằng WebGL2 | Chân dung biết thở, nghiêng đầu, mấp máy khi nói |
 | Giao diện | HTML và CSS | Khung thoại, sổ, menu |
 
 **Lấy từ file công nghệ của bạn:** cách bố trí ánh sáng theo tâm trạng (hoàng hôn, trăng) và hòa màu giữa hai trạng thái, chất liệu giấy phát sáng của chiếc đèn Zen, lửa chập chờn, hạt sáng instanced, các mức chất lượng tự chọn theo máy, màn chờ có thanh tiến độ. File gốc viết shader bằng TSL cho WebGPU, nên phần shader được viết lại bằng GLSL.
@@ -34,21 +34,50 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 Phần làm thêm cho game này: **trường che khuất** `bake()`. Lúc dựng cảnh, mọi khối tĩnh được rải vào một lưới ô rồi làm nhòe, nhờ đó gầm mái, khe kệ, chân cột đều có bóng tiếp xúc. Thêm cảnh mới thì gọi `bake()` sau khi `Kit.done()`.
 
+**Lấy từ *Relaxing 3D Aquarium* cho hiệu ứng, vật lý và chuyển động** (viết lại bằng GLSL và JavaScript cho WebGL2):
+
+| Kỹ thuật gốc | Trong game này | Tìm trong mã |
+|---|---|---|
+| Sóng nước, vòng gợn chồng nhau | Mặt sông giải phương trình sóng trong GPU, sóng dội lại từ bờ kè; chạm hay rê chuột trên nước là có gợn | `water()`, `river()` |
+| Vật nổi, lò xo và lực cản | Thuyền gật gù theo sóng ở mũi và lái; hoa đăng trôi, dập dềnh, đụng nhau, tránh mạn thuyền | `lot`, `boat` |
+| Cánh buồm vải (Verlet) | Hai rèm lụa ở bàn làm đèn, đổi màu theo lụa đang chọn | `drape()` |
+| Kho hạt trong GPU | Tàn lửa, sao lấp lánh, khói, giọt nước, vụn giấy, vòng sáng: một lệnh vẽ cho mỗi cảnh | `pool()` |
+| Tia sáng xuyên nước | Nắng sớm, trăng qua cửa gác, ánh đèn trần, đèn đường Praha | `beam()` |
+| Ánh nước hắt | Vệt sáng lay trên bờ kè và mạn thuyền | `caus()` |
+| Lò xo có tắt dần cho từng khớp | Đèn treo, biển hiệu, đầu người, đuôi mèo, máy quay, tóc và khăn trong chân dung | `Pend`, `hang()`, `hinge()`, `spring()` |
+
+Phần làm thêm cho game này:
+
+- **Gió** (`wind`): một nền gió nhẹ cộng từng luồng chạy ngang cảnh. Đèn, lá, mái bạt, cánh hoa, tuyết, vạt áo và chân dung đều đọc cùng một luồng gió, nên gió tới đâu mọi thứ lay tới đó. Rê chuột qua đèn cũng làm đèn đu.
+- **Đèn treo:** thân là con lắc, tua là con lắc thứ hai trễ theo. Chiếc đèn chính có tua sáu đốt; xoay nhanh thì chùm chỉ xòe ra.
+- **Cánh hoa giấy** (`petals`): rơi chao nghiêng, nằm lại trên đường, gió mạnh hoặc bước chân lướt qua thì trượt đi.
+- **Hậu kỳ** (`POST`): vẽ ở dải sáng rộng, bloom sáu tầng, tông màu riêng từng cảnh (`LOOK`), hạt phim nhẹ. Có chân dung thì nền hơi nhòe; mở sổ hay thẻ chương thì nền tan thành đốm đèn. Đổi tâm trạng trong cùng một cảnh thì khung cũ tan dần vào khung mới.
+- **Đường đá** (`sheen`): soi bóng thật, kéo vệt sáng của từng ngọn đèn; người đi đổ bóng dài ra xa ngọn đèn gần nhất.
+- **Chân dung** (`PUP`): đặt điểm buộc của tóc, khăn, thước dây trong bảng `CF`. Sửa hình SVG thì không phải sửa gì ở đây, trừ khi dời mặt hoặc dời các phần đong đưa.
+
+| Mức hình | Có gì |
+|---|---|
+| Cao | Tất cả. Đường và sông soi mọi thứ, khử răng cưa 4 mẫu |
+| Vừa | Tất cả. Đường chỉ soi đèn, cửa sổ sáng và trời, khử răng cưa 2 mẫu |
+| Thấp | Bỏ hậu kỳ, bỏ soi bóng trên đường và bóng đổ theo đèn. Vật lý, gió, hạt và chân dung chuyển động vẫn còn |
+
+*Giảm chuyển động* tắt gió, con lắc, hạt, chuyển động của chân dung và hiệu ứng giao diện.
+
 **Số đo hiện tại:**
 
 | | |
 |---|---|
-| Đóng gói | Một file HTML, 1,31 MB gồm cả three.js và ba thứ tiếng |
-| Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 50 (phố đông người) |
-| Tam giác mỗi khung | 34 nghìn (bàn làm đèn) đến 420 nghìn (phố rạng sáng) |
+| Đóng gói | Một file HTML, 1,40 MB gồm cả three.js và ba thứ tiếng |
+| Lệnh vẽ mỗi khung, mức Vừa | 54 (trong tiệm) đến 107 (ven sông có thuyền, tính cả ảnh soi bóng dưới nước) |
+| Lệnh vẽ mỗi khung, mức Thấp | 41 đến 95 |
 | Mở bằng `file://`, ngắt mạng | Chạy, không có yêu cầu mạng nào |
-| Tốc độ | **Chưa đo trên máy Windows thật.** Đo bằng bộ vẽ phần mềm (không có card), mỗi khung nặng hơn bản model cũ khoảng 1,1 đến 2 lần tùy cảnh. Lần đầu mở, game tự đo và hạ chất lượng nếu máy chậm; mức Thấp bỏ luôn ánh bóng |
+| Tốc độ | **Chưa đo trên máy thật có card.** Đo bằng bộ vẽ phần mềm: so với bản trước, mức Thấp nặng hơn khoảng 10% (cảnh sông 30%), mức Vừa 30 đến 50%. Lần đầu mở, game tự đo và hạ mức nếu máy chậm |
 
 **Giấy phép:** three.js dùng MIT, được phát hành miễn phí, chỉ cần giữ nguyên dòng bản quyền. Dòng này nằm trong mã và trong màn About.
 
 **Khi máy không có WebGL2:** bối cảnh chuyển sang nền CSS tĩnh, minigame dùng hình SVG. Truyện vẫn chơi được đến hết.
 
-**Mục tiêu:** 60 khung hình/giây trên laptop dùng card tích hợp ở 1080p mức Vừa, dưới 80 lệnh vẽ mỗi khung, `index.html` dưới 1,5 MB.
+**Mục tiêu:** 60 khung hình/giây trên laptop dùng card tích hợp ở 1080p mức Vừa, dưới 110 lệnh vẽ mỗi khung, `index.html` dưới 1,5 MB.
 
 ## 3. Bảng màu
 
@@ -92,7 +121,8 @@ SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung 
 | **Bà Lành** | Chỉ là bóng trên giấy dó | Búi tóc, đôi tay chẻ tre | Mực nâu | Không có mặt |
 
 - Áo khoác của Věra là manh mối bằng hình: khi Věra cởi nút, lớp lót đỏ mới lộ ra.
-- Động tác nhẹ: thở, chớp mắt, đổi biểu cảm bằng cách mờ chéo 150 ms.
+- Động tác: thở, chớp mắt, nghiêng và quay nhẹ đầu, miệng mấp máy theo từng chữ hiện ra, tóc đuôi ngựa, khăn, nón lá, thước dây đu theo gió. Đổi biểu cảm bằng cách mờ chéo 170 ms.
+- Màu da áo và viền sáng ngả theo ánh đèn của cảnh (bảng `TN`).
 - Người đang nói sáng lên, người nghe hơi tối.
 
 ## 5. Bối cảnh
@@ -126,7 +156,8 @@ Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, 
 
 - Thân dựng từ đường viền xoay tròn, 12 nan dọc đúng như đèn Hội An thật, lụa căng hơi lõm giữa hai nan. Đầu đèn tiện gỗ nẹp đồng, tua có nút thắt và hạt. Riêng ông sao dựng từ khung năm cánh.
 - Shader lụa: sợi dệt mảnh, sáng ở tâm và sậm ở mép, nan tre hắt bóng tối, lửa chập chờn nhẹ.
-- Bung khung bằng một biến số 0→1, dùng chung cho minigame và cảnh gác xép.
+- Bung khung bằng một biến số 0→1, dùng chung cho minigame và cảnh gác xép. Nan bung so le chứ không đều tăm tắp; mép lụa đang căng thì phần phật.
+- Lửa nằm đúng tâm đèn: đốm sáng trượt theo góc nhìn khi đèn đu, và khi thắp thì sáng lan từ tâm ra.
 - Đèn của H. luôn là kiểu **bánh ú**. Chiếc thứ 39 chia ba múi màu theo lựa chọn của người chơi, có đường khâu lộ ra.
 
 ## 6. Giao diện
@@ -148,7 +179,9 @@ Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, 
 ```
 
 - **Khung thoại:** nền chàm đục 88%, viền mảnh màu lửa đèn, bo góc như thanh tre. Tối đa ba dòng.
-- **Lựa chọn:** dải giấy treo xếp dọc giữa màn hình, dải đang trỏ sáng lên như có đèn phía sau.
+- **Lựa chọn:** thẻ giấy treo bằng hai sợi chỉ, đu nhẹ khi hiện ra; thẻ đang trỏ sáng lên như có đèn phía sau; thẻ được chọn cháy sáng rồi bay lên, các thẻ kia rơi xuống.
+- **Chữ thoại:** từng chữ bừng màu lửa rồi dịu về màu trăng.
+- **Thẻ chương, sổ, màn kết:** nền là chính cảnh 3D nhòe thành đốm đèn.
 - **Sổ đặt hàng:** giấy dó, chữ mực nâu, con dấu son "Not collected".
 - **Giờ trong truyện** ở góc trái trên, nhắc người chơi rằng trời sắp sáng.
 - **Chữ:** dùng font có sẵn trên Windows, không nhúng font ngoài nên không vướng giấy phép. Lời thoại: Palatino Linotype hoặc Georgia. Nút bấm: Segoe UI. Các font này sẽ được thử với dấu tiếng Việt và tiếng Séc.
