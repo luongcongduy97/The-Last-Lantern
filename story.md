@@ -51,7 +51,7 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 | 1991 | Bà học làm khung gấp mới có ở Hội An, *"so it will fit in a suitcase"* |
 | 1999 | Mai sinh ở Praha |
 | 2007 | Mai tám tuổi về Hội An 11 ngày cùng cha, được cầm chiếc đèn của năm đó |
-| Xuân 2026 | Věra dọn nhà, tìm thấy lá thư, viết cho địa chỉ người gửi. Bà Lành biết sự thật và nhận đơn đặt đèn của Věra |
+| Xuân 2026 | Věra phải dọn nhà, không còn ngăn kéo nào để giấu lá thư, nên viết cho địa chỉ người gửi. Bà Lành biết sự thật và nhận đơn đặt đèn của Věra |
 | 8/8/2026 | Bà mất. Bà định mời Hạnh về đúng Trung Thu để nói tận mặt |
 
 ## 4. Dàn ý
@@ -76,7 +76,7 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 Ông Tư đòi một chiếc đèn vàng thật to cho khách du lịch chụp ảnh. Càng nói, ông càng nhắc đến vợ. Hơn năm mươi năm trước, đèn của cô gái ấy rơi xuống sông, ông lặn xuống vớt rồi mang bộ khung ướt đến nhờ bà Lành bồi lại. Giờ bà Nhàn không nhớ ông là ai. Mỗi lần ông nói "tôi là chồng bà", bà khóc như vừa mất thứ gì. Tuần trước ông chỉ nói tên mình, và bà cười.
 
 > **ÔNG TƯ:** She asked if I had a boat.
-> **ÔNG TƯ:** Two years, I've been answering the wrong question.
+> **ÔNG TƯ:** Two years I've been answering the wrong question.
 
 | | Đáp án | Manh mối trong lời kể | Bẫy |
 |---|---|---|---|
@@ -107,8 +107,8 @@ Phố cổ đã tắt điện từ bảy giờ, chỉ còn đèn lồng. Vy ghé
 - **"Đã trả" nghĩa là gì:** mùa hè bà ốm, tối nào Vy cũng mang sang một tô và bảo là "dư ra". Cô cũng kể bà cứ leo lên gác làm nốt thứ gì đó, không cho ai cầm đèn theo.
 - **Đèn thật lòng:** Vy nói với cha ngay tối đó. Ông im một lúc rồi hỏi: *"What time is the bus?"* và đi gói mì.
 - **Đèn đẹp:** Vy treo đèn ở quán, kẹp tờ vé bên dưới. Cha cô thấy và gọi. Mai nghe tiếng dép ông chạy qua cửa tiệm. Lúc quay lại, ông đeo chiếc ba lô của con và hỏi con ăn gì chưa.
-- **Trang sổ:** *"The noodle girl has H.'s jaw when she lies. I told H., if you go, then stay gone. I have had thirty-eight years to find the rest of that sentence."*
-- Mai nhớ lại năm 2007: bà hỏi *"Does your mother ever speak of here?"*, và cô đã trả lời *"She says the door is shut."* Mai nhìn ra: cửa tiệm mở suốt đêm nay, cô chưa từng nghĩ tới việc đóng nó.
+- **Trang sổ (30/7):** *"The noodle girl says she failed her exams. She has H.'s jaw when she lies. I told H., if you go, then stay gone. I have had thirty-eight years to find the rest of that sentence."* Vy đã nói dối cả nhà là thi trượt.
+- Mai nhớ lại năm 2007: bà hỏi *"Does your mother ever speak of here?"*, và cô đã trả lời *"She says the door is shut."* Mai nhìn ra: cửa tiệm vẫn mở từ lúc ông Tư đến, cô chưa từng nghĩ tới việc đóng nó.
 
 *Văn hóa: cao lầu, sợi mì ngâm nước tro, đèn ông sao, múa lân.*
 
@@ -133,7 +133,7 @@ Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòn
 
 ### Cao trào: "The Last Lantern" (23:30, khoảng 850 từ)
 
-1. Trên gác: 38 chiếc đèn hồng, mỗi năm một chiếc. Mai đọc thẻ năm ngược về trước. Chiếc 2007 còn dấu tay lấm bùn của cô. Ba chiếc trong cùng bằng giấy dó, cứng và méo. Trên thẻ 1991 có dòng: *"Learned to make them fold. So that it will fit in a suitcase."*
+1. Trên gác: 38 chiếc đèn hồng, mỗi năm một chiếc. Mai đọc thẻ năm ngược về trước. Chiếc 2007 còn dấu tay lấm bùn của cô. Ba chiếc trong cùng bằng giấy dó, cứng và méo. Trên thẻ 1991 có dòng: *"Learned to make them fold, so it will fit in a suitcase."*
 2. Mai không mở thư, vì thư đề tên mẹ. Cô gọi về Praha, và mẹ bảo cô mở ra đọc.
 3. Mai thú nhận câu nói năm tám tuổi. Mẹ đáp: *"You told her the truth. That's more than either of us ever managed."*
 4. Mai bung hết các đèn rồi bật công tắc. Đèn sáng dần từ năm 1988 ra phía cửa gác.

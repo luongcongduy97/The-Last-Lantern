@@ -5201,7 +5201,7 @@ MAI(confused): Huh.
 @clock 17:52
 @amb shop
 : Inside it smells of boiled bamboo and glue, and of cloth that's been folded for a long time.
-: There are lanterns on every beam. When I shut the door they all turn a little, as if they've looked round to see who it is.
+: There are lanterns on every beam. When I come in they all turn a little, as if they've looked round to see who it is.
 MAI(smile): Hi, Bà.
 : *Bà* means grandmother. I grew up in Prague, speaking Vietnamese with exactly one person. It's a small language when you mostly use it for dinner and being told off.
 : Bà died in August. Tonight is the forty-ninth night.
@@ -5244,7 +5244,7 @@ MAI(confused): Every single one? Really?
 : It lights. It's a bit crooked, and one rib clicks when it turns, and I'm stupidly proud of it.
 MAI(smile): Okay. One down. That one doesn't count, but still.
 @sfx knock
-: Behind me somebody coughs, the way people do when they've been standing in a doorway for a while.
+: Behind me somebody coughs. He sounds as if he's been standing in the doorway for a while.
 @hide mai
 
 # ch1 | Pleased to Meet You | 18:40
@@ -5258,10 +5258,10 @@ MAI(confused): That wasn't... Yes. Sort of open. Are you Mr. Tư?
 TU(jolly): *Ông* Tư. You say *ông* to a man your grandfather's age. You'll need it if you're staying.
 MAI(normal): I'm not staying.
 TU(jolly): Then you'll need it till morning.
-: He's got a cone hat hanging down his back and a towel over one shoulder, and he's brought the smell of the river in with him.
+: He's got a conical hat hanging down his back and a towel over one shoulder, and he's brought the smell of the river in with him.
 TU(jolly): Let me see your hands. Ha! Those are hers. Bad luck. Hands like that never get a day off.
 : I look at them. There's glue on them already.
-MAI(smile): What do you do, ông Tư?
+MAI(smile): It says here you're the boatman.
 TU(jolly): I row. Tourists, forty minutes, very romantic. They buy a little paper lantern, they light the candle, they put it on the water, and everybody cries.
 MAI(confused): Why do they cry?
 TU(smile): *Hoa đăng*, we call it. Flower lantern. You give it whatever you couldn't say, and you let go. The river takes it to whoever it's for. Cheapest post office in the world.
@@ -5346,14 +5346,14 @@ TU(quiet): It frightens her, though, when I ask her to. It goes better when I do
 : I don't say anything. The bamboo ticks on the counter. He puts the pen back in the jar.
 TU(quiet): Last week I was tired. I didn't say *husband*. I just sat down and said, good evening, I'm Tư.
 TU(smile): And she smiled at me. She asked if I had a boat.
-TU(smile): Two years, I've been answering the wrong question.
+TU(smile): Two years I've been answering the wrong question.
 @note "I didn't say husband. I just said, good evening, I'm Tư. And she smiled at me."
-@note "Two years, I've been answering the wrong question."
+@note "Two years I've been answering the wrong question."
 /?
 MAI(normal): Give me a little while, ông Tư.
 TU(jolly): Take all night. I'll be outside, being romantic.
 @hide tu
-: He sits down on the step under the lantern, with his back to me, so that I can work without being watched.
+: He sits down on the step under the lantern, with his back to me, so I can work without being watched.
 : Ask them. Then listen. All right, Bà. I listened. I think I listened.
 @hide mai
 @craft tu
@@ -5367,9 +5367,13 @@ TU(jolly): Take all night. I'll be outside, being romantic.
 : I carry it out to him with both hands.
 @if true tu
 TU(quiet): ...
-: He lifts it by the wire, and the light goes slowly across his face, the way it does when something passes on the water.
+: He lifts it by the wire, and the light moves slowly across his face.
 @if hit tu frame
+@if heard tu frame
 TU(touched): The vegetable.
+@else
+TU(touched): All shoulders and no feet.
+@end
 @end
 @if hit tu silk
 TU(quiet): Where did you find this colour?
@@ -5387,7 +5391,7 @@ MAI(moved): I asked you.
 TU(jolly): Look at that! They'll see that one from the other bank!
 : He means it. He pats my hand, he says all the right things, and he holds it up for the whole street.
 MAI(smile): I'm glad you like it.
-: It's a good lantern. I just have a feeling that I've made it for somebody else.
+: It's a good lantern. I just have a feeling I've made it for somebody else.
 @end
 TU(jolly): Come and see it on the water. Leave the door. Nobody steals from Lành.
 @hide mai tu
@@ -5426,7 +5430,7 @@ TU: It's a very good boat.
 : A woman is sitting on the steps with her hands in her lap. He rows past slowly, so that the light falls on her.
 NHAN: That's pretty.
 TU: It is, isn't it?
-: She smiles at it, the way you'd smile at something in a shop window. Then she goes back to watching the river for somebody else.
+: She gives it the smile you'd give a nice shop window. Then she goes back to watching the river for somebody else.
 : He ties up the boat and sits down beside her. Not too close.
 : When he comes to say goodnight he looks tired, and lighter than he did.
 TU: I'll introduce myself again tomorrow.
@@ -5468,13 +5472,13 @@ VY(sly): Ông Tư. He's on his second bowl. He says it's the best lantern on the
 VY(soft): And you kept her light on. That's nice. I thought it'd be dark this year.
 MAI(confused): That's not... I thought that was you lot.
 VY(sly): Us? No. We thought it was you.
-MAI(smile): You're the noodle girl.
+MAI(smile): Hang on. You're the noodle girl.
 VY(glad): I'm *Vy*. But yes. Three doors down. Cao lầu. You'll have smelled it.
 MAI(confused): What's cao lầu?
 VY(sly): You own a house in Hội An and you don't know cao lầu? Okay. Fat noodles, pork, greens, hardly any soup. You can't get it anywhere else. They say the water has to come from one old well.
 VY(sly): And you soak the noodles in water with wood ash in it. That's why they're yellow, and that's why they fight back. Dad says that's how you can tell a real one.
-: She says all this without stopping for breath, the way you'd recite your own phone number.
-MAI(normal): You're down here as paid.
+: She says all this without stopping for breath. I think she could do it in her sleep.
+MAI(normal): You're down as paid.
 VY(soft): Oh. That'll be the bowls. When she was ill, in the summer, I brought one round every evening. She'd say, who ordered this? And I'd say, nobody, it's extra.
 VY(soft): There's never any extra. Dad counts.
 MAI(moved): You were with her.
@@ -5504,7 +5508,7 @@ VY(soft): Somebody measured that one.
 * "Who used to make you stars?" | clear
 VY(soft): What? ...Dad did. Every year. He can't make them. He uses old skewers, and that shiny plastic from gift baskets.
 @pic stars
-VY(glad): Five points, and all five of them are different lengths. Every year! You'd think that he'd get one right by accident.
+VY(glad): Five points, and all five of them are different lengths. Every year! You'd think he'd get one right by accident.
 VY(soft): When I was eleven I said I was too old for it. And he said okay. He hung it up in the kitchen. It's still there.
 @pic
 @note "Five points, and all five of them are different lengths. I said I was too old for it. It's still there."
@@ -5526,12 +5530,12 @@ VY(lie): It could be *partly* for luck. Red's good. Red says, goodbye, Dad, good
 : She's rubbing at a mark on her T-shirt with her thumb. I don't think she knows she's doing it.
 ? silk
 * (Say nothing.) | vague
-: I wait. She keeps rubbing. It's an old stain, the yellow kind that has moved in for good.
+: I wait. She keeps rubbing. It's an old stain, the yellow kind that's moved in for good.
 VY(soft): It doesn't come out, you know. You can wash it and wash it.
 @note She kept rubbing at the yellow stain on her shirt. "It doesn't come out, you know."
 * "What's that on your shirt?" | clear
 VY(sly): Noodles. It's always noodles.
-VY(soft): He gets up at four. If I wake up, there's one light on, and steam everywhere, and him in the middle of it, and the whole kitchen's gone that colour. My whole childhood's that colour. I used to wish that it was pink.
+VY(soft): He gets up at four. If I wake up, there's one light on, and steam everywhere, and him in the middle of it, and the whole kitchen's gone that colour. My whole childhood's that colour. I used to wish it was pink.
 : She stops, and swallows, and takes an interest in the ceiling.
 @note "Steam everywhere, and the whole kitchen's gone that colour." She meant the noodle stain on her shirt.
 @note "My whole childhood's that colour."
@@ -5549,12 +5553,12 @@ VY(glad): Your grandmother said it too! They all say it. You could be on fire. H
 * "And what do you say back?" | clear
 VY(soft): If I'm going out? I say, save me a bowl.
 VY(soft): He never answers. And I come home at midnight and he's gone to bed, and there's one bowl on the table, with a plate on top to keep it warm.
-VY(burst): Every time. He's never once said that he waited.
+VY(burst): Every time. He's never once said he'd waited up.
 @note "I say, save me a bowl. He never answers. And there's one bowl on the table, with a plate on top to keep it warm."
 * "Maybe he's asking something else." | vague
 VY(sly): I know he is. I'm not stupid.
-VY(soft): If I'm late there's a plate on the table, upside down, and something warm underneath it. He's never once said that he waited.
-@note "If I'm late there's a plate on the table, upside down, and something warm underneath it. He's never once said that he waited."
+VY(soft): If I'm late there's a plate on the table, upside down, and something warm underneath it. He's never once said he'd waited up.
+@note "If I'm late there's a plate on the table, upside down, and something warm underneath it. He's never once said he'd waited up."
 * "'Wish me luck' is fine." | vague
 VY(lie): Fine. Yes. It's short.
 VY(soft): He doesn't believe in luck, though. He believes in dinner.
@@ -5579,8 +5583,13 @@ VY(sly): He'll feed you. That's when people tell him things.
 @if true vy
 VY(soft): ...
 @if hit vy frame
+@if heard vy frame
 VY(burst): You did the points wrong.
 MAI(smile): All five of them. It took me ages.
+@else
+VY(burst): It's a *star*.
+MAI(smile): I didn't measure it.
+@end
 @end
 @if hit vy silk
 : She puts her thumb on the silk, and then on the stain on her shirt. It's the same.
@@ -5636,7 +5645,7 @@ VY(lie): Right now. Definitely. I'm going there right now.
 THANH: Vy?
 @sfx gas
 @scene stall gone
-: He turns off the gas. I've never met this man, but I'd bet anything that he's never turned off the gas in the middle of a queue before.
+: He turns off the gas. I've never met this man, but I'd bet anything he's never turned off the gas in the middle of a queue before.
 @scene shop dark
 @clock 21:40
 @amb street
@@ -5659,14 +5668,14 @@ MAI(normal): H. again.
 MAI(sad): *Hạnh.*
 : My mother's name is Hạnh.
 @pic child
-: I was eight. Dad's father had died, up in Đà Nẵng, and the two of us came over for the funeral. Mum stayed in Prague. She said that she had a lot of work on.
+: I was eight. Dad's father had died, up in Đà Nẵng, and the two of us came over for the funeral. Mum stayed in Prague. She said she had a lot of work on.
 : It was the Mid-Autumn Festival that time, too. Bà let me carry a lantern down to the water, a pink one, and then she made me bring it back. She said, it's somebody's. You're only borrowing it.
 : On the way home she asked me something. She made it sound like nothing. Does your mother ever talk about here?
 : I was eight, so I told her the truth. I said, Mum says the door's shut.
 : She didn't answer. She straightened my collar. I thought she hadn't heard me.
 @pic
 MAI(sad): Oh, Bà.
-: I look round. The door's been standing open all night. I've had all evening to close it, and it never once occurred to me.
+: I look round. The door's standing open. It's been open ever since ông Tư came in, and it never once occurred to me to shut it.
 @hide mai
 
 # ch3 | Late Is a Kind of Arriving | 22:40
@@ -5712,7 +5721,7 @@ MAI(smile): No.
 VERA(stern): I was on the door. At a hostel, up in the north, for the girls from the cotton mill. They came on contracts, four years at a time. We had forty Vietnamese girls on the second floor. I had the keys and the heating.
 VERA(ashamed): And the post.
 : She says the last part to the handbag.
-VERA(stern): There was one of them who couldn't get warm. Twenty years old. She used to sit in the kitchen all night with the kettle on. And in the autumn, one night every autumn, she would...
+VERA(stern): There was one of them who couldn't get warm. Twenty years old. She used to sit in the kitchen all night with the kettle on. And in the autumn, one night in the autumn, she would...
 : She doesn't finish. She's looking at the lanterns, and one of her fingers is moving on the counter.
 ? frame
 * "What are you drawing?" | clear
@@ -5742,7 +5751,7 @@ MAI(moved): That's my mother.
 VERA(surprised): ...
 : She looks at me then, properly, and I watch her find it. The jaw, I suppose.
 VERA(ashamed): Yes. Well. Of course you are.
-MAI(confused): You knew my *mum?* She's never... She doesn't talk about it. She says that it was cold, and there was a lot of soup.
+MAI(confused): You knew my *mum?* She's never... She doesn't talk about it. She says it was cold, and there was a lot of soup.
 VERA(warm): It was. There was.
 MAI(normal): Don't you want to take your coat off? It's boiling in here.
 VERA(stern): I'm perfectly comfortable.
@@ -5768,27 +5777,27 @@ VERA(touched): From the reject bin. She said, so that something's warm where the
 /?
 MAI(moved): She's a dressmaker now. She's got her own shop.
 VERA(warm): Has she? Good. That's good.
-: She opens her mouth to say something else. Then she looks at the clock, and I watch her decide not to.
+: She opens her mouth to say something else. Then she looks at the door, and changes her mind.
 VERA(stern): It's late. You'll be wanting to close.
 @layer 0
 ? words
 * "You could tell her you're sorry." | vague
-VERA(stern): One can always say that. It mostly does good to the person who's saying it.
+VERA(stern): One can always say that. It mostly helps the person who's saying it.
 VERA(warm): She never wanted *sorry*. I was two weeks late with her birthday cake once, and she just got out two forks.
 @note "She never wanted *sorry*. I was two weeks late with her birthday cake once, and she just got out two forks."
 * "Whatever it is, it was a long time ago." | vague
 VERA(ashamed): Thirty-six years. That isn't an excuse. That's the thing itself.
-VERA(ashamed): She used to say that it didn't matter when a thing came, so long as it came.
-@note "She used to say that it didn't matter when a thing came, so long as it came."
+VERA(ashamed): She used to say it didn't matter when a thing came, so long as it came.
+@note "She used to say it didn't matter when a thing came, so long as it came."
 * "There's no hurry." | clear
-VERA(warm): She said that. Those words. I'd missed her birthday. Twenty-one. I made the cake two weeks afterwards, and I carried it up to the second floor, and I said, it's no good now, it's late.
+VERA(warm): She used to say that. I missed her birthday once. Her twenty-first. I made the cake two weeks afterwards, and I carried it up to the second floor, and I said, it's no good now, it's late.
 VERA(touched): And she said, late is still a kind of arriving. In that Czech of hers. And she ate half of it standing up.
 @note "I said, it's no good now, it's late. And she said, late is still a kind of arriving."
 /?
 MAI(normal): I'll make it now. There's a stool, paní Kovářová.
 VERA(stern): Thank you. I'll stand.
 : She sits down.
-: Two people have told me tonight what they couldn't tell somebody else. I pick up the bamboo. I think that this one's going to be the third, and I think that it's going to be about me.
+: Twice tonight somebody's told me a thing they couldn't tell the person it was for. I pick up the bamboo. I think she's going to be the third. And I think this one's about me.
 @hide vera mai
 @craft vera
 @scene shop late vera
@@ -5800,11 +5809,24 @@ VERA(stern): Thank you. I'll stand.
 : I hang it over the counter, where she can see it, and light it.
 @if hit vera frame
 : She reaches up and puts one finger on the silk, and goes round it, slowly, all the way.
+@if heard vera frame
 VERA(warm): It doesn't leave marks.
+@else
+VERA(warm): She used to draw this. On the kitchen window, in the steam, with her finger.
 @end
+@end
+@if heard vera silk
 @if hit vera silk
+: The light comes through red. She looks at it, and then she undoes the rest of her buttons, right down to the last one. It's the same red.
+@end
+@else
 @wear vera open
-: The light comes through red. She looks at it, and then she undoes her coat, right down to the last button. It's the same red inside, hundreds of little offcuts, sewn edge to edge.
+@if hit vera silk
+: The light comes through red. She looks at it for a while, and then she undoes her coat, right down to the last button. It's the same red inside, hundreds of tiny offcuts, sewn edge to edge.
+@else
+: It's hot under the lantern. In the end she gives up, and undoes her coat. It's lined with red, hundreds of tiny offcuts, sewn edge to edge.
+@end
+VERA(touched): Your mother did that. So that something was warm where the supervisor couldn't see.
 @end
 @if hit vera words
 VERA(touched): *It came late. It came.*
@@ -5813,7 +5835,7 @@ VERA(ashamed): Yes. All right. Yes.
 : She reads the words, and turns the tag round to face the wall.
 VERA(ashamed): No. I had better say it myself.
 @end
-: She opens the handbag. She doesn't have to look for it. It's the only thing in there.
+: She opens the handbag. She doesn't have to look for it.
 VERA(ashamed): I have something that belongs to your mother.
 @ledger envelope
 : It's an airmail envelope, the thin kind. It's been handled so much that it's gone as soft as cloth. It's never been opened.
@@ -5822,13 +5844,13 @@ VERA(ashamed): It came in October 1990. The mill had let the foreign girls go by
 VERA(ashamed): I had promised them all that I'd send on their post. And I was hurt. So I put it in a drawer. Only until I was less angry.
 VERA(ashamed): Then it was a week, and I would have had to explain the week. And then it was a year.
 VERA(touched): The post office was across the road.
-MAI(sad): Bà thought Mum had read it. She thought that she'd read it and never answered.
-VERA(ashamed): I know. This spring I cleared out the flat, and there it was, and I wrote to the address on the back. I thought that nobody would be there. She answered in nine days. One line.
+MAI(sad): Bà thought Mum had got it. All that time, she thought Mum had read it and never answered.
+VERA(ashamed): I know. This spring I had to clear out the flat. I'd run out of drawers. So I wrote to the address on the back, and I thought nobody would be there. She answered in nine days. One line.
 VERA(warm): *Bring it when the moon is full. And order something.*
 MAI(smile): That sounds like her.
 MAI(moved): You came all this way to deliver a letter.
 VERA(warm): I'm a porter. It's the job.
-: She holds it out to me with both hands. Nobody's told her that you do it that way here.
+: She holds it out to me with both hands. Nobody's told her that's how you do it here.
 @else
 @layer 0
 : I hang it over the counter, where she can see it, and light it.
@@ -5848,8 +5870,8 @@ VERA(warm): Good.
 @ledger envelope
 : It's an airmail envelope, the thin kind. It's been handled so much that it's gone as soft as cloth. It's never been opened.
 : I know the handwriting. I've been reading it all night.
-: I run out to the corner. There's nobody. There's a pineapple on the step.
-MAI(sad): Bà thought that she'd read it. All that time. She thought Mum had read it and never answered.
+: I run out to the corner. There's nobody there. When I come back, there's a pineapple on the step.
+MAI(sad): Bà thought Mum had got it. All that time, she thought Mum had read it and never answered.
 @end
 @music ledger
 @layer 1
@@ -5888,8 +5910,8 @@ MAI(sad): That's mine.
 : She never washed it off.
 @scene attic old
 : At the very back there are three that aren't folded. They can't be. They're paper, and they're stiff, and they lean. 1990. 1989. 1988.
-MAI(smile): He did say that they were ugly.
-: On the tag of the first silk one, 1991, there's something under the year, in tiny letters. *Learned to make them fold. So that it will fit in a suitcase.*
+MAI(smile): He did say they were ugly.
+: On the tag of the first silk one, 1991, there's something under the year, in tiny letters. *Learned to make them fold, so it will fit in a suitcase.*
 : I count them twice. Thirty-eight. All of them the same fat little pyramid. All of them pink.
 : The letter's inside my jacket. I sit down on the floor underneath 1988, and I ring Prague.
 @sfx dial
@@ -5921,7 +5943,7 @@ HANH: Read me the end of it again. Not the lanterns. The sentence.
 MAI(moved): "And when you are tired of being gone, the light is on."
 HANH: She said the first half of that in the doorway. I had my suitcase in my hand.
 HANH: I've been carrying half a sentence for thirty-eight years.
-MAI(sad): She asked me, Mum. When I was eight. She asked me if you ever talked about here, and I said that you said the door was shut.
+MAI(sad): She asked me, Mum. When I was eight. She asked me if you ever talked about here, and I told her you'd said the door was shut.
 : I've been trying to say that since ten o'clock.
 HANH: You were eight.
 HANH: She asked you a question, and you told her the truth. That's more than either of us ever managed.
@@ -5931,7 +5953,7 @@ MAI(moved): Mum? There's something else. She didn't only say it the once. Hang o
 @faces off
 @scene attic open
 @sfx ribs
-: I open them. All of them, one after another, the whole way back along the beams, and I read her the years out loud.
+: I open them. All of them, one after another, the whole way along the beams, and I read her the years out loud.
 : When I get to the hatch there's a switch on the wall, an old black one, and a wire going up to the roof. She'd wired up every single one of them.
 @sfx switch
 @mood lit
@@ -5942,7 +5964,7 @@ MAI(moved): Mum? There's something else. She didn't only say it the once. Hang o
 HANH: What's that? Mai, what *is* all that?
 MAI(smile): It's your order, Mum. It says you never collected it.
 HANH: They're pink.
-HANH: They're all *pink*. I wanted a pink one every single year. She always said that pink was a waste of silk.
+HANH: They're all *pink*. I wanted a pink one every single year. She always said pink was a waste of paper.
 : She's laughing, and she's crying, and she's doing both of them exactly the way I do. I'd always wondered where I got that.
 HANH: What's that one at the front? The empty one?
 MAI(normal): That's this year's. She got as far as the frame.
@@ -5956,8 +5978,8 @@ HANH: You've got her hands. I've always said so.
 @amb shop
 @music craft
 @layer 0
-: I know where the frame is. I've had it in my hands. I thought that it was scrap.
-: There's no pink left on the shelf. There isn't a whole length of anything. There's what I've got left over from tonight, three pieces, and none of them match.
+: I know where the frame is. I've had it in my hands. I thought it was scrap.
+: There's a hand's width of pink left on the roll, and that's all. There isn't a whole length of anything. There's what I've got left over from tonight, three pieces, all of them the wrong shape.
 @if true vera
 VERA(warm): Give them to me. I know how this is done.
 : She sews them edge to edge, standing up, with red thread. She learned it from the inside of a coat.
@@ -5965,7 +5987,7 @@ VERA(warm): Give them to me. I know how this is done.
 : So I do what I'd do with a torn page. I put them edge to edge, and I sew.
 @end
 MAI(smile): *Lá lành đùm lá rách.*
-: I've propped the phone up against the pens, so that Mum can watch.
+: I've propped the phone up against the pens, so Mum can watch.
 HANH: Who taught you that?
 MAI(smile): A man with a boat.
 @hide vera mai
@@ -5980,16 +6002,16 @@ MAI(confused): Huh.
 : I put my hand on it. It's cold. I look for the wire. I look for the place where you'd put a candle.
 MAI(confused): Mum, who would've lit the one by the door?
 HANH: What one by the door?
-: Ông Tư thought that it was me. Vy thought that it was me. Věra stood underneath it for half an hour. I thought it was the neighbours.
+: Ông Tư thought it was me. Vy thought it was me. Věra stood underneath it for half an hour. I thought it was the neighbours.
 : It's two minutes past twelve. So the forty-ninth day was yesterday.
 : I find out how things are put together. It's what I do for a living. I decide not to look for the switch.
 MAI(moved): *Bà đi bình an.*
-: It means, go safely.
+: It means *go safely*.
 @mood hung
 @sfx warm
 @music whole
 @layer 1
-: I take the old lantern down, and I hang the new one on the same hook. It's three different colours, and it clicks when it turns. It lights up the door, and the step, and a bit of the street.
+: I take the old lantern down, and I hang the new one on the same hook. It's three pieces sewn together, and it clicks when it turns. It lights up the door, and the step, and a bit of the street.
 @if count 2
 HANH: What are you going to do, Mai? About the key?
 : The envelope's on the counter. It's got the coffee chain's name on it. It's eight hours till morning, and the door's been open all night.
@@ -6007,7 +6029,7 @@ MAI(smile): But I'm not coming back with nothing.
 @if true tu
 : The sign's under my arm, wrapped in a towel. Ông Tư held the ladder. Bà Nhàn held ông Tư.
 @else
-: The sign's under my arm, wrapped in a towel. Ông Tư held the ladder, and told me that I was doing it wrong.
+: The sign's under my arm, wrapped in a towel. Ông Tư held the ladder, and told me I was doing it wrong.
 @end
 @if true vy
 : Vy sent me a photo from the bus. Six boxes of noodles, and four strangers, eating.
@@ -6037,7 +6059,7 @@ MUM(shaking): That's the sign.
 MAI(moved): It's yours. It says *whole*.
 MUM(open): I know what it says.
 : She comes across, and she goes along the window from one end to the other with her finger on the glass, reading the tags. Her lips move. 1988. 1989. 1990.
-: She stops at the one in the middle, which isn't pink at all.
+: She stops at the one in the middle, the one with the seams.
 MUM(open): That's a terrible seam.
 @if true vera
 VERA(stern): It is a perfectly regular seam.
@@ -6052,7 +6074,7 @@ MAI(smile): I did it in the dark.
 : I give her the card that came in the morning post. It's got a grey stamp, and one line on it. *Are you warm enough? V. K.*
 : She reads it three times. Then she stands it up in the window, right in the front, where you can see it from the tram.
 MUM(shaking): Has she got a telephone?
-MAI(smile): She's coming on Thursday. She wouldn't say what time. She said that she'd be early.
+MAI(smile): She's coming on Thursday. She wouldn't say what time. She said she'd be early.
 @end
 : Later, when the snow's stopped, Mum asks me for the order book, and a pen.
 @hide mai vera hanh
@@ -6094,9 +6116,9 @@ MUM(shaking): She was standing just there. Where you are.
 VERA(warm): *Hạnh.*
 : She says it perfectly. She's been practising.
 MUM(shaking): You've still got that *coat*.
-VERA(touched): It's warm. Come in. You'll catch your death.
+VERA(touched): It's warm. Come in. You're letting the mosquitoes in.
 @else
-: There's a grey coat hanging on the back of the door. Its owner came back for it, the morning after. Then she came back for her pineapple. She's in the kitchen now, pretending that she can't hear us.
+: There's a grey coat hanging on the back of the door. Its owner came back the next morning for her pineapple, and she hasn't left yet. She's in the kitchen now, pretending she can't hear us.
 MUM(shaking): Is that...
 MAI(smile): She says she'll come out when the kettle's boiled. She's boiled it four times.
 @end
@@ -6120,7 +6142,7 @@ MAI(smile): She says she'll come out when the kettle's boiled. She's boiled it f
 @else
 HANH: I can't come, Mai.
 MAI(sad): I know.
-HANH: I've got my coat on. I'm standing in the hall. But I wouldn't know where to put my feet.
+HANH: I've got my coat on. I'm standing here at the shop door. But I wouldn't know where to put my feet.
 MAI(moved): It's all right, Mum.
 HANH: Don't leave them up there, though. She's kept them in the dark for long enough. Somebody ought to have them.
 @hide mai
@@ -6130,11 +6152,11 @@ HANH: Don't leave them up there, though. She's kept them in the dark for long en
 @music downstream
 : So I carry them down. It takes eleven trips. By five in the morning they're hanging the whole length of the street, thirty-eight of them, all pink, and people are coming out in their slippers to look.
 : I tell everybody the same thing. Take one. It's been paid for.
-: Ông Tư takes 1988. He says that it's still the ugliest lantern he has ever seen in his life, and he won't hear of swapping it.
+: Ông Tư takes 1988. He says it's still the ugliest lantern he has ever seen in his life, and he won't hear of swapping it.
 @if true vy
-: Vy takes 2008, because that's how old she is. She's got it on the front of her rucksack, and six boxes of noodles, and a father who won't let go of the strap.
+: Vy takes 2008. It's the same age as she is. She's got it on the front of her rucksack, and six boxes of noodles, and a father who won't let go of the strap.
 @else
-: Vy takes 2008, because that's how old she is. Her dad carries it for her, and the rucksack, and two boxes of noodles. He's asking her how you say *have you eaten yet* in a text message.
+: Vy takes 2008. It's the same age as she is. Her dad carries it for her, and the rucksack, and two boxes of noodles. He's asking her how you say *have you eaten yet* in a text message.
 @end
 @if true vera
 : Věra takes 1990. She holds it in both hands. Somebody must have told her.
@@ -6142,7 +6164,7 @@ HANH: Don't leave them up there, though. She's kept them in the dark for long en
 : There's a woman in a grey coat on the corner, not coming any closer. I take 1990 over to her. I don't say anything, and she doesn't either. She undoes her top button.
 @end
 : After that it's children, mostly.
-: I hold the phone up as high as I can, so that Mum can see. It's pink all the way down to the river, and it's moving.
+: I hold the phone up as high as I can, so Mum can see. It's pink all the way down to the river, and it's moving.
 HANH: Look at it. *Look* at it.
 HANH: Read me the end again.
 MAI(moved): "And when you are tired of being gone, the light is on."
@@ -6155,7 +6177,7 @@ HANH: What time does your plane get in? I'll come and fetch you.
 @clock 08:00
 : At eight o'clock a polite young man from the coffee chain gives me a receipt for the key. He asks if there's anything he ought to know about the building.
 MAI(smile): It floods. Keep the good things upstairs.
-: I've got one suitcase, and the order book, and one lantern. It's three different colours. I fold it up like an umbrella. It fits.
+: I've got one suitcase, and the order book, and one lantern, with three seams in it. I fold it up like an umbrella. It fits.
 @hide mai
 @ledger e1
 @ending 1
@@ -6172,17 +6194,17 @@ const ORDERS={
   vera:{who:'Věra',title:'For Věra, from far away',words:['Forgive me.','It came late. It came.','Rest in peace.','Thank you for everything.'],ans:{frame:'round',silk:'red',words:'It came late. It came.'},said:'What she said'}};
 ORDERS.last={who:'H.',title:'For H., who hasn\'t collected',words:[],ans:null,said:'Left over'};
 const ENDINGS={1:['Downstream','Two of your three guests, or all of them, go home with a lantern that was made for somebody else.'],2:['Carried','Listen well to at least two of your guests. Then lock the door.'],3:['The Door Stays Open','Listen well to at least two of your guests. Then leave it open.']};
-const HINTS=['Open the frame. Don\'t force it. Bamboo remembers.','Now the silk. Pull it tight, and then a little more.','Words go last. Keep them short.','Everything it needs. Light it when you\'re ready.'];
+const HINTS=['Open the frame. Don\'t force it. Bamboo remembers.','Now the silk. Pull it tight, and then a little more.','Words go last. Keep them short.','That\'s everything it needs. Light it when you\'re ready.'];
 const LEDGER={
   orders:{date:'Friday 25 September 2026',moon:'full moon, eighth month',rows:[['Tư, the boatman','Paid.'],['The noodle girl','Paid.'],['The lady who wrote from far away','Paid.']],foot:'Ask them. Then listen.'},
   h1988:{date:'25 September 1988',moon:'full moon, eighth month',lines:['H.','One lantern. Dumpling frame.','Paper. Pink, if I can get it.','Paid.'],stamp:'Not collected'},
-  july:{date:'30 July 2026',lines:['The noodle girl says it\'s books.','She has H.\'s jaw when she lies.','I told H., if you go, then stay gone.','I have had thirty-eight years','to find the rest of that sentence.']},
+  july:{date:'30 July 2026',lines:['The noodle girl says she failed her exams.','She has H.\'s jaw when she lies.','I told H., if you go, then stay gone.','I have had thirty-eight years','to find the rest of that sentence.']},
   last:{date:'6 August 2026',lines:['The letter never reached her.','Two stubborn women, each of us waiting','for the other one to speak.','I could telephone. But I said it to her face,','so I will unsay it to her face.','When the moon is full, I will ask her to come.']},
   letter:{kind:'letter',cue:3,lines:['Hạnh,','I am better with bamboo than with words, so this will be short.','The day you left I said, if you go, then stay gone. I was angry, and I stopped too early. There was more to the sentence. I have been carrying the rest of it for two years.','The rest is: and when you are tired of being gone, the light is on.','I made you a lantern last year, and the year before. They are ugly. This year\'s is less ugly. You do not have to come for them. I only want you to know that there is an order here in your name, and it is paid.'],sign:'Mother'},
   e1:{date:'26 September 2026',by:'Mai',lines:['H.','Thirty-eight lanterns. Given.','One more, by hand.'],stamp:'Given'},
   e2:{date:'12 December 2026',by:'Hạnh',lines:['H.','Thirty-nine lanterns.','Paid.','I counted them.'],stamp:'Collected, by hand'},
   e3:{date:'29 September 2026',by:'Hạnh',lines:['H.','Thirty-nine lanterns.','Paid.','Late.'],stamp:'Collected'},
-  note:{kind:'slip',lines:['It came in October 1990. Your mother had already gone to Prague. I promised I would send it on.','I was a coward for thirty-six years. Please be quicker.'],sign:'V. K.'},
+  note:{kind:'slip',lines:['It came in October 1990. Your mother had already gone to Prague. I promised to send it on, and I did not.','I was a coward for thirty-six years. Please be quicker.'],sign:'V. K.'},
   envelope:{kind:'mail',to:['Hạnh','Ubytovna, 2. patro','Československo'],from:'Lành, tiệm đèn, Hội An, Việt Nam',mark:'3.10.1990'}};
 
 /* ===== [ÂM] Nhạc và tiếng động tạo bằng Web Audio, không dùng file thu sẵn ===== */
@@ -6281,7 +6303,7 @@ const store={ok:true,get(k){try{return JSON.parse(localStorage.getItem('tll_'+k)
 // Thêm ngôn ngữ: khai báo ở LANGS, rồi điền bảng TR[mã] = {'câu tiếng Anh':'bản dịch'}. Thiếu câu nào thì tự dùng tiếng Anh.
 const LANGS={en:'English'},TR={};let LANG='en';const _=s=>(TR[LANG]&&TR[LANG][s])||s;
 const OPT=Object.assign({cps:46,auto:1.6,size:1,m:.7,s:.8,a:.6,q:'auto',rm:matchMedia('(prefers-reduced-motion:reduce)').matches,click:true},store.get('set')||{});
-const CREDIT={author:'Kingvua009',event:'Made for the Ren\'Ai competition at Akicon 2027.',ai:'AI tools: Claude Code by Anthropic (story, code, graphics and music).'};
+const CREDIT={author:'Kingvua009',event:'Made for the Ren\'Ai competition at Akicon 2027.',ai:'AI tools: Claude Code by Anthropic, with the Claude Opus model (story, code, graphics and music).'};
 function applyOpt(){document.documentElement.style.setProperty('--ts',[.88,1,1.18][OPT.size]);document.body.classList.toggle('rm',!!OPT.rm);GFX.reduce(!!OPT.rm);AU.vol({m:OPT.m,s:OPT.s,a:OPT.a});store.set('set',OPT);}
 // *nghiêng* -> thẻ em; dựng bằng nút DOM nên không chèn được HTML lạ
 function rich(host,s,chars){let em=false;host.textContent='';s.split('*').forEach(seg=>{if(seg){const p=em?el('em'):document.createDocumentFragment();if(chars){for(const w of seg.split(/(\s+)/)){if(!w)continue;const b=/\s/.test(w)?null:el('span','w');for(const ch of w){const c=el('span','c',ch);(b||p).appendChild(c);chars.push(c);}if(b)p.appendChild(b);}}else p.appendChild(document.createTextNode(seg));host.appendChild(p);}em=!em;});}
@@ -6310,7 +6332,7 @@ let S=newState(),mode='splash',seen=new Set(store.get('seen')||[]),auto=false,sk
 const snap=()=>{const l=labOf(S.pc);return{ver:VER,lab:l,off:S.pc-LAB[l],v:S.v,st:S.st,log:S.log.slice(-60),at:Date.now()};};
 function valid(d){return !!(d&&d.ver===VER&&Object.hasOwn(LAB,d.lab)&&Number.isInteger(d.off)&&d.off>=0&&LAB[d.lab]+d.off<OPS.length&&d.v&&d.v.lis&&d.v.notes&&d.v.made&&d.st&&d.st.cast&&Array.isArray(d.log));}
 const autosave=()=>store.set('auto',snap());
-function load(d){if(!valid(d)){toast(_('That save can\'t be read. It was left as it is.'));return false;}d=JSON.parse(JSON.stringify(d));halt();S={pc:LAB[d.lab]+d.off,v:d.v,st:{...ST0(),...d.st},log:d.log};closeAll();$('menu').hidden=true;mode='play';fade(()=>{applyStage();run();});return true;}
+function load(d){if(!valid(d)){toast(_('That save can\'t be read. Nothing has been changed.'));return false;}d=JSON.parse(JSON.stringify(d));halt();S={pc:LAB[d.lab]+d.off,v:d.v,st:{...ST0(),...d.st},log:d.log};closeAll();$('menu').hidden=true;mode='play';fade(()=>{applyStage();run();});return true;}
 function halt(){runId++;$('cast').classList.remove('wide','away');clearTimeout(timer);typing=null;skip=false;auto=false;busy=false;hud();CRAFT.abort();for(const i of['choices','ledger','card','endcard'])$(i).hidden=true;pic('');$('box').classList.remove('on');}
 
 /* ===== [MÁY] Sân khấu ===== */
@@ -6329,7 +6351,7 @@ function speak(k){for(const d of $('cast').children)d.classList.toggle('dim',!!k
 setInterval(()=>{if(document.hidden||OPT.rm)return;for(const d of document.querySelectorAll('.ch.on')){if(Math.random()>.33)continue;const k=d.id.slice(3),f=d.dataset.f,h=d.querySelector('.fc');h.innerHTML=CHARS.face(k,f,.02);setTimeout(()=>{if(d.dataset.f===f)h.innerHTML=CHARS.face(k,f);},120);}},1500);
 
 /* ===== [MÁY] Chạy kịch bản ===== */
-function test(c){if(c[0]==='count')return['tu','vy','vera'].filter(k=>(S.v.made[k]||{}).ok).length>=+c[1];const m=S.v.made[c[1]]||{};return c[0]==='true'?!!m.ok:c[0]==='hit'?!!(m.hit&&m.hit[c[2]]):false;}
+function test(c){if(c[0]==='heard')return S.v.lis[c[1]+'.'+c[2]]==='clear';if(c[0]==='count')return['tu','vy','vera'].filter(k=>(S.v.made[k]||{}).ok).length>=+c[1];const m=S.v.made[c[1]]||{};return c[0]==='true'?!!m.ok:c[0]==='hit'?!!(m.hit&&m.hit[c[2]]):false;}
 function run(){const id=runId;for(let g=0;g<400;g++){if(id!==runId)return;const o=OPS[S.pc],a=o.a;switch(o.o){
   case'say':say(o);return;
   case'choice':choose(o);return;
@@ -6432,7 +6454,7 @@ function closeAll(){if(panel){panel='';ret=null;$('modal').hidden=true;}}
 const when=t=>new Date(t).toLocaleString(LANG==='en'?'en-GB':LANG,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
 const PANEL={
   log(b){if(!S.log.length)b.appendChild(el('p','none',_('Nothing yet.')));S.log.forEach(l=>{const p=el('div','lg'+(l.n==='>'?' me':l.n?'':' nar'));if(l.n&&l.n!=='>')p.appendChild(el('b','',_(l.n)));const q=el('p');rich(q,_(l.t));p.appendChild(q);b.appendChild(p);});},
-  notes(b){$('b-notes').classList.remove('new');const n=S.v.notes,k=Object.keys(n);if(!k.length)b.appendChild(el('p','none',_('Blank so far. Mai writes down what people say, not what she thinks it means.')));k.forEach(w=>{b.appendChild(el('h3','',_(ORDERS[w].who)));n[w].forEach(t=>{const p=el('p','nt');rich(p,_(t));b.appendChild(p);});});},
+  notes(b){$('b-notes').classList.remove('new');const n=S.v.notes,k=Object.keys(n);if(!k.length)b.appendChild(el('p','none',_('Blank so far. Mai writes down what people say and do, not what she thinks it means.')));k.forEach(w=>{b.appendChild(el('h3','',_(ORDERS[w].who)));n[w].forEach(t=>{const p=el('p','nt');rich(p,_(t));b.appendChild(p);});});},
   set(b){const row=(t,h)=>{const l=el('label','row');l.appendChild(el('span','',_(t)));l.appendChild(h);b.appendChild(l);},rng=(k,mn,mx,st,fmt)=>{const w=el('div','rng'),i=el('input'),o=el('output');i.type='range';i.min=mn;i.max=mx;i.step=st;i.value=OPT[k];const f=()=>o.textContent=fmt(+i.value);f();i.oninput=()=>{OPT[k]=+i.value;f();applyOpt();};i.onchange=()=>{if(k==='s')AU.sfx('clue');};w.appendChild(i);w.appendChild(o);return w;},
       seg=(k,o,cb)=>{const w=el('div','seg');o.forEach(([v,t])=>{const x=el('button','',_(t));x.setAttribute('aria-pressed',OPT[k]===v);x.onclick=e=>{e.preventDefault();OPT[k]=v;[...w.children].forEach(y=>y.setAttribute('aria-pressed',y===x));AU.sfx('pick');applyOpt();cb&&cb(v);};w.appendChild(x);});return w;},pc=v=>Math.round(v*100)+'%';
     row('Text speed',rng('cps',16,120,2,v=>v>=120?_('Instant'):v+' '+_('letters/s')));row('Auto speed',seg('auto',[[2.4,'Slow'],[1.6,'Normal'],[.9,'Fast']]));row('Text size',seg('size',[[0,'Small'],[1,'Medium'],[2,'Large']]));row('Music',rng('m',0,1,.05,pc));row('Effects',rng('s',0,1,.05,pc));row('Street and river',rng('a',0,1,.05,pc));row('Page-turn sound',seg('click',[[true,'On'],[false,'Off']]));
@@ -6445,7 +6467,7 @@ const PANEL={
   pause(b){const B=(t,f,c)=>{const x=el('button',c||'ghost',_(t));x.onclick=f;b.appendChild(x);};B('Keep reading',closeP,'main');B('Save',()=>openP('save'));B('Load',()=>openP('load'));B('Settings',()=>openP('set'));B('About and credits',()=>openP('about'));B('Title screen',()=>openP('quit'));},
   quit(b){b.appendChild(el('p','',_('Your place is saved automatically. Continue will bring you back to this line.')));const y=el('button','main',_('Go to the title screen'));y.onclick=()=>{closeAll();toMenu();};const n=el('button','ghost',_('Stay'));n.onclick=closeP;b.append(y,n);},
   about(b){const P=(t,c)=>b.appendChild(el('p',c,t)),H=t=>b.appendChild(el('h3','',t));P(CREDIT.event,'lead');H(_('Author'));P(CREDIT.author);H(_('Tools'));P(CREDIT.ai);P(_('Graphics engine: three.js r188, used under the MIT License. Copyright © 2010-2026 three.js authors.'));P(_('Lighting, particle and sound code grew out of Relaxing 3D Aquarium, an earlier project by the same author.'));H(_('Pictures and sound'));P(_('Everything you see and hear is generated by code inside this file. There are no outside images, recordings or fonts. The instruments are synthesised and only suggest the real ones: đàn tranh, đàn bầu, bamboo flute and festival drum.'));
-    H(_('A note on the story'));P(_('The people and the shop are invented. The lanterns of Hội An, the floods, the proverb and the nineteen-year moon are real. Folding silk lanterns appeared in Hội An around 1990, so the lanterns of 1974 and 1988 in this story are paper ones. Young people from Vietnam did work in the cotton mills of northern Bohemia in the 1980s.'));const d=el('details'),s=el('summary','',_('three.js license (MIT)')),t=el('pre','',$('mit').textContent.trim());d.append(s,t);b.appendChild(d);}};
+    H(_('A note on the story'));P(_('The people and the shop are invented. The lanterns of Hội An, the floods, the proverb and the nineteen-year moon are real. Folding silk lanterns appeared in Hội An around 1990, so the lanterns of 1974 and 1988 in this story are paper ones. Young people from Vietnam did work in the textile mills of northern Bohemia in the 1980s.'));const d=el('details'),s=el('summary','',_('three.js license (MIT)')),t=el('pre','',$('mit').textContent.trim());d.append(s,t);b.appendChild(d);}};
 function slots(b,sv){const A=store.get('auto'),L=store.get('slots')||[];const line=(d,i)=>{const x=el('button','slot');const g=valid(d);x.appendChild(el('i','',i<0?_('Auto'):i+1));const t=el('div');if(g){t.appendChild(el('b','',_(META[d.lab].t||d.lab)+' · '+(d.st.clock||META[d.lab].clock||'')));const q=d.log[d.log.length-1];t.appendChild(el('p','',q?plain(_(q.t)):''));t.appendChild(el('small','',when(d.at)));}else t.appendChild(el('b','em',d?_('Unreadable save'):_('Empty')));x.appendChild(t);x.disabled=!sv&&!g;
       x.onclick=()=>{if(sv){const a=store.get('slots')||[];if(valid(a[i])&&!x.dataset.sure){x.dataset.sure=1;x.classList.add('sure');x.querySelector('b').textContent=_('Overwrite? Click again.');return;}a[i]=snap();for(let k=0;k<6;k++)if(a[k]===undefined)a[k]=null;if(store.set('slots',a)){AU.sfx('save');toast(_('Saved.'));}else toast(_('This browser won\'t let the game save.'));b.textContent='';slots(b,true);}else load(d);};b.appendChild(x);};
   if(!sv)line(A,-1);for(let i=0;i<6;i++)line(L[i],i);if(!store.ok)b.appendChild(el('p','none',_('This browser won\'t let the game save. You can still play to the end.')));}

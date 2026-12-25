@@ -51,6 +51,7 @@ Mỗi cuộc trò chuyện có **ba khoảnh khắc lắng nghe**, mỗi khoản
 | Đổi chủ đề hoặc pha trò | Khách lảng đi, manh mối mờ và có thêm bẫy |
 
 - Chọn cách đáp nào thì **manh mối mờ vẫn luôn xuất hiện**, nên người chơi để ý vẫn có thể làm đúng. Đáp hay chỉ khiến việc đó dễ hơn.
+- Vài câu lúc trao đèn thay đổi theo việc người chơi đã nghe được chuyện gì, nên khách không bao giờ nhắc tới điều chưa kể.
 - **Sổ tay của Mai** tự ghi lại nguyên văn câu khách nói, không ghi đáp án. Mở được bất cứ lúc nào, kể cả khi đang làm đèn.
 - "Im lặng" là một lựa chọn thật, hiển thị là *(Say nothing.)*, và đôi khi là lựa chọn tốt nhất.
 
@@ -149,7 +150,7 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Công cụ: three.js r188 (giấy phép MIT, kèm nguyên văn), Web Audio API
 - Mã nền tảng đồ họa và âm thanh: của tác giả, phát triển từ dự án *Relaxing 3D Aquarium*
 - Hình và nhạc: tạo bằng code trong file, không dùng tài nguyên bên ngoài
-- Khai báo AI: đúng một dòng, nằm ở `CREDIT.ai` trong `index.html`. Trước khi nộp cần thêm tên mô hình, vì thể lệ yêu cầu cả dịch vụ lẫn mô hình
+- Khai báo AI: đúng một dòng ghi cả dịch vụ lẫn mô hình, nằm ở `CREDIT.ai` trong `index.html`, hiện ở màn About và màn kết
 - Bản tiếng Séc: dịch bằng AI, tên người rà lại nếu có
 
 ## 10. Tiêu chí kiểm tra (bước 5)
