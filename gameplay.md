@@ -83,7 +83,7 @@ Tên lụa trong game là tên trung tính (*Teal*, *Marigold*) chứ không ph�
 
 **Ghép trang giấy:** ở cao trào, người chơi kéo lá thư lên cho mép trên khít với mép dưới của trang sổ 1988. Khi khít, câu bị cắt đôi thành trọn vẹn và nốt nhạc còn thiếu của cả game vang lên.
 
-**Chạm vào cảnh:** rê chuột qua đèn, rèm lụa thì chúng đu theo; bấm gần chiếc đèn hay mặt sông thì đèn lắc, nước gợn. Chỉ để vui mắt, không ảnh hưởng tới truyện và cú bấm vẫn đọc tiếp như thường.
+**Chạm vào cảnh:** rê chuột qua đèn, rèm lụa thì chúng đu theo; bấm gần chiếc đèn hay mặt sông thì đèn lắc, nước gợn, kèm tiếng lụa khẽ và tiếng giọt nước. Chỉ để vui mắt vui tai, không ảnh hưởng tới truyện và cú bấm vẫn đọc tiếp như thường.
 
 **Không bắt buộc khéo tay:** thao tác kéo và giữ đều thay được bằng một cú bấm hoặc phím Enter.
 
@@ -212,5 +212,10 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 
 - Chơi trọn bằng giao diện thật tới cả ba kết: tiếng Anh bằng chuột, tiếng Việt bằng phím, tiếng Séc trên trình duyệt không có WebGL. Không lỗi console, không có yêu cầu mạng.
 - Đổi mức hình, đổi cỡ cửa sổ, bật *Giảm chuyển động*, và làm mất WebGL của chân dung giữa chừng: game chạy tiếp bình thường.
+
+**Đã chạy cho bản nâng cấp âm thanh, trên Chromium:**
+
+- Chơi trọn bằng giao diện thật tới cả ba kết, mỗi kết một thứ tiếng, trên trình duyệt không có WebGL: cảnh nào cũng đúng nhạc và tiếng nền, không lỗi console, không có yêu cầu mạng.
+- Có WebGL: nhạc menu vào được, chạm mặt sông có tiếng giọt. Số đo độ lớn, độ chói, cao độ nằm ở mục 6 của `music.md`.
 
 **Chưa chạy:** Edge, Firefox, máy Windows thật, và người chơi thật.
