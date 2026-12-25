@@ -1,6 +1,6 @@
 # The Last Lantern: Cốt truyện
 
-> Trạng thái: **đã duyệt**. Mở đầu và ba chương đã có trong `index.html`. Còn cao trào và ba kết thúc. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
+> Trạng thái: **đã duyệt**. Toàn bộ truyện, từ mở đầu tới ba kết thúc, đã có trong `index.html`. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
 
 ## 1. Tóm tắt
 
@@ -56,7 +56,7 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 
 ## 4. Dàn ý
 
-Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn. Mở đầu và ba chương hiện dài 4.000–4.560 từ tùy nhánh.
+Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn. Một lượt chơi hiện dài 5.300–6.000 từ tùy nhánh.
 
 ### Mở đầu: "Closing Time" (17:45, khoảng 600 từ)
 
@@ -131,14 +131,16 @@ Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòn
 
 *Văn hóa: màu trắng trong tang lễ, lao động Việt ở Tiệp Khắc, chu kỳ 19 năm của trăng.*
 
-### Cao trào: "The Last Lantern" (23:30, khoảng 500 từ)
+### Cao trào: "The Last Lantern" (23:30, khoảng 850 từ)
 
-1. Mai không mở thư. Thư đề tên mẹ. Cô gọi về Praha, và mẹ bảo cô đọc.
-2. Trên gác: 38 chiếc đèn, mỗi năm một chiếc. Ba chiếc đầu bằng giấy dó, cứng và méo. Ba mươi lăm chiếc sau bằng lụa, gấp lại như những chiếc ô.
-3. Chiếc thứ 39 mới có khung. Mai căng lên đó ba mảnh lụa thừa của đêm nay, **đúng ba màu người chơi đã chọn**.
-4. Nửa đêm. Đèn trước cửa tắt. Chiếc đèn vá sáng lên.
+1. Trên gác: 38 chiếc đèn hồng, mỗi năm một chiếc. Mai đọc thẻ năm ngược về trước. Chiếc 2007 còn dấu tay lấm bùn của cô. Ba chiếc trong cùng bằng giấy dó, cứng và méo. Trên thẻ 1991 có dòng: *"Learned to make them fold. So that it will fit in a suitcase."*
+2. Mai không mở thư, vì thư đề tên mẹ. Cô gọi về Praha, và mẹ bảo cô mở ra đọc.
+3. Mai thú nhận câu nói năm tám tuổi. Mẹ đáp: *"You told her the truth. That's more than either of us ever managed."*
+4. Mai bung hết các đèn rồi bật công tắc. Đèn sáng dần từ năm 1988 ra phía cửa gác.
+5. Chiếc thứ 39 mới có khung. Mai căng lên đó ba mảnh lụa thừa của đêm nay, **đúng ba màu người chơi đã chọn**. Nếu Věra ở lại thì bà là người khâu.
+6. Nửa đêm. Đèn trước cửa tắt, sờ vào thấy lạnh. Mai treo chiếc đèn vá lên đúng cái móc đó.
 
-**Lá thư (bản nháp):**
+**Lá thư:**
 
 > Hạnh,
 >
@@ -148,7 +150,7 @@ Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòn
 >
 > The rest is: and when you are tired of being gone, the light is on.
 >
-> I made you a lantern last year, and the year before. They are ugly. This year's is less ugly. You do not have to come for them. I only want you to know there is an order here in your name, and it is paid.
+> I made you a lantern last year, and the year before. They are ugly. This year's is less ugly. You do not have to come for them. I only want you to know that there is an order here in your name, and it is paid.
 >
 > Mother
 
@@ -161,7 +163,7 @@ Hai yếu tố quyết định: số **đèn thật lòng** (0–3) và lựa ch
 | Điều kiện | 0–1 đèn thật lòng | Từ 2 đèn, chọn *"Lock the door."* | Từ 2 đèn, chọn *"Leave it open."* |
 | Tiệm | Đóng cửa, giao chìa khóa | Đóng cửa, tấm biển "Lành" theo Mai về Praha | Mai gọi cho người mua, từ chối bán |
 | 38 chiếc đèn | Mai treo dọc phố, hàng xóm và trẻ con mỗi người nhận một chiếc | 35 chiếc gấp nằm gọn trong vali, ba chiếc giấy ôm trên tay | Chờ đúng người đến lấy |
-| Hạnh | Xem cả con phố sáng đèn qua điện thoại, nhờ Mai đọc lại câu cuối của thư | Mở cửa tiệm may, thấy cửa sổ đầy đèn trong tuyết tháng Mười Hai | Ba đêm sau đứng trước cửa, chưa dám bước vào |
+| Hạnh | Xem cả con phố sáng đèn qua điện thoại, nhờ Mai đọc lại câu cuối của thư, và lần đầu tiên hứa ra sân bay đón con | Mở cửa tiệm may, thấy cửa sổ đầy đèn trong tuyết tháng Mười Hai | Ba đêm sau đứng trước cửa, chưa dám bước vào |
 | Câu chốt trong sổ | *"H. Thirty-eight lanterns. Given."* | *"H. Collected, by hand."* | *"H. Collected."*, do chính Hạnh ký |
 | Cảm xúc | Buông nhẹ | Ấm, đoàn tụ | Trở về |
 
@@ -172,7 +174,9 @@ Kết 3, trước cửa tiệm:
 > **HẠNH:** How much?
 > **MAI:** Stay for breakfast.
 
-Trong mỗi kết, những vị khách đã nhận đèn thật lòng xuất hiện lại ở đoạn cuối.
+Kết 1 giữ lại chiếc đèn vá: Mai gấp nó vào vali mang về cho mẹ. Kết 3 khép bằng câu: *"I go to bed, and I leave the light on."*
+
+Trong mỗi kết, cả ba vị khách đều xuất hiện lại, lời kể khác nhau tùy chiếc đèn họ nhận. Věra gặp lại Hạnh trong kết 2 và 3.
 
 ## 6. Đoạn giới thiệu nộp bài (tiếng Anh)
 

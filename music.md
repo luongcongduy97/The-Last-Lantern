@@ -1,6 +1,6 @@
 # The Last Lantern: Nhạc và âm thanh
 
-> Trạng thái: **đã duyệt**. Đã có trong `index.html`: *Lành*, *Closing Time*, *The Boatman*, *Afters*, *Red Lining*, *Bamboo and Silk*, *Not Collected*, năm tiếng nền và các hiệu ứng của ba chương. Còn *The Rest of the Sentence* và nhạc ba kết. Toàn bộ âm thanh tạo bằng Web Audio trong `index.html`, không dùng file thu sẵn. Giai điệu đều viết mới.
+> Trạng thái: **đã duyệt**. Đã có trong `index.html`: *Lành*, *Closing Time*, *The Boatman*, *Afters*, *Red Lining*, *Bamboo and Silk*, *Not Collected*, *The Rest of the Sentence*, nhạc ba kết, *Lành (whole)*, và toàn bộ tiếng nền, hiệu ứng. Toàn bộ âm thanh tạo bằng Web Audio trong `index.html`, không dùng file thu sẵn. Giai điệu đều viết mới.
 
 ## 1. Ý tưởng chính: một câu nhạc chưa hết
 
@@ -37,9 +37,9 @@ Thang ngũ cung Rê (D F G A C), nhịp 4/4, 66 BPM:
 | Chương 3 | *Red Lining* | 56 | Piano nỉ, đàn bầu vào sau | Lạnh rồi ấm |
 | Làm đèn | *Bamboo and Silk* | 66 | Ba bè mở dần theo khung, lụa, lời ước | Tập trung, dễ chịu |
 | Đọc sổ | *Not Collected* | 50 | Đàn bầu độc tấu | Riêng tư |
-| Lá thư | *The Rest of the Sentence* | 60 | Bắt đầu gần như im lặng, **nốt D4 cuối vang lên** | Khép lại |
-| Kết 1 | *Downstream* | 66 | Đàn tranh, sáo, tiếng phố | Buông |
-| Kết 2 | *Carried* | 66 | Piano nỉ và đàn tranh cùng chơi "Lành" | Hai nơi thành một |
+| Lá thư | *The Rest of the Sentence* | 54 | Bắt đầu gần như im lặng, **nốt D4 cuối vang lên** | Khép lại |
+| Kết 1 | *Downstream* | 62 | Đàn tranh, sáo, tiếng phố | Buông |
+| Kết 2 | *Carried* | 62 | Piano nỉ và đàn tranh cùng chơi "Lành" | Hai nơi thành một |
 | Kết 3 | *The Door Stays Open* | 72 | Đủ bè | Trở về |
 | Credits | *Lành (whole)* | 66 | Chủ đề trọn vẹn, đủ nốt cuối | Yên |
 
@@ -56,7 +56,8 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 | Trong tiệm | Phố nghe qua vách (lọc thấp 500 Hz), quạt trần, gỗ cọt kẹt thưa |
 | Quán cao lầu | Nồi nước sôi, tiếng khách, trống xa |
 | Phố khuya | Gần như im, dế thưa |
-| Gác xép | Gần như im, tiếng mưa bụi trên ngói |
+| Gác xép | Gần như im |
+| Rạng sáng Hội An | Chim hót, chổi quét |
 | Praha mùa đông (kết 2) | Gió khẽ, tàu điện xa |
 
 ## 5. Hiệu ứng
@@ -75,6 +76,9 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 | Đèn trước cửa tắt | Tắt mọi tiếng nền trong 1,5 giây |
 | Chú Thành tắt bếp, chạy theo Vy | Bếp ga tắt; dép nhựa đập trên đá, nhỏ dần |
 | Cuối chương 3 | Ván gác xép kêu |
+| Gọi về Praha | Chuông chờ; máy may chậm dần rồi dừng |
+| 38 chiếc đèn sáng | Công tắc, rồi 38 nốt đàn tranh đi lên theo từng năm |
+| Praha | Chuông tàu điện |
 | Lưu xong | Con dấu đóng xuống giấy |
 
 ## 6. Kỹ thuật
@@ -93,4 +97,4 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 - Vang bằng `ConvolverNode`, dùng một xung tự sinh dài 2,2 giây.
 - Ba bus riêng cho nhạc, hiệu ứng, tiếng nền, nối với ba thanh âm lượng.
 
-**Giới hạn:** đỉnh không vượt −1 dBFS. Khi có lời thoại, nhạc giảm 3 dB. Đã đo: bảy bản nhạc có đỉnh từ −10 đến −6 dB và độ lớn đều nhau (RMS −23 đến −20 dB).
+**Giới hạn:** đỉnh không vượt −1 dBFS. Khi có lời thoại, nhạc giảm 3 dB. Đã đo: mười hai bản nhạc có đỉnh không quá −5,8 dB, độ lớn từ −23 đến −19,5 dB RMS. Riêng nhạc lá thư cố ý nhỏ (−29 dB).

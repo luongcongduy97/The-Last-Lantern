@@ -1,6 +1,6 @@
 # The Last Lantern: Cách chơi
 
-> Trạng thái: **đã duyệt**. Mở đầu và ba chương đã có trong `index.html`.
+> Trạng thái: **đã duyệt**. Toàn bộ game đã có trong `index.html`, trừ bản tiếng Séc và tiếng Việt.
 
 ## 1. Vòng chơi
 
@@ -77,6 +77,8 @@ Tên lụa trong game là tên trung tính (*Teal*, *Marigold*) chứ không ph�
 
 **Màu lụa không phải trang trí:** ba màu người chơi chọn sẽ được ghép thành chiếc đèn cuối cùng.
 
+**Chiếc đèn thứ 39:** khung bánh ú và ba mảnh lụa đã có sẵn, người chơi căng lụa rồi chọn một trong bốn câu: ba câu đã viết cho ba vị khách, hoặc *The light is on.* Không có đáp án sai. Câu đã chọn được treo cùng chiếc đèn trong các cảnh kết.
+
 **Không bắt buộc khéo tay:** thao tác kéo và giữ đều thay được bằng một cú bấm hoặc phím Enter.
 
 ### Đáp án
@@ -117,7 +119,7 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mỗi bản lưu có số phiên bản và được kiểm tra trước khi tải. Bản lưu hỏng bị bỏ qua, không làm treo game.
 - Bản lưu ghi mã câu thoại thay vì nội dung chữ, nên đổi ngôn ngữ giữa chừng vẫn đúng chỗ.
 
-**Chơi lại:** menu chính có phần *Chapters*, mở dần theo chương đã tới. Vào lại chương nào thì giữ nguyên các đèn đã làm trước chương đó.
+**Chơi lại:** menu chính có phần *Chapters*, mở dần theo chương đã tới. Vào lại chương nào thì giữ nguyên các đèn đã làm trước chương đó. Mục này cũng liệt kê các kết đã xem, và gợi ý cách tới kết chưa xem. Ở màn kết 2 và 3 có nút *Go back to the door* để thử lựa chọn còn lại.
 
 ## 7. Ngôn ngữ
 
@@ -159,4 +161,4 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Chơi trọn vẹn chỉ bằng chuột, rồi chỉ bằng bàn phím.
 - Đo thời lượng một lượt chơi: 25–30 phút.
 
-**Đã chạy cho mở đầu và ba chương:** đủ 512 tổ hợp kết quả ba chiếc đèn, câu nào cũng tới được; chơi trọn chỉ bằng chuột và chỉ bằng bàn phím; vào lại chương cũ; lưu, tải, tua, từ chối bản lưu hỏng; chơi trọn khi máy không có WebGL2; không có yêu cầu mạng, không có lỗi console. Tất cả trên Chromium.
+**Đã chạy cho toàn bộ bản tiếng Anh:** đủ 512 tổ hợp kết quả ba chiếc đèn, câu nào cũng tới được, cả ba kết đúng điều kiện; chơi trọn chỉ bằng chuột và chỉ bằng bàn phím; vào lại chương cũ; lưu, tải, tua, từ chối bản lưu hỏng; chơi trọn khi máy không có WebGL2; không có yêu cầu mạng, không có lỗi console. Tất cả trên Chromium.
