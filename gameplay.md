@@ -31,13 +31,13 @@ flowchart TD
   C3 --> L3{"Làm đèn 3"}
   L3 -->|"đúng 2–3 phần"| T3["Věra tự trao thư"]
   L3 -->|"đúng 0–1 phần"| F3["Věra để thư lại"]
-  T3 --> K["Cao trào: lá thư và chiếc đèn thứ 39"]
+  T3 --> K["Cao trào: ghép lá thư, chiếc đèn 2007,<br/>chiếc đèn thứ 39"]
   F3 --> K
   K --> Q{"Số đèn thật lòng"}
   Q -->|"0–1"| E1["Kết 1: Downstream"]
-  Q -->|"2–3"| D{"Đứng trước cửa tiệm"}
-  D -->|"Lock the door."| E2["Kết 2: Carried"]
-  D -->|"Leave it open."| E3["Kết 3: The Door Stays Open"]
+  Q -->|"2–3"| D{"Chiếc chìa khóa 1988"}
+  D -->|"Try it."| E2["Kết 2: Carried"]
+  D -->|"There's a nail for it."| E3["Kết 3: The Door Stays Open"]
 ```
 
 ## 3. Lắng nghe
@@ -53,6 +53,7 @@ Mỗi cuộc trò chuyện có **ba khoảnh khắc lắng nghe**, mỗi khoản
 - Chọn cách đáp nào thì **manh mối mờ vẫn luôn xuất hiện**, nên người chơi để ý vẫn có thể làm đúng. Đáp hay chỉ khiến việc đó dễ hơn.
 - Vài câu lúc trao đèn thay đổi theo việc người chơi đã nghe được chuyện gì, nên khách không bao giờ nhắc tới điều chưa kể.
 - **Sổ tay của Mai** tự ghi lại nguyên văn câu khách nói, không ghi đáp án. Mở được bất cứ lúc nào, kể cả khi đang làm đèn.
+- **Manh mối về Hạnh không vào sổ tay.** Sổ tay chỉ giúp làm đèn; chuyện của Hạnh thì người chơi phải tự để ý (xem *Thang manh mối* trong `story.md`).
 - "Im lặng" là một lựa chọn thật, hiển thị là *(Say nothing.)*, và đôi khi là lựa chọn tốt nhất.
 
 ## 4. Minigame làm đèn
@@ -78,7 +79,9 @@ Tên lụa trong game là tên trung tính (*Teal*, *Marigold*) chứ không ph�
 
 **Màu lụa không phải trang trí:** ba màu người chơi chọn sẽ được ghép thành chiếc đèn cuối cùng.
 
-**Chiếc đèn thứ 39:** khung bánh ú và ba mảnh lụa đã có sẵn, người chơi căng lụa rồi chọn một trong bốn câu: ba câu đã viết cho ba vị khách, hoặc *The light is on.* Không có đáp án sai. Câu đã chọn được treo cùng chiếc đèn trong các cảnh kết.
+**Chiếc đèn thứ 39:** khung bánh ú và ba mảnh lụa đã có sẵn, người chơi căng lụa rồi chọn một trong bốn câu: ba câu đã viết cho ba vị khách, hoặc *The light is on.* Không có đáp án sai. Câu đã chọn được treo cùng chiếc đèn trong các cảnh kết, và Hạnh đáp lại một câu riêng cho từng lựa chọn.
+
+**Ghép trang giấy:** ở cao trào, người chơi kéo lá thư lên cho mép trên khít với mép dưới của trang sổ 1988. Khi khít, câu bị cắt đôi thành trọn vẹn và nốt nhạc còn thiếu của cả game vang lên.
 
 **Không bắt buộc khéo tay:** thao tác kéo và giữ đều thay được bằng một cú bấm hoặc phím Enter.
 
@@ -120,6 +123,8 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mỗi bản lưu có số phiên bản và được kiểm tra trước khi tải. Bản lưu hỏng bị bỏ qua, không làm treo game.
 - Bản lưu ghi mã câu thoại thay vì nội dung chữ, nên đổi ngôn ngữ giữa chừng vẫn đúng chỗ.
 
+**Bản lưu của truyện v1 không dùng được với v2**, vì số câu thoại đã khác. Game nhận ra bản lưu cũ, ghi *Unreadable save*, và xóa dấu "đã đọc" cùng danh sách kết đã xem của bản cũ.
+
 **Chơi lại:** menu chính có phần *Chapters*, mở dần theo chương đã tới. Vào lại chương nào thì giữ nguyên các đèn đã làm trước chương đó. Mục này cũng liệt kê các kết đã xem, và gợi ý cách tới kết chưa xem. Ở màn kết 2 và 3 có nút *Go back to the door* để thử lựa chọn còn lại.
 
 ## 7. Ngôn ngữ
@@ -160,6 +165,12 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Lưu và tải ở mọi điểm, trong cả hai ngôn ngữ.
 - Mở bằng `file://` khi ngắt mạng: không có yêu cầu mạng nào, không có lỗi trong console.
 - Chơi trọn vẹn chỉ bằng chuột, rồi chỉ bằng bàn phím.
-- Đo thời lượng một lượt chơi: 25–30 phút.
+- Đo thời lượng một lượt chơi với người thật. Một lượt dài 7.000–7.600 từ, ước tính 35–40 phút tính cả bốn lần làm đèn.
 
-**Đã chạy cho toàn bộ bản tiếng Anh:** đủ 512 tổ hợp kết quả ba chiếc đèn, câu nào cũng tới được, cả ba kết đúng điều kiện; chơi trọn chỉ bằng chuột và chỉ bằng bàn phím; vào lại chương cũ; lưu, tải, tua, từ chối bản lưu hỏng; chơi trọn khi máy không có WebGL2; không có yêu cầu mạng, không có lỗi console. Tất cả trên Chromium.
+**Đã chạy cho bản v2, trên Chromium:**
+
+- Mô phỏng 12.288 lượt: đủ 512 tổ hợp kết quả ba chiếc đèn, nhân với lời ước cuối, lựa chọn cuối và cách đáp lời. Câu nào cũng tới được, cả ba kết đúng điều kiện.
+- Chơi trọn bằng giao diện thật 5 lượt, tới cả ba kết: chỉ bằng chuột và chỉ bằng bàn phím, có WebGL2 và không có WebGL2. Không có yêu cầu mạng, không có lỗi console.
+- Kéo ghép trang giấy bằng chuột và bằng phím; lưu nhanh, tải lại trang rồi chơi tiếp; quay lại lựa chọn cuối; từ chối bản lưu của v1.
+
+**Chưa chạy:** Edge, Firefox, máy Windows thật, và người chơi thật.

@@ -20,7 +20,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 #fade{background:#0d0818;opacity:0;pointer-events:none;transition:opacity .43s;z-index:30}#fade.on{opacity:1}
 #sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* nền dự phòng khi máy không có WebGL2 */
-.nogl{background:linear-gradient(#231c4a,#6b4478 45%,#c8705a 62%,#3a2438 63%,#1c1226)}.nogl[data-scene=shop],.nogl[data-scene=bench],.nogl[data-scene=stall]{background:radial-gradient(60% 60% at 45% 30%,#b8803e,#5a3420 55%,#22120f)}.nogl[data-scene=river]{background:radial-gradient(circle at 66% 18%,#fbeecb 0 4.5%,transparent 5%),radial-gradient(circle at 66% 18%,rgba(255,210,150,.35),transparent 26%),linear-gradient(#0e0f2e,#33265e 45%,#a8702e 46%,#7a4a22 62%,#1a1a3c 63%,#0c0c20)}
+.nogl{background:linear-gradient(#231c4a,#6b4478 45%,#c8705a 62%,#3a2438 63%,#1c1226)}.nogl[data-scene=shop],.nogl[data-scene=bench],.nogl[data-scene=stall]{background:radial-gradient(60% 60% at 45% 30%,#b8803e,#5a3420 55%,#22120f)}.nogl[data-scene=attic]{background:radial-gradient(70% 60% at 50% 40%,#7a3a4a,#2a1626 60%,#120a18)}.nogl[data-scene=window]{background:radial-gradient(40% 50% at 54% 62%,#c8607c,#3a2448 60%,#121030)}.nogl[data-scene=river]{background:radial-gradient(circle at 66% 18%,#fbeecb 0 4.5%,transparent 5%),radial-gradient(circle at 66% 18%,rgba(255,210,150,.35),transparent 26%),linear-gradient(#0e0f2e,#33265e 45%,#a8702e 46%,#7a4a22 62%,#1a1a3c 63%,#0c0c20)}
 /* nhân vật */
 .ch{position:absolute;bottom:calc(var(--u)*-34);width:calc(var(--u)*486);height:calc(var(--u)*729);opacity:0;transform:translateX(calc(var(--u)*-34));transition:opacity .42s,transform .5s cubic-bezier(.2,.8,.3,1),filter .35s}
 .ch.left{left:calc(50vw - var(--u)*600)}.ch.right{right:calc(50vw - var(--u)*600);transform:translateX(calc(var(--u)*34))}.ch.on{opacity:1;transform:none}.ch.dim{filter:brightness(.62) saturate(.85)}.away .ch{opacity:0}.wide .ch.left.on{transform:translateX(calc(var(--u)*-62))}.wide .ch.right.on{transform:translateX(calc(var(--u)*62))}
@@ -47,10 +47,10 @@ body:has(#craft:not([hidden])) #quick,body:has(#ledger:not([hidden])) #quick{dis
 #lpage{position:relative;width:calc(var(--u)*640);min-height:calc(var(--u)*486);padding:calc(var(--u)*40) calc(var(--u)*56) calc(var(--u)*40) calc(var(--u)*76);color:var(--ink);background:linear-gradient(90deg,rgba(58,36,20,.42),rgba(58,36,20,.1) 4%,transparent 9%),repeating-linear-gradient(transparent 0 calc(var(--u)*37),rgba(58,90,130,.2) calc(var(--u)*37) calc(var(--u)*38)),radial-gradient(90% 80% at 60% 40%,#f8ecd0,#ecd9b0);box-shadow:0 calc(var(--u)*22) calc(var(--u)*60) rgba(0,0,0,.6),calc(var(--u)*-10) 0 0 calc(var(--u)*-2) #6a2218;font:400 calc(var(--u)*22)/calc(var(--u)*38) var(--serif);animation:turn .5s cubic-bezier(.2,.8,.3,1);transform-origin:0 50%}@keyframes turn{from{transform:perspective(calc(var(--u)*1400)) rotateY(-50deg);opacity:0}}.rm #lpage{animation:none}
 #lpage:before{content:"";position:absolute;left:calc(var(--u)*56);top:0;bottom:0;width:calc(var(--u)*1.4);background:rgba(163,38,31,.4)}#lpage header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:calc(var(--u)*20)}#lpage header span{font-style:italic;opacity:.78}#lpage ol{list-style:none;margin:0;padding:0;counter-reset:n}#lpage li{position:relative;counter-increment:n;margin-bottom:calc(var(--u)*19);display:grid;grid-template-columns:1fr auto}#lpage li:before{content:counter(n);position:absolute;left:calc(var(--u)*-46);color:var(--son);font-weight:600}#lpage li b{font-weight:600}#lpage li em{color:var(--son)}
 .blank{grid-column:1/3;display:flex;gap:calc(var(--u)*20);font-size:.82em;opacity:.85}.blank span{flex:1;display:flex;gap:.5em}.blank u{flex:1;border-bottom:calc(var(--u)*1.4) dotted rgba(58,36,20,.7);margin-bottom:.55em;text-decoration:none}#lpage .foot{margin:0;font-style:italic;font-size:1.22em;text-align:center}#lpage .ln{margin:0;font-style:italic;font-size:1.2em}
-.h1988 .l0{font-size:1.9em!important;font-style:normal!important;line-height:calc(var(--u)*76)!important}.last .ln,.july .ln{font-size:1.14em!important}
+.h1988 .l0,.y2007 .l0,.half .l0,#lpage .for{font-size:1.9em!important;font-style:normal!important;line-height:calc(var(--u)*76)!important;margin:0}.july .ln{font-size:1.14em!important}#lpage.orders{padding-top:calc(var(--u)*26);padding-bottom:calc(var(--u)*24)}#lpage.orders header{margin-bottom:0}#lpage .for{line-height:calc(var(--u)*62)!important}#lpage .ink{color:#2c4a86;font-size:1.12em}#lpage.h1988{min-height:calc(var(--u)*392);padding-bottom:calc(var(--u)*12);clip-path:polygon(-10% -10%,110% -10%,110% 100%,-10% 100%)}#lpage.h1988 .ink{margin-top:calc(var(--u)*38);font-size:1.06em;white-space:nowrap}#lpage.h1988 .seal{top:calc(var(--u)*96);bottom:auto}#lpage.y2007 .ink{margin-top:calc(var(--u)*38)}.tal{display:grid;grid-template-columns:1fr 1.25fr;grid-template-rows:repeat(19,auto);grid-auto-flow:column;column-gap:calc(var(--u)*26);font-size:calc(var(--u)*16.5);line-height:calc(var(--u)*25)}#lpage.tally{width:calc(var(--u)*660);background:linear-gradient(90deg,rgba(58,36,20,.42),rgba(58,36,20,.1) 4%,transparent 9%),radial-gradient(90% 80% at 60% 40%,#f8ecd0,#ecd9b0);padding-top:calc(var(--u)*28);padding-bottom:calc(var(--u)*28)}#lpage.tally header{margin-bottom:calc(var(--u)*8);font-size:1.4em}.tal p{margin:0;display:flex;gap:calc(var(--u)*16);border-bottom:1px solid rgba(58,90,130,.2)}.tal b{font-weight:400;font-variant-numeric:tabular-nums}.tal span{font-style:italic;opacity:.8}.tal .yes{color:var(--son)}.tal .yes span{opacity:1}.todo{font-size:.94em}#lpage.last{padding-top:calc(var(--u)*30);padding-bottom:calc(var(--u)*24)}#lpage.last header{margin-bottom:0}.todo p{position:relative;margin:0;padding-left:calc(var(--u)*34);font-style:italic}.todo p:before{content:"";position:absolute;left:0;top:calc(var(--u)*11);width:calc(var(--u)*15);height:calc(var(--u)*15);border:calc(var(--u)*1.6) solid rgba(58,36,20,.7)}.todo .done:after{content:"";position:absolute;left:calc(var(--u)*4);top:calc(var(--u)*6);width:calc(var(--u)*7);height:calc(var(--u)*14);border:solid var(--son);border-width:0 calc(var(--u)*2.6) calc(var(--u)*2.6) 0;transform:rotate(38deg)}.todo .day{display:block;font-weight:600}.next{position:absolute;left:calc(var(--u)*76);right:calc(var(--u)*56);bottom:calc(var(--u)*30)}#lpage.e3 .by{bottom:calc(var(--u)*106)}#lpage.e3 .seal{bottom:calc(var(--u)*112)}#lpage.join{width:calc(var(--u)*640);min-height:calc(var(--u)*560);padding:0;background:none;box-shadow:none}#lpage.join:before{display:none}.half{position:absolute;left:0;right:0;padding:calc(var(--u)*24) calc(var(--u)*56) 0 calc(var(--u)*76);background:linear-gradient(90deg,rgba(163,38,31,.4),rgba(163,38,31,.4)) calc(var(--u)*56) 0/calc(var(--u)*1.4) 100% no-repeat,repeating-linear-gradient(transparent 0 calc(var(--u)*37),rgba(58,90,130,.2) calc(var(--u)*37) calc(var(--u)*38)),linear-gradient(#f6e9cb,#f1dfb9);filter:drop-shadow(0 calc(var(--u)*10) calc(var(--u)*18) rgba(0,0,0,.5));transition:filter .4s}.half.top{top:0;height:calc(var(--u)*340)}.half .ln{margin:0}.half.top .ink{position:absolute;left:calc(var(--u)*76);bottom:0;font-size:1.06em;white-space:nowrap}.half.bot{top:calc(var(--u)*340);height:calc(var(--u)*196);padding-top:0;cursor:grab;touch-action:none;transition:none;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}.half.bot:active{cursor:grabbing}.half.bot .ink{font-size:1.06em}.half.bot b{font-weight:400}.half .rest{margin-top:calc(var(--u)*38);opacity:.75}.fit .half.bot{transition:transform .28s cubic-bezier(.2,.8,.3,1);cursor:default}.fit .half{filter:none}.fit .half .ink{transition:color 1.6s .5s}.fit .top .ink,.fit .bot b{color:#8a1f1a!important}
 #lpage.slip{width:calc(var(--u)*440);min-height:0;padding:calc(var(--u)*34) calc(var(--u)*40) calc(var(--u)*28);background:repeating-linear-gradient(#f7f4ea 0 calc(var(--u)*33),#c9d6e2 calc(var(--u)*33) calc(var(--u)*34));box-shadow:0 calc(var(--u)*18) calc(var(--u)*44) rgba(0,0,0,.55);transform:rotate(-1.6deg);font:italic 400 calc(var(--u)*21)/calc(var(--u)*34) var(--serif);color:#26385c}#lpage.slip:before,#lpage.mail:before{display:none}#lpage.slip p{margin:0 0 calc(var(--u)*34)}#lpage.slip .sign{text-align:right;margin:0}
-#lpage.letter{width:calc(var(--u)*620);min-height:calc(var(--u)*560);padding:calc(var(--u)*44) calc(var(--u)*58);background:linear-gradient(90deg,transparent 49.8%,rgba(60,70,110,.12) 50%,transparent 50.4%),linear-gradient(transparent 49.7%,rgba(60,70,110,.14) 50%,transparent 50.3%),radial-gradient(90% 80% at 50% 40%,#f4f3ea,#dfe3e4);box-shadow:0 calc(var(--u)*22) calc(var(--u)*54) rgba(0,0,0,.6);transform:rotate(.5deg);font:italic 400 calc(var(--u)*21.5)/1.5 var(--serif);color:#27304e}#lpage.letter:before{display:none}#lpage.letter p{margin:0 0 calc(var(--u)*17);transition:opacity 1.1s}#lpage.letter p:first-child{font-size:1.5em}#lpage.letter p:nth-child(4){font-size:1.24em;line-height:1.4;color:#8a1f1a}#lpage.letter .hid{opacity:0}#lpage.letter .sign{text-align:right;margin:0}.by{position:absolute;left:calc(var(--u)*76);bottom:calc(var(--u)*56);font:italic 400 calc(var(--u)*34) var(--serif);color:#26385c}.e1 .l0,.e2 .l0,.e3 .l0{font-size:1.9em!important;font-style:normal!important;line-height:calc(var(--u)*76)!important}#mbody.chap .got b{color:var(--flame)}#mbody.chap .none b{font-weight:600}
-#lpage.mail{width:calc(var(--u)*600);min-height:calc(var(--u)*344);padding:calc(var(--u)*34);background:linear-gradient(115deg,rgba(120,90,50,.14),transparent 30% 70%,rgba(120,90,50,.18)),#efe6d0;border:calc(var(--u)*13) solid;border-image:repeating-linear-gradient(115deg,#a3362c 0 calc(var(--u)*17),#efe6d0 calc(var(--u)*17) calc(var(--u)*34),#2f4f86 calc(var(--u)*34) calc(var(--u)*51),#efe6d0 calc(var(--u)*51) calc(var(--u)*68)) 13;box-shadow:0 calc(var(--u)*22) calc(var(--u)*54) rgba(0,0,0,.6);transform:rotate(1.2deg);color:#27304e}.mail p{margin:0}.mail span{display:block}.mail .from{font-size:calc(var(--u)*17);line-height:1.45;font-style:italic}.mail .to{position:absolute;left:46%;top:47%;font-size:calc(var(--u)*23);line-height:1.5}.mail .to span:first-child{font-size:1.75em;line-height:1.25;font-style:italic}.mail .par{position:absolute;left:calc(var(--u)*34);bottom:calc(var(--u)*30);padding:calc(var(--u)*4) calc(var(--u)*12);border:calc(var(--u)*2) solid #2f4f86;color:#2f4f86;font:700 calc(var(--u)*15)/1.4 var(--ui);transform:rotate(-3deg)}
+#lpage.letter{min-height:calc(var(--u)*486);background:repeating-linear-gradient(transparent 0 calc(var(--u)*37),rgba(58,90,130,.2) calc(var(--u)*37) calc(var(--u)*38)),linear-gradient(#f6e9cb,#f1dfb9);box-shadow:none;padding-top:0;padding-bottom:calc(var(--u)*30);clip-path:polygon(-10% 0,110% 0,110% 120%,-10% 120%);font-style:italic;font-size:calc(var(--u)*22);color:#2c4a86;transform:rotate(.5deg)}#lpage.letter p{margin:0;transition:opacity 1.1s}#lpage.letter .hid{opacity:0}#lpage.letter .sign{text-align:right;margin:calc(var(--u)*-6) 0 0;font-size:1.45em}#lpage.tape{width:calc(var(--u)*470);min-height:0;padding:calc(var(--u)*20) calc(var(--u)*44) calc(var(--u)*22);background:linear-gradient(100deg,rgba(255,255,255,.18),transparent 30% 72%,rgba(120,90,40,.16)),repeating-linear-gradient(90deg,#ead9a6 0 calc(var(--u)*3),#e6d49e calc(var(--u)*3) calc(var(--u)*6));clip-path:polygon(0 0,1.4% 12%,0 25%,1.6% 38%,.2% 52%,1.4% 66%,0 80%,1.2% 100%,100% 100%,98.8% 86%,100% 70%,98.6% 56%,100% 42%,98.4% 28%,100% 14%,98.8% 0);box-shadow:none;transform:rotate(-1.4deg);font:italic 400 calc(var(--u)*30)/1.45 var(--serif);color:#2c4a86;text-align:center}#lpage.tape:before{display:none}#lpage.tape p{margin:0}.by{position:absolute;left:calc(var(--u)*76);bottom:calc(var(--u)*56);font:italic 400 calc(var(--u)*34) var(--serif);color:#26385c}.e1 .l0,.e2 .l0,.e3 .l0{font-size:1.9em!important;font-style:normal!important;line-height:calc(var(--u)*76)!important}#mbody.chap .got b{color:var(--flame)}#mbody.chap .none b{font-weight:600}
+#lpage.mail{width:calc(var(--u)*660);min-height:calc(var(--u)*400);padding:calc(var(--u)*34);background:linear-gradient(115deg,rgba(120,90,50,.14),transparent 30% 70%,rgba(120,90,50,.18)),#efe6d0;border:calc(var(--u)*13) solid;border-image:repeating-linear-gradient(115deg,#a3362c 0 calc(var(--u)*17),#efe6d0 calc(var(--u)*17) calc(var(--u)*34),#2f4f86 calc(var(--u)*34) calc(var(--u)*51),#efe6d0 calc(var(--u)*51) calc(var(--u)*68)) 13;box-shadow:0 calc(var(--u)*22) calc(var(--u)*54) rgba(0,0,0,.6);transform:rotate(1.2deg);color:#27304e}.mail p{margin:0}.mail span{display:block}.mail .from{font-size:calc(var(--u)*17);line-height:1.45;font-style:italic}.mail .six{position:absolute;right:calc(var(--u)*196);top:calc(var(--u)*30);display:flex;gap:calc(var(--u)*5)}.mail .six i{width:calc(var(--u)*40);height:calc(var(--u)*48);display:flex;align-items:flex-end;justify-content:center;padding-bottom:calc(var(--u)*3);font:600 calc(var(--u)*11) var(--ui);color:#fff;background:#5a7a9a;outline:calc(var(--u)*3) dotted #f8f2e2}.mail .six .s1{background:#8a6a4a}.mail .six .s2{background:#4a7a5a}.mail .six .s3{background:#7a4a6a}.mail .six .s4{background:#b06a3a}.mail .six .s5{background:#3a5a8a}.mail .to.two{left:54%;top:60%;color:#1f5fb4;font-size:calc(var(--u)*20)}.mail .to{position:absolute;left:19%;top:36%;font-size:calc(var(--u)*23);line-height:1.5}.mail .to span:first-child{font-size:1.75em;line-height:1.25;font-style:italic}.mail .par{position:absolute;left:calc(var(--u)*34);bottom:calc(var(--u)*30);padding:calc(var(--u)*4) calc(var(--u)*12);border:calc(var(--u)*2) solid #2f4f86;color:#2f4f86;font:700 calc(var(--u)*15)/1.4 var(--ui);transform:rotate(-3deg)}
 .mail .stamp{position:absolute;right:calc(var(--u)*28);top:calc(var(--u)*24);width:calc(var(--u)*76);height:calc(var(--u)*92);background:radial-gradient(circle at 50% 42%,#fbeecb 0 27%,transparent 28%),radial-gradient(70% 30% at 50% 96%,#1f4f58 98%,transparent),#c23a30;outline:calc(var(--u)*5) dotted #f8f2e2;outline-offset:calc(var(--u)*1)}.mail .mark{position:absolute;right:calc(var(--u)*88);top:calc(var(--u)*46);width:calc(var(--u)*96);height:calc(var(--u)*96);display:flex;align-items:center;justify-content:center;border:calc(var(--u)*2.4) solid rgba(30,34,60,.6);border-radius:50%;background:radial-gradient(circle,transparent 57%,rgba(30,34,60,.5) 58% 60%,transparent 61%);font:600 calc(var(--u)*12.5) var(--ui);color:rgba(30,34,60,.78);transform:rotate(-14deg)}
 #pic{position:fixed;left:50%;top:calc(var(--u)*92);width:calc(var(--u)*470);transform:translate(-50%,calc(var(--u)*-16)) rotate(-1.5deg);opacity:0;transition:opacity .5s,transform .7s cubic-bezier(.2,.8,.3,1);pointer-events:none;filter:drop-shadow(0 calc(var(--u)*14) calc(var(--u)*26) rgba(8,2,20,.6))}#pic.on{opacity:1;transform:translate(-50%,0) rotate(-1.5deg)}#pic svg{display:block;width:100%}
 .seal{position:absolute;right:calc(var(--u)*56);bottom:calc(var(--u)*58);padding:calc(var(--u)*9) calc(var(--u)*20);border:calc(var(--u)*3.4) solid var(--son);border-radius:calc(var(--u)*6);color:var(--son);font:700 calc(var(--u)*26)/1.2 var(--serif);transform:rotate(-7deg);mix-blend-mode:multiply;animation:seal .26s 1.1s backwards cubic-bezier(.2,.8,.3,1.3)}@keyframes seal{from{opacity:0;transform:rotate(-7deg) scale(1.9)}}
@@ -4808,9 +4808,11 @@ const GFX=(()=>{
       E.lamp(1,[0,2.0,-.35],1.7,'#ffc684',1.15);E.lamp(2,[-4.2,3.8,2.4],3.0,'#ffb27a',.55);E.lamp(3,[4.6,4.0,2.4],3.0,'#ffc080',.5);E.lamp(4,[0,4.2,2.6],3.2,'#ffb088',.42);E.lamp(5,[-4.6,1.4,1.2],2.0,'#ffc684',.5);
       const crowd=walkers(E,s,12),crowdH=walkers(E,s,12,[5,6,5,6,6,5,2,6,5,6,1,6]);const gC=new X.Group(),K5=new Kit(E,gC);for(const x of[-.7,-.235,.235,.7])K5.add('wood',box(.45,2.45,.05,'#5a3119',[x,1.36,.16]));for(const x of[-1.65,1.65])K5.add('wood',box(1.28,1.45,.05,'#5a3119',[x,1.9,.1]));K5.add('grain',box(1.9,.1,.07,'#3f2415',[0,1.42,.2]));K5.done();s.add(gC);
       s.add(sprites(Array.from({length:26},()=>({p:[rr(-6,6),rr(0,4.5),rr(.5,5)],s:rr(.03,.07),c:'#ffc37a',a:.8})),1,{h:4.6}));
-      return{s,E,cam:camAt([.75,1.7,10.1],[.1,2.46,0],38),pan:.3,sign:sb,upd:t=>{DL.upd(t);crowd.upd(t);crowdH.upd(t);},DL,moods:(M=>{const D={dusk:[12,0,0,0,1],night:[12,0,0,0,1],late:[0,0,0,0,1],midnight:[0,0,0,0,1],hung:[0,0,0,0,1],dawn:[0,12,1,0,1],morning:[3,0,0,1,1],gone:[3,0,0,1,0],back:[7,0,0,0,1]};const R2={};for(const k in D)R2[k]=()=>{const[a,b,h,c,sg2]=D[k];crowd.show(a);crowdH.show(b);gN.visible=!h;gH.visible=!!h;gC.visible=!!c;sb.visible=!!sg2;DL.u.LIT.value=/midnight|gone|morning/.test(k)?0:1;DL.g.visible=!/gone|morning/.test(k);E.lamp(1,[0,2.0,-.35],1.7,'#ffc684',1.15);M[{midnight:'late',hung:'late',back:'night',gone:'morning'}[k]||k]();};return R2;})({dusk:()=>{sky.material.uniforms.A.value.set('#c8705a');sky.material.uniforms.B.value.set('#6b4478');sky.material.uniforms.C.value.set('#231c4a');E.SKY.value.set('#4a4076');E.MOC.value.set('#2c2648');lit.value=.95;},dawn:()=>{const q=sky.material.uniforms;q.A.value.set('#f0a184');q.B.value.set('#9477a8');q.C.value.set('#3f4a86');E.SKY.value.set('#6a6496');E.MOC.value.set('#4a4460');litH.value=1;},morning:()=>{const q=sky.material.uniforms;q.A.value.set('#ffe2bd');q.B.value.set('#a9c3da');q.C.value.set('#6f9bc8');E.SKY.value.set('#a7adc4');E.MOC.value.set('#8a7a68');lit.value=.12;E.lamp(1,[0,2,-.35],1.7,'#ffc684',0);},
+      const hm=flat2(E),HF=man2(hm,hanhP(0),'#e9a55e',[.86,0,4.9]),FS=man2(hm,hanhP(1),'#ffc070',[.05,0,3.2],1.0,1),HS=man2(hm,hanhSit(1),'#ffc070',[-.2,.4,2.02],1.05,1),ST=stools(E),T4=table4(E);ST.position.set(1.5,0,3.0);s.add(HF,FS,HS,ST,T4);
+      const stay=m=>{HF.visible=m==='night';ST.visible=/late|midnight|hung/.test(m);if(m==='late')ST.position.set(.1,0,2.2);else ST.position.set(1.5,0,3.0);FS.visible=HS.visible=false;T4.visible=m==='early';if(m==='early')T4.position.set(.3,0,1.75);const c=api.cam,q=m==='late'?[[1.1,3.5,10.8],[.05,1.25,.7]]:/midnight|hung/.test(m)?[[1.3,4.6,11.2],[.0,.8,.9]]:m==='early'?[[1.1,4.3,11],[0,.95,.7]]:[[.75,1.7,10.1],[.1,2.46,0]];c.p=q[0];c.t=q[1];};
+      const api={s,E,cam:camAt([.75,1.7,10.1],[.1,2.46,0],38),pan:.3,sign:sb,mid(k){if(k<0)return;FS.visible=k===1;T4.visible=HS.visible=k===2;if(k===2)T4.position.set(.52,0,2.0);},upd:t=>{DL.upd(t);crowd.upd(t);crowdH.upd(t);},DL,moods:(M=>{const D={dusk:[12,0,0,0,1],night:[12,0,0,0,1],late:[0,0,0,0,1],midnight:[0,0,0,0,1],hung:[0,0,0,0,1],dawn:[0,12,1,0,1],morning:[3,0,0,1,1],gone:[3,0,0,1,0],early:[0,0,0,0,1],back:[7,0,0,0,1]};const R2={};for(const k in D)R2[k]=()=>{const[a,b,h,c,sg2]=D[k];crowd.show(a);crowdH.show(b);gN.visible=!h;gH.visible=!!h;gC.visible=!!c;sb.visible=!!sg2;DL.u.LIT.value=/midnight|gone|morning/.test(k)?0:1;DL.g.visible=!/gone|morning/.test(k);E.lamp(1,[0,2.0,-.35],1.7,'#ffc684',1.15);stay(k);M[{midnight:'late',hung:'late',back:'night',gone:'morning',early:'dawn'}[k]||k]();if(k==='early')lit.value=.7;};return R2;})({dusk:()=>{sky.material.uniforms.A.value.set('#c8705a');sky.material.uniforms.B.value.set('#6b4478');sky.material.uniforms.C.value.set('#231c4a');E.SKY.value.set('#4a4076');E.MOC.value.set('#2c2648');lit.value=.95;},dawn:()=>{const q=sky.material.uniforms;q.A.value.set('#f0a184');q.B.value.set('#9477a8');q.C.value.set('#3f4a86');E.SKY.value.set('#6a6496');E.MOC.value.set('#4a4460');litH.value=1;},morning:()=>{const q=sky.material.uniforms;q.A.value.set('#ffe2bd');q.B.value.set('#a9c3da');q.C.value.set('#6f9bc8');E.SKY.value.set('#a7adc4');E.MOC.value.set('#8a7a68');lit.value=.12;E.lamp(1,[0,2,-.35],1.7,'#ffc684',0);},
         late:()=>{sky.material.uniforms.A.value.set('#2a2450');sky.material.uniforms.B.value.set('#171638');sky.material.uniforms.C.value.set('#090a20');E.SKY.value.set('#262a58');E.MOC.value.set('#333c70');lit.value=.5;},
-        night:()=>{sky.material.uniforms.A.value.set('#3a2a58');sky.material.uniforms.B.value.set('#1e1a42');sky.material.uniforms.C.value.set('#0c0c26');E.SKY.value.set('#2c2a5c');E.MOC.value.set('#2a2e5a');lit.value=1;}})};},
+        night:()=>{sky.material.uniforms.A.value.set('#3a2a58');sky.material.uniforms.B.value.set('#1e1a42');sky.material.uniforms.C.value.set('#0c0c26');E.SKY.value.set('#2c2a5c');E.MOC.value.set('#2a2e5a');lit.value=1;}})};return api;},
     shop(){const E=mkEnv({sky:'#3c3450',gnd:'#38241f',md:[-.7,.5,.4],mc:'#1c1c3c',fog:'#1a1024',fr:[7,16]}),s=new X.Scene(),K=new Kit(E,s);seed=23;
       K.add('wall',box(7.4,3.6,.2,'#c39a52',[0,1.8,-2.6]),box(.2,3.6,6,'#bd9450',[-3.5,1.8,0]),box(.2,3.6,6,'#b28a4a',[3.5,1.8,0]));K.add('stone',quad(7.4,7,'#9a6a50',[0,0,0],[-Math.PI/2,0,0]));K.add('wood',quad(7.4,6,'#5a3822',[0,3.42,0],[Math.PI/2,0,0]));
       for(let i=0;i<6;i++)K.add('grain',box(7,.18,.15,'#4a2a18',[0,3.28,-2.3+i*.95]));for(const x of[-3.3,-1.55,1.45,3.3])K.add('grain',box(.17,3.4,.17,'#4d2c1a',[x,1.7,-2.42]));K.add('grain',box(7,.14,.18,'#4d2c1a',[0,2.6,-2.42]));
@@ -4830,6 +4832,10 @@ const GFX=(()=>{
       const fm=panel(E,1.12,1.5,fl,[-2.24,1.62,-2.485],[0,0,0],{tr:1});s.add(fm);
       const ca=tex(400,560,(x,w,h)=>{x.fillStyle='#f3e7cf';x.fillRect(0,0,w,h);x.fillStyle='#a3261f';x.fillRect(0,0,w,92);x.fillStyle='#f7e9cc';x.textAlign='center';x.font=`bold 42px ${SERIF}`;x.fillText('THÁNG TÁM 2026',w/2,60);x.fillStyle='#a3261f';x.font=`bold 290px ${SERIF}`;x.fillText('8',w/2,370);x.fillStyle='#3a2414';x.font=`italic 46px ${SERIF}`;x.fillText('Thứ Bảy',w/2,452);x.font=`32px ${SERIF}`;x.fillText('26 tháng Sáu, Bính Ngọ',w/2,510);});
       s.add(panel(E,.42,.59,ca,[1.72,2.0,-2.31],[0,0,.03]));
+      // điện thoại bàn treo tường, mã vùng Vy viết, và chiếc hộp hẹn giờ nhấp nháy ngay từ phút đầu
+      const nb=tex(640,200,(x,w,h)=>{x.clearRect(0,0,w,h);x.fillStyle='#143a8c';x.textAlign='center';x.textBaseline='middle';x.font='bold 150px "Comic Sans MS","Segoe Print","Liberation Sans",sans-serif';[...'00 420'].forEach((c,i)=>{x.save();x.translate(75+i*98,100+[4,-6,0,6,-4,3][i]);x.rotate([-.06,.05,0,-.04,.06,-.03][i]);x.fillText(c,0,0);x.restore();});});s.add(panel(E,.5,.156,nb,[1.82,1.555,-2.485],[0,0,.02],{tr:1}));
+      const KP=new Kit(E,s);KP.add('plain',box(.2,.27,.07,'#7a2f28',[1.66,1.27,-2.45]),box(.075,.27,.06,'#5a1f1a',[1.605,1.27,-2.4]),box(.09,.1,.02,'#e8dcc0',[1.705,1.24,-2.41]),box(.13,.17,.06,'#f1efe6',[1.93,1.25,-2.46]),box(.09,.06,.01,'#26302c',[1.93,1.285,-2.425]));for(let i=0;i<4;i++)KP.add('plain',box(.012,.36,.012,'#2a2024',[1.93,1.5+i*.36,-2.485]));KP.done();
+      let led=1;const LD=new X.Mesh(new X.CircleGeometry(.014,12),mat(E,'alb=vec3(0.);emi=vec3(.25,1.,.45)*ON;',{head:'uniform float ON;',u:{ON:{value:1}}}));LD.position.set(1.93,1.215,-2.424);s.add(LD);const LG=sprites([{p:[1.93,1.215,-2.4],s:.26,c:'#4dff8a',a:.8}],0);s.add(LG);
       const wn=new X.Mesh(new X.PlaneGeometry(1.7,1.5),mat(E,`vec2 g=abs(fract(vU*vec2(3.,2.))-.5);float b=smoothstep(.46,.475,max(g.x,g.y));float n=fbm(vU*22.);vec3 st=mix(vec3(.13,.09,.24),vec3(.75,.36,.16),exp(-pow(length((vU-vec2(.6,.3))*vec2(1.6,1.8)),2.)*2.))+vec3(.9,.45,.15)*smoothstep(.62,.75,n)*.35;emi=mix(st,vec3(.05,.025,.015),b);alb=vec3(0.);`));wn.position.set(-3.38,1.95,1.75);wn.rotation.y=Math.PI/2;s.add(wn);
       const it=[],cs=['#a8302c','#d8942a','#2f8f88','#c86a88','#d8cfba','#4250a0','#b8582a','#7a4a9a'],ks=['round','garlic','diamond','star','round','garlic','diamond','round'];
       for(let r=0;r<4;r++)for(let i=0;i<8;i++){const x=-3+i*.86+rr(-.15,.15),z=-2.0+r*.85;if(Math.abs(x)<.35&&r>1)continue;const k=ks[(i*3+r*5)%8],q=rr(.22,.34);it.push({k,c:cs[(i*5+r*3)%8],p:[x,3.2-.45*q-rr(.25,.62)-(r===3?-.12:0),z],s:q,r:rnd()*6});}
@@ -4840,7 +4846,7 @@ const GFX=(()=>{
       s.add(sprites(Array.from({length:60},()=>({p:[rr(-3,3),rr(.6,3),rr(-2,2)],s:rr(.012,.03),c:'#ffd9a0',a:.55})),1,{h:3.2}));
       const set=(on,amb,gnd,l2,k)=>{bulb.material.uniforms.ON.value=on;halo.userData.K.value=on;E.SKY.value.set(amb);E.GND.value.set(gnd);L2.value=l2;G2.userData.K.value=l2;E.lamp(0,[-.35,2.35,.9],2.5,'#ffd09a',on?1.35:.34*k);E.lamp(1,[2.3,2.5,-.6],2.0,'#ffb27c',on?.5:.62*k);E.lamp(2,[-2.4,2.5,-1.2],2.0,'#ffc484',on?.6:.95*k);E.lamp(3,[-3.1,1.7,1.9],2,'#ffb078',.6*k);E.lamp(4,[.8,2.4,-1.7],1.8,'#ffcc90',on?.65:.9*k);};
       const M={'':()=>set(1,'#3c3450','#38241f',.06,1),dark:()=>set(0,'#332c52','#2c1d26',1,1),late:()=>set(0,'#2b2c56','#221a2c',.55,.72)};M['']();
-      return{s,E,cam:camAt([.1,1.72,4.35],[-.02,1.78,-1],40),pan:.16,GL,upd:t=>{if(GL.g.visible)GL.upd(t);else E.lamp(5,[0,-99,0],1,'#000',0);},moods:M};},
+      return{s,E,cam:camAt([.1,1.72,4.35],[-.02,1.78,-1],40),pan:.16,GL,led(v){led=v;},upd:t=>{const b=led&&(RM||t%1.6<.8)?1:0;LD.material.uniforms.ON.value=b+.08;LG.userData.K.value=b;if(GL.g.visible)GL.upd(t);else E.lamp(5,[0,-99,0],1,'#000',0);},moods:M};},
     bench(){const E=mkEnv({sky:'#5a4a62',gnd:'#4a3022',md:[-.4,.6,.7],mc:'#4a4050',fog:'#1a1022',fr:[8,20]}),s=new X.Scene(),K=new Kit(E,s);seed=5;
       K.add('grain',box(7,.1,2.9,'#8a5732',[0,-1.72,.1]));for(const z of[-1.1,-.3,.5,1.3])K.add('flat',box(7,.004,.012,'#22120a',[0,-1.668,z]));K.add('soft',box(16,12,.2,'#8d6a42',[0,0,-3.4]));K.add('grain',box(14,.2,.2,'#40241a',[0,2.0,-3.25]));for(const x of[-3.4,3.5])K.add('grain',box(.24,7,.2,'#40241a',[x,1,-3.22]));
       for(let i=0;i<34;i++)K.add('grain',cyl(.013,.013,rr(1.4,1.9),5,i%3?'#d0a864':'#b98d4a',[-2.35+rr(-.16,.2),-1.63+(i%6)*.017,.25+rr(-.25,.25)],[Math.PI/2,1.15+rr(-.1,.1),0]));
@@ -4862,7 +4868,7 @@ const GFX=(()=>{
       for(let j=0;j<=22;j++){const t=j/22,y=1.0+Math.sin(t*Math.PI)*1.15;K.add('grain',box(.5,.14,1.3,'#6a4a3a',[9.3+j*.42,y,-6.2]));if(j%2===0)K.add('grain',box(.06,.62,.06,'#5a3a2c',[9.3+j*.42,y+.34,-5.6]));}
       // bậc đá bến
       for(let j=0;j<5;j++)K.add('stone',box(4.4-j*.05,.16,.62,'#9a8a80',[-5.4,.66-j*.16,-6.8+j*.55]));
-      K.done();field(E,s,st,{lit:1,glow:.3,gs:4.6});
+      K.done();const gN=new X.Group(),gP=new X.Group();s.add(gN,gP);field(E,gN,st,{lit:1,glow:.3,gs:4.6});field(E,gP,st.map((i,k)=>({...i,k:'dumpling',c:['#f58aa6','#f2799a','#f79db2'][k%3]})),{lit:1,glow:.32,gs:4.6});gP.visible=false;
       E.lamp(0,[-12,2.8,-7.2],3.6,'#ffc080',1.2);E.lamp(1,[-4,2.8,-7.2],3.6,'#ffb47a',1.2);E.lamp(2,[4,2.8,-7.2],3.6,'#ffc486',1.2);E.lamp(3,[12,2.8,-7.2],3.6,'#ffb87c',1.2);E.lamp(4,[-8,1.6,-6.5],3.6,'#ffb060',.6);E.lamp(5,[8,1.6,-6.5],3.6,'#ffb060',.6);
       river(E,s,{y:-.12,z:4});
       // hoa đăng trôi
@@ -4876,17 +4882,18 @@ const GFX=(()=>{
       const oval=(x,y,a,b,r=0,n=14)=>Array.from({length:n},(_,i)=>{const t=i/n*TAU,c=Math.cos(t)*a,d=Math.sin(t)*b;return[x+c*Math.cos(r)-d*Math.sin(r),y+c*Math.sin(r)+d*Math.cos(r)];});
       const man=[['#1b2838',[[-.2,0],[-.22,.42],[-.02,.46],[.17,.42],[.16,0]],0,0],['#26424c',[[-.2,.36],[-.27,.62],[-.26,.9],[-.13,1.04],[.02,1.07],[.15,1.02],[.23,.86],[.2,.6],[.19,.36],[0,.33]],1,.01],['#7c5340',oval(.03,1.17,.085,.115,-.1),0,.02],['#6b5a3c',[[-.27,1.17],[-.12,1.29],[.02,1.42],[.15,1.29],[.31,1.15],[.02,1.13]],0,.03],['#2c4c56',[[.12,.95],[.24,.9],[.36,.7],[.47,.62],[.44,.56],[.3,.6],[.16,.74]],1,.035],['#7c5340',oval(.48,.6,.045,.035,.4),0,.04]],
         lady=[['#241c34',[[-.3,-.42],[-.28,.02],[-.1,.1],[.3,.1],[.36,0],[.3,-.08],[.02,-.1],[-.02,-.42]],0,0],['#6a3f58',[[-.34,.05],[-.3,.16],[-.08,.2],[.0,.4],[-.02,.6],[.08,.72],[.22,.7],[.31,.52],[.34,.2],[.3,.02],[0,0]],1,.01],['#8a5f4c',oval(.12,.86,.08,.105,.1),0,.02],['#cfc6c8',[[.05,.93],[.1,.99],[.2,.96],[.24,.86],[.21,.77],[.16,.8],[.13,.92]],1,.03],['#d8d0d2',oval(.25,.82,.05,.045),0,.032],['#7a4a66',[[.2,.6],[.08,.44],[-.1,.28],[-.2,.24],[-.18,.18],[0,.2],[.2,.36],[.28,.52]],1,.035],['#8a5f4c',oval(-.2,.21,.045,.03),0,.04]];
-      const fm=mat(E,`alb=vC*.35;emi=vC*.55;`,{...V,side:X.DoubleSide});const mn=new X.Mesh(figure(man,'#e8a860',.014),fm),ld=new X.Mesh(figure(lady,'#f0b468',-.014),fm);mn.position.set(.55,.25,.05);bt.add(mn);bt.position.set(-1.15,-.02,.6);bt.rotation.y=.12;bt.scale.setScalar(1.05);s.add(bt);
+      const fm=mat(E,`alb=vC*.35;emi=vC*.55;`,{...V,side:X.DoubleSide});const mn=new X.Mesh(figure(man,'#e8a860',.014),fm),ld=new X.Mesh(figure(lady,'#f0b468',-.014),fm);mn.position.set(.55,.25,.05);bt.add(mn);bt.position.set(-1.15,-.02,.6);bt.rotation.y=.12;bt.scale.setScalar(1.05);s.add(bt);const fb=mat(E,`alb=vC*.3;emi=vC*.4;`,{...V,side:X.DoubleSide}),far=[[1,'#3f5a78','#5a6a4a',-5.6],[2,'#5a6a4a','#6a5a86',5.4],[0,'#6a5a86','#3f5a78',3.6],[4,'#9a6a3a','#7a3a44',4.1],[0,'#4a5a4a','#3a3a4a',-1.2]].map(([k,a,b,x])=>man2(fb,person(k,a,b),'#d89a58',[x,.6,-7.25],1.02)),hB=man2(fb,hanhP(0),'#d89a58',[-3.75,.6,-7.3],1.02),hS=man2(fm,hanhSit(0),'#ff9fb8',[1.3,.46,.06],1,-1);s.add(hB,...far);bt.add(hS);hB.visible=hS.visible=false;
       const BL2=()=>{};BL.light=(k,c)=>{const v='#'+c.clone().lerp($c('#ffb45a'),.55).getHexString();E.lamp(6,[bt.position.x+1.9,1.15,bt.position.z+.6],2.6,v,1.5*k*(bt.visible?1:0));};
       ld.scale.setScalar(1.05);s.add(ld);
       s.add(sprites(Array.from({length:70},()=>({p:[rr(-9,9),rr(0,5),rr(-5,6)],s:rr(.03,.08),c:'#ffc37a',a:.8})),1,{h:5.2}));
       const api={s,E,cam:camAt([0,1.75,8.4],[0,1.9,-6],40),pan:.35,BL,upd(t){for(let k=0;k<N;k++){const p=pos[k],xx=((p[0]+t*.05*(1+p[3]*.04)+14)%28)-14;M.compose(new X.Vector3(xx,p[1]+Math.sin(t*1.1+p[3])*.012,p[2]),q.setFromEuler(e.set(Math.sin(t+p[3])*.05,p[3]+t*.05,0)),new X.Vector3(p[4],p[4],p[4]));im.setMatrixAt(k,M);gl.geometry.attributes.aP.setX(k,xx);}im.instanceMatrix.needsUpdate=true;gl.geometry.attributes.aP.needsUpdate=true;
-        bt.position.y=-.02+Math.sin(t*.9)*.02;bt.rotation.z=Math.sin(t*.7)*.015;bt.rotation.x=Math.sin(t*.8+1)*.02;BL.upd(t);},
+        bt.position.y=-.02+Math.sin(t*.9)*.02;far.forEach((p,i)=>{if(p.visible&&!RM){const v=(i%2?-1:1)*(.1+i*.02);p.position.x=((p.userData.x??=p.position.x)+t*v+9)%18-9;if(p.position.x<-9)p.position.x+=18;p.position.y=.6+Math.abs(Math.sin(t*2.2+i))*.02;}});bt.rotation.z=Math.sin(t*.7)*.015;bt.rotation.x=Math.sin(t*.8+1)*.02;BL.upd(t);},
         moods:{open:()=>{bt.visible=false;ld.visible=false;E.lamp(6,[0,-99,0],1,'#000',0);api.cam=camAt([0,1.75,8.4],[0,2.5,-6],40);},
           meet:()=>{bt.visible=true;ld.visible=true;bt.position.set(-1.55,-.02,-1.9);ld.position.set(2.0,.58,-2.35);api.cam=camAt([.5,1.55,5.3],[.5,.92,-3],35);},
+          dawn:()=>{bt.visible=true;ld.visible=false;bt.position.set(-.35,-.02,-1.2);api.cam=camAt([.35,1.75,5.9],[.25,1.0,-3],36);},
           apart:()=>{bt.visible=true;ld.visible=true;bt.position.set(-2.1,-.02,-1.9);ld.position.set(2.75,.58,-2.35);api.cam=camAt([.5,1.55,5.8],[.5,.95,-3],35);}}};
       // bậc thấp cho bà Nhàn ngồi
-      const K3=new Kit(E,s);K3.add('stone',box(5,.5,1.7,'#9a8a80',[4.0,-.08,-2.4]),box(4.6,.42,1.3,'#a29288',[4.15,.36,-2.75]));K3.done();api.quay=s.children[s.children.length-1];const om={...api.moods};for(const k in om)api.moods[k]=()=>{om[k]();api.quay.visible=k!=='open';};return api;}};
+      const K3=new Kit(E,s);K3.add('stone',box(5,.5,1.7,'#9a8a80',[4.0,-.08,-2.4]),box(4.6,.42,1.3,'#a29288',[4.15,.36,-2.75]));K3.done();api.quay=s.children[s.children.length-1];const om={...api.moods},sq=sky.material.uniforms;for(const k in om)api.moods[k]=()=>{om[k]();api.quay.visible=k!=='open'&&k!=='dawn';const d=k==='dawn';gN.visible=!d;gP.visible=d;hS.visible=d;hB.visible=k==='meet'||k==='apart';far.forEach(p=>p.visible=hB.visible);sq.A.value.set(d?'#f0a184':'#7a4a6a');sq.B.value.set(d?'#8a6c9c':'#33265e');sq.C.value.set(d?'#3f4a86':'#0e0f2e');sq.MO.value.w=d?.35:1;sq.ST.value=d?.1:.8;E.SKY.value.set(d?'#8c84ac':'#2e3268');E.MOC.value.set(d?'#8a7686':'#2c3560');E.GND.value.set(d?'#5a4658':'#30222e');};return api;}};
 
   // Người đi trên phố: bóng cắt giấy trôi chậm qua lại
   const OV=(x,y,a,b,r=0,n=12)=>Array.from({length:n},(_,i)=>{const t=i/n*TAU,c=Math.cos(t)*a,d=Math.sin(t)*b;return[x+c*Math.cos(r)-d*Math.sin(r),y+c*Math.sin(r)+d*Math.cos(r)];});
@@ -4897,6 +4904,17 @@ const GFX=(()=>{
     if(k>=5){P.push([c1,[[.1,1.04],[.24,.9],[.38,.98],[.4,.93],[.25,.8],[.06,.92]],1,.035],['#7a5230',[[.38,.96],[.4,.96],[.46,1.3],[.44,1.3]],0,.036],['#ff9fb8',[[.4,1.2],[.5,1.2],[.63,.94],[.27,.94]],0,.045],['#ffd3dc',[[.43,1.2],[.47,1.2],[.5,.94],[.4,.94]],0,.05]);}
     if(k===4||k===6)for(const p of P)p[1]=p[1].map(q=>[q[0]*.72,q[1]*.66]);
     if(k===4)P.push(['#7a5230',[[.12,.66],[.36,.98],[.37,.97],[.14,.64]],0,.03],['#ffcf5a',Array.from({length:10},(_,i)=>{const a=Math.PI/2+i*Math.PI/5,r=i%2?.06:.15;return[.4+Math.cos(a)*r,1.0+Math.sin(a)*r];}),0,.045]);return P;}
+  // Hạnh: áo tím mận, khăn hồng, tóc búi. ph: đang nghe điện thoại. Cô đứng yên giữa phố suốt chương 1 và 2, lời kể không nhắc tới
+  function hanhP(ph,c1='#7c3b5c',up=0){const x=-up,Q=[['#20202e',[[-.15,0],[-.17,.45],[0,.5],[.15,.45],[.13,0],[.03,0],[0,.36],[-.05,0]],0,0],[c1,[[-.2,.34],[-.24,.7],[-.2,1.06],[-.08,1.19],[.09,1.19],[.2,1.05],[.24,.7],[.2,.34],[0,.3]],1,.01],['#b98868',OV(.02+x,1.36,.09,.115,up*2),0,.02],['#241a26',[[-.1+x,1.33],[-.11+x,1.46],[.0+x,1.52],[.11+x,1.47],[.09+x,1.41],[-.02+x,1.42]],1,.03],['#241a26',OV(-.11+x*1.4,1.45-up*.6,.06,.052),0,.031],['#a99fae',[[-.03+x,1.5],[.05+x,1.515],[.1+x,1.47],[.04+x,1.485]],0,.034],['#e88aa2',[[-.12,1.1],[-.13,1.21],[0,1.25],[.13,1.21],[.13,1.1],[0,1.06]],1,.033],['#e88aa2',[[-.1,1.12],[-.02,1.12],[-.04,.78],[-.13,.79]],0,.032]];
+    if(ph)Q.push([c1,[[.1,1.04],[.24,.96],[.32,1.1],[.2,1.34],[.14,1.31],[.2,1.12]],1,.036],['#b98868',OV(.15+x*.6,1.35,.04,.05),0,.04],['#e6efff',[[.1+x*.6,1.3],[.135+x*.6,1.3],[.15+x*.6,1.44],[.115+x*.6,1.44]],0,.042]);return Q;}
+  const hanhSit=ph=>{const Q=[['#2a2a3c',[[-.16,-.36],[-.18,.02],[.22,.06],[.26,-.36],[.18,-.36],[.14,-.06],[-.08,-.08],[-.08,-.36]],0,0],['#7c3b5c',[[-.17,-.02],[-.21,.3],[-.14,.56],[0,.63],[.13,.54],[.17,.26],[.13,-.02]],1,.01],['#a8755a',OV(.03,.77,.085,.105),0,.02],['#241a26',[[-.08,.76],[-.09,.87],[.02,.92],[.12,.86],[.1,.81],[0,.83]],1,.03],['#241a26',OV(-.1,.85,.055,.05),0,.031],['#e88aa2',[[-.11,.52],[-.11,.62],[.01,.66],[.12,.61],[.11,.52],[0,.48]],1,.033]];if(ph)Q.push(['#7c3b5c',[[.06,.46],[.2,.4],[.27,.54],[.17,.74],[.11,.71],[.16,.54]],1,.036],['#e6efff',[[.08,.7],[.115,.7],[.13,.84],[.095,.84]],0,.042]);return Q;};
+  const flat2=E=>mat(E,'alb=vC*.4;emi=vC*.34;',{...V,side:X.DoubleSide}),man2=(m,p,rim,at,sc=1,fx=1)=>{const o=new X.Mesh(figure(p,rim,fx<0?-.012:.012),m);o.position.set(...at);o.scale.set(sc*fx,sc,1);return o;};
+  // bàn nhựa, hai tô (một tô úp đĩa), ghế
+  function table4(E,o={}){const g=new X.Group(),K=new Kit(E,g);K.add('plain',box(.85,.05,.62,'#4a8a9a',[0,.55,0]));for(const a of[-1,1])K.add('plain',box(.05,.55,.05,'#3a6a78',[a*.34,.27,0]));for(const x of[-.2,.2])K.add('plain',cyl(.13,.075,.09,14,'#f1ead8',[x,.625,x*.3]));K.add('plain',cyl(.11,.11,.01,14,'#e0b548',[-.2,.668,-.06]),cyl(.15,.15,.015,18,'#dfe6ea',[.2,.68,.06]),cyl(.06,.06,.02,12,'#cfd8dc',[.2,.695,.06]));
+    for(const x of[-.72,.72]){K.add('plain',box(.3,.04,.3,'#c23a30',[x,.36,.05]));for(const a of[-1,1])for(const b of[-1,1])K.add('plain',box(.045,.36,.045,'#c23a30',[x+a*.12,.18,.05+b*.12]));}K.done();return g;}
+  // chồng ghế nhựa và con mèo ở bên kia đường
+  function stools(E){const g=new X.Group(),K=new Kit(E,g);for(let i=0;i<5;i++){const y=.36+i*.13,c=i%2?'#2f6fa8':'#c23a30';K.add('plain',box(.32,.05,.32,c,[0,y,0]));for(const a of[-1,1])for(const b of[-1,1])K.add('plain',box(.045,i?.13:.36,.045,c,[a*.13,i?y-.07:.18,b*.13]));}K.done();
+    g.add(man2(flat2(E),[['#1d1822',[[-.16,0],[-.17,.12],[-.1,.25],[.02,.27],[.06,.36],[.05,.44],[.09,.4],[.14,.4],[.18,.44],[.18,.35],[.15,.28],[.13,.1],[.14,0]],0,0],['#1d1822',[[-.14,.03],[-.27,.02],[-.33,.1],[-.3,.12],[-.25,.06],[-.13,.08]],1,.002]],'#e0a060',[.55,0,.1],1));return g;}
   function walkers(E,s,n,kd=[0,1,2,1,4,0,3,2,1,4,0,2]){const m=mat(E,'alb=vC*.4;emi=vC*.34;',{...V,side:X.DoubleSide}),cs=['#3f5a78','#7a3a44','#5a6a4a','#8a5a78','#6a5a86','#9a6a3a'],a=[];for(let i=0;i<n;i++){const k=kd[i%kd.length],o=new X.Mesh(figure(person(k,cs[i%6],cs[(i+2)%6],['#9a6a50','#b98868','#8a5c46'][i%3]),'#e9a55e',.012),m),d=i%2?1:-1;o.scale.set(d*rr(.94,1.08),rr(.94,1.06),1);s.add(o);a.push({o,d,x:rr(-9,9),z:rr(1.5,3.9),v:rr(.16,.34),p:rr(0,6)});}
     return{show(k){a.forEach((w,i)=>w.o.visible=i<k);},upd(t){for(const w of a){if(!w.o.visible)continue;const x=((w.x+w.d*t*w.v+8)%16+16)%16-8;w.o.position.set(x,Math.abs(Math.sin(t*w.v*8+w.p))*.022,w.z);w.o.rotation.z=Math.sin(t*w.v*8+w.p)*.012;}}};}
   B.stall=()=>{const E=mkEnv({sky:'#2c2a5a',gnd:'#35232c',md:[-.4,.7,.6],mc:'#262a54',fog:'#241c40',fr:[12,34]}),s=new X.Scene(),K=new Kit(E,s);seed=47;
@@ -4909,7 +4927,7 @@ const GFX=(()=>{
     for(let i=0;i<60;i++){const a=rnd()*TAU,q=rnd()*.26;K.add('plain',xf(paint(new X.TubeGeometry(new X.CatmullRomCurve3([0,1,2,3].map(j=>new X.Vector3(Math.cos(a+j*.6)*q,rnd()*.05,Math.sin(a+j*.6)*q))),6,.012,4),i%3?'#f0c95a':'#e2b23e'),[.12,1.13,.6]));}
     for(let c=0;c<3;c++)for(let i=0;i<5-c;i++)K.add('plain',cyl(.15,.08,.07,16,i%2?'#e8e2d4':'#cfd8dc',[.55+c*.3,1.02+i*.055,.42]));
     // ghế nhựa và bàn thấp
-    const stool=(x,z,c)=>{K.add('plain',box(.3,.04,.3,c,[x,.36,z]));for(const a of[-1,1])for(const b of[-1,1])K.add('plain',box(.045,.36,.045,c,[x+a*.12,.18,z+b*.12],[b*.08,0,-a*.08]));};for(const[x,z,c]of[[1.75,1.35,'#c23a30'],[2.6,1.2,'#2f6fa8'],[2.2,2.0,'#c23a30'],[-2.6,1.9,'#2f6fa8'],[-3.3,1.6,'#c23a30']])stool(x,z,c);K.add('plain',box(.75,.05,.6,'#4a8a9a',[2.2,.55,1.5]));for(const a of[-1,1])K.add('plain',box(.05,.55,.05,'#3a6a78',[2.2+a*.3,.27,1.5]));for(const[x,z]of[[2.02,1.42],[2.4,1.6]])K.add('plain',cyl(.12,.07,.08,14,'#f1ead8',[x,.62,z]),cyl(.1,.1,.01,14,'#e0b548',[x,.655,z]));K.done();
+    const stool=(x,z,c)=>{K.add('plain',box(.3,.04,.3,c,[x,.36,z]));for(const a of[-1,1])for(const b of[-1,1])K.add('plain',box(.045,.36,.045,c,[x+a*.12,.18,z+b*.12],[b*.08,0,-a*.08]));};for(const[x,z,c]of[[1.75,1.35,'#c23a30'],[2.2,2.0,'#c23a30'],[-2.6,1.9,'#2f6fa8'],[-3.3,1.6,'#c23a30']])stool(x,z,c);K.add('plain',box(.75,.05,.6,'#4a8a9a',[2.2,.55,1.5]));for(const a of[-1,1])K.add('plain',box(.05,.55,.05,'#3a6a78',[2.2+a*.3,.27,1.5]));for(const[x,z]of[[2.02,1.42],[2.4,1.6]])K.add('plain',cyl(.12,.07,.08,14,'#f1ead8',[x,.62,z]),cyl(.1,.1,.01,14,'#e0b548',[x,.655,z]));K.add('plain',cyl(.14,.14,.014,18,'#dfe6ea',[2.02,.672,1.42]),cyl(.055,.055,.02,12,'#cfd8dc',[2.02,.686,1.42]));K.done();
     // biển hiệu: tên Vy sơn thêm bên dưới, hơi nghiêng
     const sg=tex(1024,330,(x,w,h)=>{x.fillStyle='#1f4f58';x.fillRect(0,0,w,h);x.strokeStyle='#f0d9a0';x.lineWidth=9;x.strokeRect(16,16,w-32,h-32);x.textAlign='center';x.textBaseline='middle';x.fillStyle='#f7e6b8';x.font=`bold 112px ${SERIF}`;x.fillText('CAO LẦU THÀNH',w/2,112);x.save();x.translate(w/2+40,238);x.rotate(-.075);x.font=`bold 104px ${SERIF}`;x.fillStyle='#ffc94a';x.fillText('& VY',0,0);x.restore();});s.add(panel(E,2.5,.805,sg,[-.75,3.28,1.02],[-.06,0,.012]));
     const st=[],K2=new Kit(E,s);swag(K2,st,[-6.4,4.7,2.0],[6.2,4.9,1.8],12,{sag:.6,s:.32});K2.done();field(E,s,st,{lit:1,glow:.28});
@@ -4917,7 +4935,7 @@ const GFX=(()=>{
     const dad=[['#e8dcc4',[[-.2,.3],[-.27,.7],[-.24,1.06],[-.1,1.2],[.1,1.2],[.24,1.06],[.27,.7],[.2,.3]],1,0],['#6d8a86',[[-.17,.28],[-.2,.72],[-.12,.98],[.12,.98],[.2,.72],[.17,.28]],1,.01],['#a8714e',OV(.03,1.38,.1,.125),0,.02],['#28222a',[[-.09,1.36],[-.1,1.5],[.02,1.54],[.13,1.48],[.12,1.43],[0,1.45]],1,.03],['#a8714e',[[.18,1.04],[.36,.86],[.52,.92],[.53,.86],[.37,.76],[.12,.9]],1,.035]],
       vy=[['#2a3350',[[-.16,0],[-.18,.42],[0,.46],[.16,.42],[.14,0],[.03,0],[0,.32],[-.05,0]],0,0],['#a8392e',[[.1,.5],[.14,1.08],[.36,1.04],[.42,.6],[.3,.44]],1,.004],['#d9a432',[[-.18,.38],[-.21,.7],[-.18,1.02],[-.07,1.13],[.08,1.13],[.18,1.0],[.2,.7],[.17,.38]],1,.01],['#b07a58',OV(-.02,1.29,.09,.115),0,.02],['#1c1720',[[-.11,1.32],[-.09,1.43],[.02,1.46],[.11,1.41],[.23,1.38],[.29,1.2],[.27,.92],[.21,.9],[.2,1.18],[.1,1.27],[.02,1.35]],1,.03],['#b07a58',[[-.12,1.0],[-.32,1.02],[-.46,1.12],[-.44,1.17],[-.3,1.1],[-.08,1.08]],1,.035]],
       sit=(c)=>[['#2a2a3c',[[-.16,-.36],[-.18,.02],[.22,.06],[.26,-.36],[.18,-.36],[.14,-.06],[-.08,-.08],[-.08,-.36]],0,0],[c,[[-.17,-.02],[-.21,.3],[-.14,.56],[0,.63],[.13,.54],[.17,.26],[.13,-.02]],1,.01],['#a8755a',OV(.03,.77,.085,.105),0,.02],['#1c1720',[[-.08,.76],[-.09,.87],[.02,.92],[.12,.86],[.1,.81],[0,.83]],1,.03]];
-    const D=mk(dad,.014),Y=mk(vy,-.014),A1=mk(sit('#5a6a8a'),.012),A2=mk(sit('#7a4a5a'),-.012);D.position.set(-1.0,.12,.12);D.scale.setScalar(1.12);Y.position.set(.62,.02,1.55);Y.scale.setScalar(1.1);A1.position.set(1.72,.4,1.4);A2.position.set(2.68,.4,1.28);A2.scale.x=-1;s.add(D,Y,A1,A2);
+    const D=mk(dad,.014),Y=mk(vy,-.014),A1=mk(sit('#5a6a8a'),.012),A2=mk(hanhSit(0),-.012),T0=new X.Group(),T1=new X.Group();for(const[g,p,q]of[[T0,[2.68,0,1.22],[0,0,0]],[T1,[2.98,.16,1.36],[.12,.5,1.52]]]){const k=new Kit(E,g);k.add('plain',box(.3,.04,.3,'#2f6fa8',[0,.36,0]));for(const a of[-1,1])for(const b of[-1,1])k.add('plain',box(.045,.36,.045,'#2f6fa8',[a*.12,.18,b*.12],[b*.08,0,-a*.08]));k.done();g.position.set(...p);g.rotation.set(...q);s.add(g);}D.position.set(-1.0,.12,.12);D.scale.setScalar(1.12);Y.position.set(.62,.02,1.55);Y.scale.setScalar(1.1);A1.position.set(-3.3,.4,1.62);A2.position.set(2.68,.4,1.28);A2.scale.x=-1;s.add(D,Y,A1,A2);const four=on=>{A2.visible=T0.visible=on;T1.visible=!on;};   // bàn số bốn: người áo tím mận, hai tô, một tô úp đĩa
     const SL=new Lantern(E,.5);SL.setKind('star');SL.color('gold');for(const k of['OPEN','WRAP','LIT'])SL.u[k].value=1;SL.lay();SL.g.scale.setScalar(.4);s.add(SL.g);let lx=.05,ly=1.62,lz=1.6;SL.light=(k,c)=>E.lamp(0,[lx,ly,lz+.35],2.5,'#'+c.clone().lerp($c('#ffb45a'),.5).getHexString(),1.35*k);
     const tk=tex(256,120,(x,w,h)=>{x.fillStyle='#f5efe0';x.fillRect(0,0,w,h);x.fillStyle='#2a5a8a';x.fillRect(0,0,w,26);x.fillStyle='#2a2430';x.font='bold 40px sans-serif';x.textAlign='center';x.fillText('05:40',w/2,72);x.font='22px sans-serif';x.fillText('Hội An - Sài Gòn',w/2,104);}),TK=panel(E,.3,.14,tk,[0,0,0],[0,0,.08]);s.add(TK);
     E.lamp(1,[-1.2,2.15,.9],2.4,'#ffd6a0',1.25);E.lamp(2,[1.8,2.2,1.0],2.2,'#ffc890',.8);E.lamp(3,[-4.6,3.8,2.0],2.8,'#ffb27a',.55);E.lamp(4,[4.6,3.9,2.0],2.8,'#ffb884',.55);
@@ -4925,11 +4943,12 @@ const GFX=(()=>{
     const steam=sprites(Array.from({length:16},()=>({p:[-1.5+rr(-.28,.28),rr(0,1.5),.55+rr(-.1,.1)],s:rr(.4,.8),c:'#c9b9b0',a:.16})),1,{h:1.5});steam.position.y=1.35;s.add(steam);
     const qm=[person(0,'#5a6a86','#5a6a86','#a8755a'),person(2,'#8a4a5a','#5a4a76','#b98868')].map((q,i)=>{const o=mk(q,.012);o.position.set(-2.45-i*.62,.02,1.5+i*.2);o.scale.setScalar(1.08);s.add(o);return o;});const at=(x,y,z)=>{lx=x;ly=y;lz=z;SL.g.position.set(x,y,z);};
     return{s,E,cam:camAt([.25,1.6,7.7],[.02,1.6,0],37.5),pan:.22,SL,upd(t){SL.upd(t);qm.forEach((o,i)=>o.rotation.z=Math.sin(t*.7+i*2)*.01);D.rotation.z=Math.sin(t*1.1)*.012;Y.rotation.z=Math.sin(t*.9+1)*.01;if(TK.visible)TK.rotation.z=.08+Math.sin(t*.8)*.05;},moods:{
-      tell:()=>{D.visible=Y.visible=true;D.position.set(-1.0,.12,.12);TK.visible=false;steam.visible=true;at(.02,1.42,1.62);},
-      hang:()=>{D.visible=true;Y.visible=false;TK.visible=true;steam.visible=true;at(.55,1.88,1.45);TK.position.set(.55,1.22,1.5);},
-      gone:()=>{D.visible=Y.visible=false;TK.visible=false;steam.visible=false;at(.55,1.88,1.45);}}};};
+      left:()=>{D.visible=Y.visible=true;four(false);D.position.set(-1.0,.12,.12);TK.visible=false;steam.visible=true;at(.02,1.42,1.62);},
+      tell:()=>{four(true);D.visible=Y.visible=true;D.position.set(-1.0,.12,.12);TK.visible=false;steam.visible=true;at(.02,1.42,1.62);},
+      hang:()=>{four(true);D.visible=true;Y.visible=false;TK.visible=true;steam.visible=true;at(.55,1.88,1.45);TK.position.set(.55,1.22,1.5);},
+      gone:()=>{four(false);D.visible=Y.visible=false;TK.visible=false;steam.visible=false;at(.55,1.88,1.45);}}};};
 
-  /* ---------- gác xép: 38 chiếc đèn, 1988 ở trong cùng, 2025 gần cửa gác ---------- */
+  /* ---------- gác xép: mỗi năm một chiếc, 1988 ở trong cùng, 2025 gần cửa gác; móc 2007 trống cho tới kết 3 ---------- */
   B.attic=()=>{const E=mkEnv({sky:'#262846',gnd:'#1e1519',md:[0,.4,-.9],mc:'#26315e',fog:'#0b0713',fr:[7,21]}),s=new X.Scene(),K=new Kit(E,s);seed=61;const Z0=-13.4;
     K.add('wood',quad(16,7,'#6b4429',[0,0,-5.6],[-Math.PI/2,0,Math.PI/2]));for(const a of[-1,1])K.add('wood',quad(17,4.7,'#5f3d26',[a*1.72,1.88,-5.6],[0,-a*Math.PI/2,0]).applyMatrix4(new X.Matrix4().makeTranslation(-a*1.72,-1.88,0)).applyMatrix4(new X.Matrix4().makeRotationZ(a*.76)).applyMatrix4(new X.Matrix4().makeTranslation(a*1.72,1.88,0)));
     for(let i=0;i<11;i++)for(const a of[-1,1])K.add('grain',box(.12,4.6,.14,'#3c2416',[a*1.62,1.86,1.4-i*1.45],[0,0,a*.76]));for(const x of[-1.05,0,1.05])K.add('grain',box(.12,.14,15.5,'#4a2c1a',[x,x?2.62:2.92,-5.8]));for(let i=0;i<6;i++)K.add('grain',box(3.4,.1,.1,'#3c2416',[0,2.52,.4-i*2.6]));
@@ -4942,16 +4961,18 @@ const GFX=(()=>{
     for(let i=0;i<N;i++){const z=-1.0-(N-1-i)*.315,cx=i<3?[-.95,.02,1.0][i]:i<10?(i%2?-1.25:1.25):[-1.05,0,1.05][i%3],y=(cx===0?2.12:1.86)+rr(-.05,.05),pz=i<3?-12.35+i*.12:z,pap=i<3;ps.push([cx,y,pz]);M.compose(new X.Vector3(cx,y,pz),q.setFromEuler(e.set(0,rnd()*6,pap?[.16,-.2,.12][i]:rr(-.03,.03))),new X.Vector3(.42,pap?[.36,.47,.41][i]:.42,.42));ms.forEach(m=>m.setMatrixAt(i,M));ms[0].setColorAt(i,$c(pap?['#e9c3b4','#eab7ae','#efb9b6'][i]:pinks[i%4]));}
     ms.forEach(m=>{m.frustumCulled=false;s.add(m);});
     // dây treo và thẻ năm
-    const K2=new Kit(E,s);ps.forEach((p,i)=>K2.add('plain',cyl(.006,.006,(p[0]===0||i===1?2.86:2.56)-p[1]-.2,4,'#2a1a14',[p[0],((p[0]===0||i===1?2.86:2.56)+p[1]+.2)/2,p[2]])));K2.add('grain',cyl(.012,.012,.5,6,'#8a6a40',[0,2.62,-.12]),xf(paint(new X.TubeGeometry(new X.CatmullRomCurve3([[0,2.38,0],[0,2.3,0],[.05,2.25,0],[.1,2.29,0],[.1,2.33,0]].map(a=>new X.Vector3(...a))),16,.013,6),'#8a6a40'),[0,0,-.12]));K2.done();
+    const K2=new Kit(E,s);ps.forEach((p,i)=>K2.add('plain',cyl(.006,.006,(p[0]===0||i===1?2.86:2.56)-p[1]-.2,4,'#2a1a14',[p[0],((p[0]===0||i===1?2.86:2.56)+p[1]+.2)/2,p[2]])));const hook=p=>xf(paint(new X.TubeGeometry(new X.CatmullRomCurve3([[0,.1,0],[0,.02,0],[.05,-.03,0],[.1,.01,0],[.1,.05,0]].map(a=>new X.Vector3(...a))),16,.013,6),'#8a6a40'),p),GAP=19;K2.add('grain',hook([0,ps[GAP][1]+.22,ps[GAP][2]]));K2.add('grain',cyl(.012,.012,.5,6,'#8a6a40',[0,2.62,-.12]),xf(paint(new X.TubeGeometry(new X.CatmullRomCurve3([[0,2.38,0],[0,2.3,0],[.05,2.25,0],[.1,2.29,0],[.1,2.33,0]].map(a=>new X.Vector3(...a))),16,.013,6),'#8a6a40'),[0,0,-.12]));K2.done();
     const tg=tex(1024,1024,(x)=>{x.clearRect(0,0,1024,1024);x.textAlign='center';x.textBaseline='middle';for(let i=0;i<39;i++){const u=(i%6)*170,v=(i/6|0)*146;x.fillStyle='#f0dfb8';x.beginPath();x.moveTo(u+8,v+26);x.lineTo(u+30,v+6);x.lineTo(u+160,v+8);x.lineTo(u+162,v+132);x.lineTo(u+26,v+134);x.lineTo(u+6,v+112);x.closePath();x.fill();x.fillStyle='#a3261f';x.beginPath();x.arc(u+22,v+70,6,0,TAU);x.fill();x.fillStyle='#3a2414';x.font=`italic 60px ${SERIF}`;x.fillText(String(1988+i),u+92,v+74);}}),TG=[];
     const tagG=(i,p,w)=>{const g=new X.PlaneGeometry(w,w*.86),uv=g.attributes.uv,u=(i%6)*170/1024,v=1-((i/6|0)*146)/1024;for(let k=0;k<4;k++)uv.setXY(k,u+uv.getX(k)*.166,v-(1-uv.getY(k))*.1426);return xf(g,p,[0,0,rr(-.12,.12)]).toNonIndexed();};ps.forEach((p,i)=>TG.push(tagG(i,[p[0]+.2,p[1]+.3,p[2]+.1],.17)));TG.push(tagG(38,[.16,2.16,-.06],.2));
     const tm=new X.Mesh(X.mergeGeometries(TG),mat(E,`vec4 q=texture2D(MP,vU);if(q.a<.5)discard;alb=q.rgb;wr=.6;emi=q.rgb*.10;`,{head:'uniform sampler2D MP;',u:{MP:{value:tg}},side:X.DoubleSide}));s.add(tm);
     const gl=sprites(ps.map(p=>({p,s:1.7,c:'#ff9a8a',a:.42})),0,{ro:7});s.add(gl);const ga=gl.geometry.attributes.aCo;s.add(sprites(Array.from({length:80},()=>({p:[rr(-2,2),rr(.3,2.6),rr(-11,1)],s:rr(.012,.03),c:'#ffe0c0',a:.55})),1,{h:2.7}));
-    const o=new Float32Array(N),l=new Float32Array(N);let to=0,tl=0,t1=0,t2=0,ph=1;const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
-    const api={s,E,cam:camAt([0,1.5,2.1],[0,1.72,-4],46),pan:.12,upd(t){let bl=[0,0,0,0,0];for(let i=0;i<N;i++){const d=RM?0:i*.085;o[i]=i<3?1:to?Math.max(o[i],ez((t-t1-(RM?0:(N-1-i)*.07))/.55)):0;l[i]=tl?Math.max(l[i],ez((t-t2-d)/.5)):0;st.setXY(i,o[i],l[i]);ga.setW(i,.42*l[i]);bl[Math.min(4,(N-1-i)/7.6|0)]+=l[i]/7.6;}st.needsUpdate=true;ga.needsUpdate=true;
+    const o=new Float32Array(N),l=new Float32Array(N),mG=new X.Matrix4(),m0=new X.Matrix4().makeScale(0,0,0).setPosition(...ps[GAP]);ms[0].getMatrixAt(GAP,mG);let has=null;const put7=v=>{if(has===v)return;has=v;ms.forEach(m=>{m.setMatrixAt(GAP,v?mG:m0);m.instanceMatrix.needsUpdate=true;});};let to=0,tl=0,t1=0,t2=0,ph=1;const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+    const api={s,E,cam:camAt([0,1.5,2.1],[0,1.72,-4],46),pan:.12,upd(t){let bl=[0,0,0,0,0];for(let i=0;i<N;i++){const d=RM?0:i*.085;o[i]=i<3?1:to?Math.max(o[i],ez((t-t1-(RM?0:(N-1-i)*.07))/.55)):0;l[i]=tl?Math.max(l[i],ez((t-t2-d)/.5)):0;if(i===GAP&&!has)l[i]=0;st.setXY(i,o[i],l[i]);ga.setW(i,.42*l[i]);bl[Math.min(4,(N-1-i)/7.6|0)]+=l[i]/7.6;}st.needsUpdate=true;ga.needsUpdate=true;
         for(let k=0;k<5;k++)E.lamp(2+k,[0,1.9,-1.4-k*2.4],2.7,'#ffae92',1.5*Math.min(1,bl[k]));const c=api.cam.p;E.lamp(0,[c[0]+.15,c[1]-.1,c[2]-.7],3.0,'#dbe4ff',ph*1.25);E.lamp(1,[c[0]+.1,c[1]+.1,c[2]-2.4],2.2,'#c8d4ff',ph*.7);},moods:{
-      dark:()=>{to=tl=0;ph=1;o.fill(0);l.fill(0);api.cam=camAt([0,1.5,2.1],[0,1.72,-4],46);},old:()=>{to=tl=0;ph=1;api.cam=camAt([.05,1.55,-9.9],[.02,1.62,-13],50);},
-      open:()=>{if(!to)t1=U.T.value;to=1;tl=0;ph=.85;api.cam=camAt([0,1.45,2.3],[0,1.74,-4],46);},lit:()=>{if(!to)t1=U.T.value-9;to=1;if(!tl)t2=U.T.value;tl=1;ph=.12;api.cam=camAt([0,1.45,2.3],[0,1.74,-4],46);}}};return api;};
+      gap:()=>{put7(0);to=tl=0;ph=1;o.fill(0);l.fill(0);api.cam=camAt([-.5,1.62,-5.25],[.12,2.2,-6.67],46);},
+      full:()=>{put7(1);if(!to)t1=U.T.value-9;to=1;if(!tl)t2=U.T.value-9;tl=1;ph=.12;api.cam=camAt([0,1.45,2.3],[0,1.74,-4],46);},
+      dark:()=>{put7(0);to=tl=0;ph=1;o.fill(0);l.fill(0);api.cam=camAt([0,1.5,2.1],[0,1.72,-4],46);},old:()=>{put7(0);to=tl=0;ph=1;api.cam=camAt([.05,1.55,-9.9],[.02,1.62,-13],50);},
+      open:()=>{put7(0);if(!to)t1=U.T.value;to=1;tl=0;ph=.85;api.cam=camAt([0,1.45,2.3],[0,1.74,-4],46);},lit:()=>{put7(0);if(!to)t1=U.T.value-9;to=1;if(!tl)t2=U.T.value;tl=1;ph=.12;api.cam=camAt([0,1.45,2.3],[0,1.74,-4],46);}}};return api;};
 
   /* ---------- Praha, tháng Mười Hai: cửa sổ tiệm may ---------- */
   B.prague=()=>{const E=mkEnv({sky:'#4a5070',gnd:'#33364a',md:[-.4,.8,.5],mc:'#3a4260',fog:'#232c50',fr:[12,34]}),s=new X.Scene(),K=new Kit(E,s);seed=83;
@@ -4970,8 +4991,22 @@ const GFX=(()=>{
     const sg=tex(1024,360,(x,w,h)=>{const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'#5c2417');g.addColorStop(1,'#3a140e');x.fillStyle=g;x.fillRect(0,0,w,h);x.strokeStyle='#d9a441';x.lineWidth=10;x.strokeRect(22,22,w-44,h-44);x.textAlign='center';x.textBaseline='middle';x.font=`bold 228px ${SERIF}`;x.fillStyle='#1d0906';x.fillText('LÀNH',w/2+5,h/2+20);x.fillStyle='#f0bd58';x.fillText('LÀNH',w/2,h/2+14);});s.add(panel(E,1.7,.6,sg,[-.86,3.72,.44],[-.03,0,0]));
     const kt=tex(1024,140,(x,w,h)=>{x.clearRect(0,0,w,h);x.fillStyle='#f3e3b8';x.textAlign='center';x.textBaseline='middle';x.font=`600 84px ${SERIF}`;x.fillText('KREJČOVSTVÍ',w/2,h/2+4);});s.add(panel(E,2.2,.3,kt,[-.2,2.98,.2],[0,0,0],{tr:1}));
     const K3=new Kit(E,s);K3.add('plain',cyl(.05,.07,3.6,10,'#23283a',[3.7,1.8,1.6]),cyl(.16,.1,.36,8,'#23283a',[3.7,3.78,1.6]),cyl(.02,.2,.14,8,'#23283a',[3.7,4.03,1.6]));K3.add('emit',cyl(.13,.11,.26,10,'#ffe6b0',[3.7,3.72,1.62]));K3.done();s.add(sprites([{p:[3.7,3.72,1.75],s:2.6,c:'#ffcf8a',a:.6}],0));
+    const sm=mat(E,'alb=vC*.6;emi=vC*.42;',{...V,side:X.DoubleSide}),KS=new Kit(E,s);KS.add('plain',cyl(.03,.03,2.5,8,'#23283a',[-1.62,1.25,4.95]),box(.42,.42,.03,'#b8322c',[-1.62,2.4,4.95]),box(.3,.05,.035,'#f4ead2',[-1.62,2.46,4.96]),box(.3,.05,.035,'#f4ead2',[-1.62,2.34,4.96]));KS.done();
+    const coat=man2(sm,[['#20202e',[[-.13,0],[-.14,.3],[.13,.3],[.12,0],[.03,0],[0,.24],[-.04,0]],0,0],['#8d929c',[[-.2,.26],[-.23,.7],[-.21,1.06],[-.09,1.2],[.09,1.2],[.21,1.06],[.23,.7],[.21,.26]],1,.01],['#d9b49a',OV(.02,1.36,.09,.11),0,.02],['#c9c4bc',[[-.1,1.3],[-.11,1.46],[.0,1.52],[.12,1.46],[.1,1.38],[0,1.42],[-.05,1.32]],1,.03],['#4a3a3a',[[-.12,.62],[.14,.62],[.14,.8],[-.12,.8]],0,.035]],'#ff9fb8',[-.95,0,4.75],1.06),
+      girl=man2(sm,[...person(1,'#5a6a86','#3a4a66','#b98868').slice(0,4),['#241a26',[[-.11,1.4],[-.16,1.1],[-.1,.96],[-.04,1.2]],1,.028],['#8a4a3a',[[.24,0],[.52,0],[.52,.5],[.24,.5]],0,.03],['#6a3a2e',[[.33,.5],[.36,.5],[.36,.6],[.41,.6],[.41,.5],[.44,.5],[.44,.63],[.33,.63]],0,.031]],'#ff9fb8',[-.95,0,4.75],1.06);s.add(coat,girl);coat.visible=girl.visible=false;
     const snow=sprites(Array.from({length:240},()=>({p:[rr(-6,6),rr(0,6),rr(.3,7)],s:rr(.03,.075),c:'#e6edff',a:.75})),4,{h:6});s.add(snow);let w=0,wt=0,lt=0;
-    return{s,E,cam:camAt([.45,1.7,8.2],[-.1,1.95,0],38),pan:.24,WL:C,upd(t){const dt=Math.min(.1,Math.max(0,t-lt));lt=t;w+=(wt-w)*(RM?1:1-Math.exp(-dt*1.1));LT.value=w;gH.userData.K.value=w;C.u.LIT.value=w;inn.material.uniforms.W.value=w;C.upd(t);E.lamp(0,[-.86,1.7,.9],2.9,'#ffa48c',1.5*w);E.lamp(2,[-.86,.3,2.6],2.4,'#ff9f90',.7*w);E.lamp(1,[3.6,3.5,2.1],3.0,'#ffd7a0',1.1);},moods:{before:()=>{wt=0;w=0;},lit:()=>{wt=1;}}};};
+    return{s,E,cam:camAt([.45,1.7,8.2],[-.1,1.95,0],38),pan:.24,WL:C,stop(k){coat.visible=k==='coat';girl.visible=k==='girl';},upd(t){const dt=Math.min(.1,Math.max(0,t-lt));lt=t;w+=(wt-w)*(RM?1:1-Math.exp(-dt*1.1));LT.value=w;gH.userData.K.value=w;C.u.LIT.value=w;inn.material.uniforms.W.value=w;C.upd(t);E.lamp(0,[-.86,1.7,.9],2.9,'#ffa48c',1.5*w);E.lamp(2,[-.86,.3,2.6],2.4,'#ff9f90',.7*w);E.lamp(1,[3.6,3.5,2.1],3.0,'#ffd7a0',1.1);},moods:{before:()=>{wt=0;w=0;},lit:()=>{wt=1;},stop:()=>{wt=1;}}};};
+
+  /* ---------- nhìn từ cửa gác xuống phố: Hạnh bên kia đường, mặt hồng ánh đèn ---------- */
+  B.window=()=>{const E=mkEnv({sky:'#262a58',gnd:'#2a2030',md:[.3,.8,.5],mc:'#333c70',fog:'#141430',fr:[14,40]}),s=new X.Scene(),K=new Kit(E,s);seed=97;
+    const sky=new X.Mesh(new X.PlaneGeometry(60,26),skyMat(E,{a:'#2a2450',b:'#171638',c:'#090a20',stars:.6}));sky.position.set(0,12,-16);s.add(sky);K.add('stone',quad(26,14,'#8c7c74',[0,0,-1],[-Math.PI/2,0,0]));
+    house(K,-5.7,-3.6,3.9,1.5,2,{open:9});house(K,-1.75,-3.5,3.8,1.2,0,{open:9});house(K,2.2,-3.6,3.9,1.7,4,{open:9});house(K,6.1,-3.5,3.7,1.3,1,{open:9});
+    // khung cửa gác và hai cánh vừa bung ra
+    const f='#3a2216';K.add('grain',box(3.2,.16,.3,f,[0,3.4,4.05]),box(3.2,.18,.3,f,[0,6.42,4.05]));for(const a of[-1,1]){K.add('grain',box(.16,3.2,.3,f,[a*1.16,4.9,4.05]));K.add('wood',box(.95,2.8,.05,'#3d6152',[a*1.42,4.8,3.5],[0,a*1.12,0]));for(let i=0;i<8;i++)K.add('grain',box(.85,.03,.08,'#24382f',[a*1.42,3.6+i*.32,3.5],[0,a*1.12,0]));}K.done();
+    const st=stools(E);st.position.set(1.62,0,-2.3);st.scale.setScalar(1.15);s.add(st);const H=man2(mat(E,'alb=vC*.5;emi=vC*vec3(.44,.27,.33);',{...V,side:X.DoubleSide}),hanhP(1,'#7c3b5c',.028),'#ff9fb8',[.62,0,-2.1],1.3);H.rotation.x=-.12;s.add(H);
+    const pool=sprites([{p:[.4,.25,-1.2],s:5.2,c:'#ff86a4',a:.34},{p:[.62,1.75,-2.0],s:1.5,c:'#ffa6bb',a:.3}],0);s.add(pool);s.add(sprites(Array.from({length:30},()=>({p:[rr(-5,5),rr(0,5),rr(-3,3)],s:rr(.02,.05),c:'#ffb7c6',a:.5})),1,{h:5}));
+    E.lamp(0,[.3,3.2,.6],5.2,'#ff8fa8',1.9);E.lamp(1,[-3.4,2.6,-.4],3.8,'#ff93ac',1.1);E.lamp(2,[4.0,2.6,-.4],3.8,'#ff93ac',1.1);E.lamp(3,[0,5.2,4.8],1.8,'#ffa0b4',1.2);
+    return{s,E,cam:camAt([.05,5.35,6.0],[.35,1.45,-2.1],37),pan:.12,upd(t){pool.userData.K.value=1+.05*Math.sin(t*2.3);},moods:{}};};
 
   /* ---------- vòng lặp ---------- */
   let cur=null,name='',t0=performance.now(),px=0,py=0,sx=0,sy=0,host=null,run=true,slow=[],onSlow=null,push=0,pushT=0;
@@ -5157,7 +5192,7 @@ const CHARS=(()=>{
   return{defs,LIST,body:(k,w)=>svg(LIST[k].b(w),'cb'),face:(k,m,b=1)=>svg(`<g transform="translate(${LIST[k].h})">`+(LIST[k].f[m]||Object.values(LIST[k].f)[0])(b).join('')+LIST[k].n()+'</g>','cf'),side:k=>LIST[k].side};
 })();
 
-/* ===== [TRANH] Ba bức hồi tưởng, vẽ SVG kiểu cắt giấy ===== */
+/* ===== [TRANH] Sáu bức vẽ SVG kiểu cắt giấy: ba hồi tưởng, gói giấy báo, lòng đèn, chìa khóa ===== */
 const PICS=(()=>{
   const wrap=(bg,x)=>`<svg viewBox="0 0 460 320" aria-hidden="true"><defs><clipPath id="pcl"><path d="M8 14L60 7L150 12L248 6L340 11L452 8L455 90L450 180L456 250L451 312L352 308L240 314L130 309L40 313L6 308L10 220L4 120Z"/></clipPath><filter id="psh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#12071f" flood-opacity=".5"/></filter><filter id="pgl" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="16"/></filter></defs><path d="M2 8L60 1L150 6L248 0L340 5L458 2L460 90L456 180L460 256L457 319L352 314L240 320L130 315L40 319L0 314L4 220L-1 120Z" fill="#f3e3c0"/><g clip-path="url(#pcl)">${bg}${x}</g></svg>`;
   const G=(...p)=>`<g filter="url(#psh)">${p.join('')}</g>`,P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,L=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
@@ -5171,6 +5206,26 @@ const PICS=(()=>{
         +G(P('M150 322C146 262 152 214 178 204C206 196 226 214 228 252C232 284 232 304 232 322Z','#4a2f4e'),P('M172 170C168 146 184 132 202 134C220 136 228 152 222 172C218 190 206 200 194 198C182 196 174 186 172 170Z','#b98468'),P('M168 172C160 146 176 124 202 126C216 126 226 136 226 146C212 140 194 144 186 156C184 166 180 176 172 182Z','#d8d0d4'),P('M160 160c-12-2-18 8-13 17c6 8 18 6 20-4z','#d8d0d4'),P('M216 226C236 236 250 250 262 262L256 270C238 262 220 252 208 246Z','#5a3a5e'))
         +G(P('M262 324C260 290 264 264 282 258C300 254 312 268 312 290L314 324Z','#3f6a9a'),P('M270 236C268 218 280 208 293 210C306 212 312 224 308 238C305 250 296 256 287 254C278 252 272 246 270 236Z','#d9a583'),P('M266 240C260 214 276 200 294 202C308 204 316 214 312 226C300 218 286 218 278 228C276 236 274 242 268 246Z','#2a1c2e'),P('M304 274C318 270 332 262 342 254L346 261C336 272 320 282 306 286Z','#4a78aa'),`<circle cx="260" cy="266" r="6" fill="#d9a583"/>`)
         +L('M343 256L356 226','#7a5230',3)+`<circle cx="358" cy="254" r="44" fill="#ff9ab0" opacity=".5" filter="url(#pgl)"/>`+G(P('M351 228h14l26 40q-33 12-66 0z','#f58aa6'),P('M351 228h14l5 44q-12 2-24 0z','#ffc2cc'),P('M354 272h8l2 18h-12z','#e0708e')));},
+    // ngày cuối ở Hội An, 2007: đôi tay bà gói chiếc đèn vào giấy báo
+    parcel(){const col=(x,y,w,n)=>{let o='';for(let i=0;i<n;i++)o+=`<rect x="${x}" y="${y+i*7}" width="${w-((i*13)%5)*4}" height="2.6" fill="#8d8a86" opacity=".6"/>`;return o;};
+      return wrap(`<rect width="460" height="320" fill="#6a4128"/>`,L('M-5 70L465 52M-5 170L465 150M-5 268L465 250','#543220',3)+`<ellipse cx="230" cy="150" rx="250" ry="150" fill="#ffc77a" opacity=".2"/>`
+        +G('<g transform="rotate(-6 230 166)">',P('M78 62L392 56L398 262L70 270Z','#e4dfd3'),`<text x="98" y="92" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#5a5652">QUẢNG NAM</text>`,col(98,104,86,20),col(204,104,82,20),col(306,76,70,24),'</g>')
+        +'<g transform="rotate(38 236 168)">'+G(P('M214 88H258L268 104V232L258 248H214L204 232V104Z','#f58aa6'),P('M204 104L214 88V248L204 232Z','#d86f8c'),P('M268 104L258 88V248L268 232Z','#ffb0c2'),...[218,228,238,248].map(x=>L(`M${x} 90V246`,'#c65f7c',1.8)),P('M210 82H262V92H210ZM210 244H262V254H210Z','#5a3218'),L('M236 82V58','#3a2a20',2.4),L('M236 254V286','#e0708e',7))+'</g>'
+        +G(P('M286 98L398 72L400 246L276 256C296 210 296 150 286 98Z','#eeeae0'),P('M286 98C300 150 298 210 276 256L290 254C308 208 310 150 298 95Z','#cfc9bb'))+col(322,104,60,18)
+        +G(P('M470 330L372 300C346 290 330 262 322 238C318 226 330 220 338 230L352 250C342 226 334 206 332 192C330 180 344 176 350 188L366 226C360 204 356 188 356 176C357 164 370 164 374 176L384 218C382 202 382 190 386 182C392 174 402 180 402 192L404 232C424 246 446 262 470 272Z','#b98468'),L('M352 250L364 268M366 226L378 250M384 218L392 240','#96664c',2.4),L('M420 262q14 8 34 12','#96664c',2))
+        +G(P('M-10 330L74 304C98 296 116 270 126 248C132 236 120 228 110 240L98 256C110 232 118 214 120 200C122 188 108 184 102 196L84 234C92 210 96 196 96 184C95 172 82 172 78 184L66 226C68 210 68 198 64 190C58 182 48 188 48 200L46 240C28 254 10 266 -10 274Z','#b98468'),L('M98 256L88 274M84 234L72 258M66 226L58 248','#96664c',2.4))
+        +G(P('M196 330C192 306 196 292 206 288L212 300L214 280C216 272 226 272 228 280L230 298L236 278C240 270 250 274 248 282L246 300L254 290C262 286 266 294 262 302C258 316 256 324 254 330Z','#e0ab88')));},
+    // lòng chiếc đèn trước cửa: ba mẩu nến, một bóng đèn
+    candles(){const rib=[];for(let i=-4;i<=4;i++)rib.push(L(`M${230+i*22} 8Q${230+i*58} 150 ${230+i*30} 312`,'#6a2418',3.4,'opacity=".8"'));const nen=(x,h,c)=>G(P(`M${x-17} 252V${252-h}q17 -9 34 0V252q-17 8 -34 0z`,c),P(`M${x-17} ${252-h}q17 -9 34 0q-17 9 -34 0z`,'#fff2d6'),P(`M${x+9} ${252-h+3}q5 12 2 ${h*.6}q-5 5 -7 -2z`,'#fff2d6'))+L(`M${x} ${252-h}q3 -7 -1 -13`,'#2a1a18',3);
+      return wrap(`<rect width="460" height="320" fill="#a8281e"/><ellipse cx="230" cy="128" rx="230" ry="150" fill="#e8642a" opacity=".55"/><ellipse cx="230" cy="112" rx="120" ry="92" fill="#ffc46a" opacity=".5" filter="url(#pgl)"/>`,rib.join('')
+        +L('M230 -4V54','#2a2024',4)+G(P('M212 50H248V72H212Z','#3a2a2c'),P('M216 72H244C246 84 262 92 262 116C262 136 248 148 230 148C212 148 198 136 198 116C198 92 214 84 216 72Z','#ffe2a8'))+P('M212 96C206 104 205 116 209 124C212 126 214 124 213 120C211 112 213 104 218 98C218 94 214 93 212 96Z','#fffaf0')+L('M220 118l6 -12l5 12l5 -12l5 12','#d9822a',2.4)
+        +G(P('M70 250Q230 224 390 250L402 272Q230 304 58 272Z','#7a4a2a'),P('M70 250Q230 224 390 250Q230 272 70 250Z','#9a643a'))+nen(148,46,'#ecd9ae')+nen(230,30,'#e6d0a2')+nen(312,58,'#f0dfb8'));},
+    // chìa khóa năm 1988 trong lòng bàn tay
+    key(){return wrap(`<rect width="460" height="320" fill="#241d4a"/><ellipse cx="230" cy="150" rx="240" ry="150" fill="#5a3a5a" opacity=".6"/><circle cx="96" cy="60" r="70" fill="#ffb27a" opacity=".22" filter="url(#pgl)"/>`,
+        G(P('M452 330L330 330C262 326 190 306 150 268C118 238 108 200 118 172L60 118C48 104 64 88 80 98L144 138L104 66C98 50 118 40 130 54L184 122L160 44C158 28 178 24 188 38L224 116L218 56C220 42 238 42 244 56L262 132C292 146 322 160 344 182C362 172 392 158 412 160C428 164 426 180 412 186L372 214C392 246 420 262 460 270Z','#e0ab86'),L('M144 138Q160 154 168 170M184 122Q196 138 200 152M224 116Q230 132 230 146M262 132Q256 142 250 150','#b87f5e',3),L('M170 210Q222 190 300 214M176 246Q230 214 262 168','#c08a68',3.4,'opacity=".75"'))
+        +L('M196 176L270 236M276 230L262 246M286 238L272 254','#b0573f',9,'opacity=".42"')+`<circle cx="184" cy="166" r="17" fill="none" stroke="#b0573f" stroke-width="7" opacity=".42"/>`
+        +'<g transform="translate(30 -14)">'+G(L('M196 176L272 238','#8f7a4c',10),`<circle cx="182" cy="164" r="19" fill="none" stroke="#8f7a4c" stroke-width="9"/>`,L('M262 230L248 246M274 240L260 256','#8f7a4c',8))+L('M198 174L270 233','#d9c88e',2.6)+`<path d="M168 156a18 18 0 0 1 24 -8" fill="none" stroke="#e8d9a4" stroke-width="3"/>`+'</g>'
+        +P('M330 330L352 300C390 312 430 316 462 314V330Z','#7c3b5c'));},
     window(){const d=[];for(let i=0;i<26;i++)d.push(L(`M${(i*71)%440+8} ${60+(i*37)%150}v${14+(i*13)%46}`,'#dfe9f2',2.2,'opacity=".35"'));
       return wrap(`<rect width="460" height="320" fill="#6d7f98"/>`,
         `<clipPath id="wcl"><path d="M284 66C322 62 350 92 348 128C346 166 316 192 280 190C244 188 218 160 220 124C222 90 248 68 284 66Z"/></clipPath><rect x="34" y="24" width="392" height="232" fill="#a9b9cb"/><ellipse cx="120" cy="90" rx="120" ry="80" fill="#c5d1de" opacity=".6"/><ellipse cx="360" cy="220" rx="140" ry="60" fill="#8d9fb6" opacity=".6"/>${d.join('')}<g clip-path="url(#wcl)"><rect width="460" height="320" fill="#171c44"/><circle cx="284" cy="122" r="46" fill="#ffe9b8" opacity=".45" filter="url(#pgl)"/><circle cx="284" cy="122" r="34" fill="#fdf1cf"/><path d="M210 200L240 176L262 178L276 166L292 180L320 176L356 196V260H210Z" fill="#0c1030"/></g>${L('M284 66C322 62 350 92 348 128C346 166 316 192 280 190C244 188 218 160 220 124C222 90 248 68 290 67','#eef4f9',7,'opacity=".75"')}`
@@ -5189,33 +5244,47 @@ const SCRIPT=String.raw`
 @amb street
 @music closing
 : The taxi can't get any closer. The old town is full of lanterns tonight, and full of people walking under them with their phones held up.
-: So I drag my suitcase over the stones for the last two streets, counting doors.
+@sfx click
+: So I drag my suitcase over the stones for the last two streets, counting doors. It clicks. Wheels do that.
 : I was eight the last time I came here. I remember everything being taller.
 : The signboard has been repainted so often that the letters have gone soft at the edges. *Lành.* It was my grandmother's shop. It was also her name.
 : The lantern by the door is already lit.
 MAI(confused): Huh.
-: A neighbour, probably. I think people do that here, look after each other's doors.
-: I'm glad of it. Without the light I'd have walked straight past.
+: A neighbour, probably. I'm glad of it. Without the light I'd have walked straight past.
+: Mum said the key would be under the flowerpot with the chip in it. It is.
 @hide mai
 @scene shop
 @clock 17:52
 @amb shop
 : Inside it smells of boiled bamboo and glue, and of cloth that's been folded for a long time.
 : There are lanterns on every beam. When I come in they all turn a little, as if they've looked round to see who it is.
+: There are two nails by the door, side by side. I hang the key on the left one.
 MAI(smile): Hi, Bà.
 : *Bà* means grandmother. I grew up in Prague, speaking Vietnamese with exactly one person. It's a small language when you mostly use it for dinner and being told off.
 : Bà died in August. Tonight is the forty-ninth night.
 : Mum explained it to me in the voice she uses for tax forms. For forty-nine days the soul is still on the road somewhere. After that, it goes on.
 : So if you've got anything left to say, tonight's the deadline.
+: On the wall by the telephone somebody's written a number in felt pen, in big, round, schoolgirl writing. *00 420.*
+: I know that one. That's home. There's nothing after it.
+: Underneath, plugged into the wall, there's a little white box with a green light on it, blinking.
 @sfx phone
 HANH: Are you there?
 MAI(normal): I'm there. Mum, it's full of lanterns.
 HANH: It's a lantern shop.
+MAI(normal): Are you at work?
+HANH: I'm at the shop.
+: It's one in the afternoon in Prague. I went round on Wednesday to say goodbye, and the blind was down. *Back soon*, it said. Mum has never in her life shut on a Wednesday.
+: She rang me at the gate instead. She doesn't do airports. She says it's the doors.
 MAI(normal): Is there anything you want me to look for? Photos, or...
 HANH: Close it. Give them the key. Don't bring anything back.
-MAI(sad): It's the Mid-Autumn Festival. The whole town's out. There are lion dancers, and the moon's...
+: She said that the last time, too. She was doing up my coat.
+@sfx drumfar
+: Somewhere a drum starts. I hear it in the phone, and then I hear it in the street.
+MAI(confused): This line's terrible.
+HANH: Mind the third stair. It catches you.
+MAI(sad): Mum, it's the Mid-Autumn Festival. The whole town's out. There are lion dancers, and the moon's...
 HANH: I know what night it is.
-: She always hangs up first. But before she does there's a second when neither of us talks, and I can tell she's listening to the street behind me.
+: She always hangs up first. But before she does there's a second when neither of us talks, and I can tell she's listening to the street.
 @sfx hang
 : The buyer is a coffee chain. They've been very polite. Eight o'clock tomorrow morning, the key in an envelope, and that's that.
 MAI(normal): Right. Counter. Let's see what you left me.
@@ -5223,7 +5292,8 @@ MAI(normal): Right. Counter. Let's see what you left me.
 @ledger orders
 MAI(confused): Three orders. One night. No instructions.
 MAI(smile): Thanks, Bà. Very you.
-: I say it as if I'd know. I had eleven days with her, once, nineteen years ago.
+: I say it as if I'd know. I had eleven days with her, once, nineteen years ago. She let me carry a lantern down to the river.
+: That's all I've got of hers, really. Eleven days and a lantern.
 : All three orders say *paid*. None of them says how much.
 : I could put a note on the door. *Closed, sorry.* It's what I came here to do.
 ?
@@ -5234,8 +5304,8 @@ MAI(confused): Every single one? Really?
 * Put the pen back.
 : I put the pen back in the jar. It's one night. Most of my jobs take longer than that.
 /?
-: I mend old books for a living. Paper, thread, glue, patience. A lantern can't be so different.
-: There's one on the workbench with its silk torn off. It looks like a good one to learn on. It can't get much worse.
+: I mend old books for a living. Paper, thread, glue, patience. I've only ever worked on one lantern, and I never got as far as the end of the job.
+: There's one on the workbench with its silk torn off. It looks like a good one to practise on. It can't get much worse.
 @hide mai
 @craft tutor
 @scene shop
@@ -5254,7 +5324,11 @@ MAI(smile): Okay. One down. That one doesn't count, but still.
 @amb shop
 @music boatman
 TU(jolly): You're open! I saw the light.
-MAI(confused): That wasn't... Yes. Sort of open. Are you Mr. Tư?
+MAI(confused): That wasn't... Yes. Sort of open.
+TU(jolly): First thing you see from the water, that light. Six weeks I've been steering by the pharmacy. And then Tuesday, there it was. I nearly went into the bridge.
+MAI(confused): Tuesday?
+TU(dodge): Or thereabouts!
+MAI(normal): Are you Mr. Tư?
 TU(jolly): *Ông* Tư. You say *ông* to a man your grandfather's age. You'll need it if you're staying.
 MAI(normal): I'm not staying.
 TU(jolly): Then you'll need it till morning.
@@ -5265,14 +5339,20 @@ MAI(smile): It says here you're the boatman.
 TU(jolly): I row. Tourists, forty minutes, very romantic. They buy a little paper lantern, they light the candle, they put it on the water, and everybody cries.
 MAI(confused): Why do they cry?
 TU(smile): *Hoa đăng*, we call it. Flower lantern. You give it whatever you couldn't say, and you let go. The river takes it to whoever it's for. Cheapest post office in the world.
-MAI(normal): My grandmother wrote you down for tonight. It says you've paid.
+TU(quiet): They don't all cry. I've had one lady three nights running. Takes the whole boat. Doesn't photograph a thing. Sits at the front, facing the wrong way.
+MAI(confused): What's the wrong way?
+TU(quiet): Backwards. Looking at where she got on.
+TU(quiet): Fifty years on this river, and I've only seen that twice.
+MAI(normal): When was the other time?
+TU(dodge): Oh, long before you. What has she got me down for?
+MAI(normal): A lantern. It says you've paid.
 TU(dodge): Paid? She wrote that? See those lines on the wall, with the years next to them?
 : I'd taken them for somebody's growth chart. The top one is well over my head.
 TU(smile): That's the river. Every few years it comes in to look at the lanterns. In '99 I came through that door in my boat, and there she was on the loft stairs, up to her waist, holding a dozen old lanterns over her head.
 TU(jolly): Ugly ones! I said, Lành, let them go, you can make new ones. And she said no. She said, those are ordered.
 MAI(confused): Ordered by who?
-TU(quiet): She never told me. Then I had to go back in for the book.
-: So that's what *paid* means.
+TU(dodge): It'll be in the book. She sent me back in for that as well.
+: I look at the word *Paid* again.
 TU(jolly): So! My lantern. Gold. Big, round as the moon. Something they can photograph from the other bank.
 MAI(confused): She left it blank. The frame, the silk, the words. All it says is, "Ask them. Then listen."
 TU(jolly): Fifty years, and she still won't take my word for anything.
@@ -5332,7 +5412,7 @@ TU(quiet): For him. I'm some old fellow who keeps sitting down next to her.
 : Out in the street a drum starts up, and stops.
 TU(quiet): The doctor's got a long word for it. What it means is, she's put everything down somewhere, and she can't think where.
 TU(quiet): I used to tell her, every night. "I'm your husband, Nhàn. Fifty years." And she'd cry. Not because she remembered. The way you'd cry if a stranger came to tell you that somebody had died.
-: He's taken a pen out of the jar, and he turns it round and round in his fingers. I've got a drawer at work that won't quite shut. There's always something caught at the back of it.
+: He's taken a pen out of the jar, and he turns it round and round in his fingers. I had a drawer at work that wouldn't shut for years. There was something caught at the back of it. I cleared it out on Wednesday. It shuts now.
 ? words
 * "She must remember something." | vague
 TU(smile): She likes boats. Last week she asked me if I had one. I'd only told her my name. She was so polite about it.
@@ -5426,12 +5506,22 @@ TU: It's a very good boat.
 @end
 : She holds out her hand, the way you do when you're about to step across water, and he takes it.
 : Sound carries on a river. I try not to listen. I hear every word.
+NHAN: Lành's girl went by just now.
+TU: Did she?
+NHAN: She hadn't got a coat on.
+: He doesn't laugh. He looks across at the far bank for a while, and then he helps her into the boat.
+: My mother left here in 1988. I suppose if you've put all your years down in one place, it's easy to pick up the wrong one.
 @else
 : A woman is sitting on the steps with her hands in her lap. He rows past slowly, so that the light falls on her.
 NHAN: That's pretty.
 TU: It is, isn't it?
 : She gives it the smile you'd give a nice shop window. Then she goes back to watching the river for somebody else.
 : He ties up the boat and sits down beside her. Not too close.
+NHAN: Lành's girl went by just now.
+TU: Did she?
+NHAN: She hadn't got a coat on.
+: He doesn't laugh. He looks across at the far bank for a while.
+: My mother left here in 1988. I suppose if you've put all your years down in one place, it's easy to pick up the wrong one.
 : When he comes to say goodnight he looks tired, and lighter than he did.
 TU: I'll introduce myself again tomorrow.
 TU: It's not so bad, you know. How many men get to meet her twice?
@@ -5444,11 +5534,15 @@ TU: It's not so bad, you know. How many men get to meet her twice?
 MAI(normal): One down. That one counts.
 : The page is thin. There's something written on the back.
 @ledger h1988
-MAI(confused): The twenty-fifth of September, 1988.
-: That's tonight. The same date, the same full moon, thirty-eight years ago.
-: *Dumpling frame.* I look round at the workbench. There's one there that I'd taken for scrap, a fat little pyramid like the rice dumplings in the market.
-: I pick it up. The bamboo is still green. Somebody made this in the summer.
-MAI(confused): Bà. Who's H.?
+: Tonight's date, and tonight's moon, thirty-eight years ago.
+: The bottom of the page has gone.
+: I do this for a living, so I look at the edge before I look at the words. It's straight. Somebody's laid a ruler along it.
+: You don't use a ruler when you're angry. You use one when the piece you're taking is the piece you want.
+: The last line's in a different ink. She came back to it later.
+MAI(normal): "What I should have said at the door was, if you go,"
+: And that's where the ruler went.
+: *Dumpling frame.* I look round at the workbench. There's one there that I'd taken for scrap, a fat little pyramid like the rice dumplings in the market. I pick it up. The bamboo is still green. Somebody made this in the summer.
+: I get my phone out. I go down the list as far as *Mum*. I look at it until the screen goes dark.
 : By the door the lantern dips, once, as if something has walked past it. Then it steadies.
 @hide mai
 
@@ -5469,9 +5563,12 @@ VY(sly): Ông Tư. He said the new one asks more questions than the old one did.
 VY(sly): Ông Tư. He's on his second bowl. He says it's the best lantern on the river, and he says it like somebody who's trying to sell it.
 @end
 : She's eighteen or so. She's in a noodle-stall T-shirt, with a rucksack on her back that's much too full for a festival.
-VY(soft): And you kept her light on. That's nice. I thought it'd be dark this year.
-MAI(confused): That's not... I thought that was you lot.
-VY(sly): Us? No. We thought it was you.
+VY(soft): And you've got her light going again. It was dark for weeks. Then Tuesday Dad looked up and dropped a ladle.
+MAI(confused): I only got here today.
+VY(sly): Well, it wasn't us.
+: We both look at the door.
+VY(soft): It's the forty-ninth night. My gran would say...
+VY(sly): My gran says a lot of things. Anyway!
 MAI(smile): Hang on. You're the noodle girl.
 VY(glad): I'm *Vy*. But yes. Three doors down. Cao lầu. You'll have smelled it.
 MAI(confused): What's cao lầu?
@@ -5483,6 +5580,9 @@ VY(soft): Oh. That'll be the bowls. When she was ill, in the summer, I brought o
 VY(soft): There's never any extra. Dad counts.
 MAI(moved): You were with her.
 VY(soft): Most nights. She was always up that ladder. I told her off for it. She was finishing something up there, and she wouldn't even let me carry the lamp.
+VY(soft): She asked me how you ring abroad. I wrote it on the wall for her, big, so she could see it without her glasses. Every night I'd say, have you rung them? And she'd say, after.
+MAI(confused): After what?
+VY(soft): She never said.
 : I look at the ladder, and at the black square in the ceiling at the top of it.
 MAI(confused): What was she finishing?
 VY(sly): A lantern. What else does anyone finish in here?
@@ -5490,9 +5590,15 @@ VY(sly): Anyway! Mine. Red, please. For luck. I've got exams.
 MAI(normal): When?
 VY(lie): ...Soon.
 : It's the end of September. Even I know that the exams here are in June.
-MAI(normal): And the rucksack?
+: She steps back to look at the lanterns, and catches her foot on my suitcase. It slides a bit, and clicks.
+@sfx click
+VY(sly): What have you got in there?
+MAI(normal): Clothes.
+VY(sly): Clothes don't click.
+MAI(normal): What have you got in yours?
 VY(lie): Books.
 : There's a sleeve hanging out of it.
+: We look at each other's luggage. Then we're both very polite about it.
 VY(sly): And make it a grown-up one. That pointy one there. That looks like somebody with a job.
 : She's pointing at a diamond. But her eyes have gone past it, to a star that's hanging at the back.
 ? frame
@@ -5564,7 +5670,11 @@ VY(lie): Fine. Yes. It's short.
 VY(soft): He doesn't believe in luck, though. He believes in dinner.
 @note "He doesn't believe in luck. He believes in dinner."
 /?
-VY(sly): I've got to go. Table four's been waiting for chopsticks since the lion. Don't tell him.
+VY(sly): I've got to go. Table four wants chopsticks. Two pairs.
+VY(sly): She's been in every night since Tuesday. She orders two bowls. She eats one, and she puts a plate on top of the other one, and sits there with it till we shut.
+MAI(normal): Is she waiting for somebody?
+VY(soft): That's what I thought. I went to clear it, and Dad nearly took my hand off. He says you don't clear that.
+VY(sly): And don't tell him. About the bus.
 MAI(confused): I've never met him.
 VY(sly): He'll feed you. That's when people tell him things.
 @hide vy
@@ -5624,6 +5734,9 @@ VY: Dad. I got into university. It's in Saigon. The bus is at five-forty.
 THANH: What time's the bus?
 VY: I just said. Five-forty.
 THANH: Then you'll need breakfast.
+@sfx stool
+@mood left
+: Somewhere behind the queue a stool goes over. When I look round, table four's empty. There are two bowls on it. One of them still has its plate on.
 : He turns his back on the whole queue and starts packing noodles into a box, and then into another box. He doesn't turn round again until he's done something about his face.
 VY: Dad. It's twenty hours. I can't carry six boxes.
 THANH: You'll make friends.
@@ -5646,6 +5759,7 @@ THANH: Vy?
 @sfx gas
 @scene stall gone
 : He turns off the gas. I've never met this man, but I'd bet anything he's never turned off the gas in the middle of a queue before.
+: The queue gives up, a bit at a time. There's one table nobody's cleared. Two bowls. One of them still has its plate on, and there's a stool lying on its side.
 @scene shop dark
 @clock 21:40
 @amb street
@@ -5656,27 +5770,51 @@ THANH: Vy?
 @scene shop dark
 @clock 21:50
 @amb shop
+: Vy puts her head round the door. Her eyes are red, and she's chewing.
+VY(sly): Dad wants to know if this is real money. Table four left it under the bowl. With enough for ten.
+: It's a coin. There's a man on a horse.
+MAI(smile): That's twenty crowns. It's Czech.
+VY(sly): Is it worth anything?
+MAI(smile): About half a bowl.
+VY(glad): Tourists!
+@hide vy
+: I drop it in the jar with the dead pens. Half of Europe comes here for the festival.
 @music ledger
 @layer 1
 : I write *collected* next to the second name.
 MAI(smile): Two.
-: This page has got something on the back as well. It isn't an order. I think she'd run out of other people to tell.
+: This page has got something on the back as well.
 @ledger july
-MAI(normal): H. again.
-: H., who left. H., with a jaw.
-: I know that jaw. I've seen it across a kitchen table every time I've asked why we never come here.
-MAI(sad): *Hạnh.*
-: My mother's name is Hạnh.
+: I find I've got my hand on my own jaw.
+: At the very back of the book there's a tally, a line for every year. I run my finger down it. *Not collected. Not collected. Not collected.*
+@ledger tally
+: I shut the book.
+@hide mai
 @pic child
 : I was eight. Dad's father had died, up in Đà Nẵng, and the two of us came over for the funeral. Mum stayed in Prague. She said she had a lot of work on.
-: It was the Mid-Autumn Festival that time, too. Bà let me carry a lantern down to the water, a pink one, and then she made me bring it back. She said, it's somebody's. You're only borrowing it.
-: On the way home she asked me something. She made it sound like nothing. Does your mother ever talk about here?
+: It was the Mid-Autumn Festival that time, too. On the way back from the river Bà asked me something. She made it sound like nothing. Does your mother ever talk about here?
 : I was eight, so I told her the truth. I said, Mum says the door's shut.
 : She didn't answer. She straightened my collar. I thought she hadn't heard me.
+@pic parcel
+: And on the last day she got out some newspaper, and she...
 @pic
-MAI(sad): Oh, Bà.
-: I look round. The door's standing open. It's been open ever since ông Tư came in, and it never once occurred to me to shut it.
+@sfx phone
+@clock 21:58
+HANH: Have you eaten?
+MAI(normal): People keep feeding me. Have you?
+HANH: I had noodles.
+MAI(smile): Any good?
+HANH: Too much for one.
+MAI(normal): Are you still at work?
+HANH: I'm still at the shop.
+: Neither of us says anything. There's a lot of noise on the line. I suppose there's a lot of noise on mine.
+MAI(sad): Mum. What did she say to you? When you left?
+HANH: Go and look at the moon. It's got a ring round it. It'll rain on Sunday.
+@sfx hang
 @hide mai
+@scene front night
+@amb street
+: I go to the door and look. It has.
 
 # ch3 | Late Is a Kind of Arriving | 22:40
 @title Chapter Three | Late Is a Kind of Arriving
@@ -5688,7 +5826,7 @@ MAI(sad): Oh, Bà.
 @layer 0
 : By twenty to eleven the street's nearly empty. Somebody's sweeping up paper. The moon is so high now that I have to step right out onto the stones to find it.
 : There's a woman standing under the lantern by the door. I think she's been there for some time.
-: She's in a grey wool coat, buttoned up to the neck. It's twenty-eight degrees.
+: She's in a grey wool coat, buttoned up to the neck. The stones are still warm from the afternoon.
 LADY(stern): *Dobrý večer.*
 MAI(normal): *Dobrý večer.*
 : I've answered before I notice which language it was.
@@ -5697,6 +5835,9 @@ MAI(confused): I'm from Prague. You speak... Sorry. How did you...
 LADY(stern): Good. Then I can stop. I have been practising "good evening" in Vietnamese since the airport, and a man has just sold me a pineapple.
 : After a whole night in Vietnamese, it's like taking off a pair of tight shoes.
 MAI(smile): Come in. Please. Mind the step.
+LADY(stern): There is a woman over there who has been staring at my coat.
+: I look. There's a stack of plastic stools, and a cat.
+MAI(smile): It's twenty-eight degrees.
 @scene shop late
 @clock 22:45
 @amb shop
@@ -5717,7 +5858,10 @@ MAI(moved): Yes. But I don't think it's for her, is it?
 MAI(smile): She left it blank. She did that with all of them. It says, "Ask them. Then listen."
 VERA(stern): That is no way to run a shop.
 MAI(smile): No.
-: She puts her handbag on the counter, and keeps hold of it.
+: She puts her handbag on the counter, and keeps hold of it. That reminds me. I tip out the pen jar.
+MAI(normal): Is this yours? Somebody left it at the noodle stall.
+VERA(stern): I have eaten nothing in this country but a pineapple.
+: I put the coin back.
 VERA(stern): I was on the door. At a hostel, up in the north, for the girls from the cotton mill. They came on contracts, four years at a time. We had forty Vietnamese girls on the second floor. I had the keys and the heating.
 VERA(ashamed): And the post.
 : She says the last part to the handbag.
@@ -5776,7 +5920,12 @@ VERA(touched): From the reject bin. She said, so that something's warm where the
 @note Hundreds of tiny offcuts, sewn edge to edge, inside a grey coat.
 /?
 MAI(moved): She's a dressmaker now. She's got her own shop.
-VERA(warm): Has she? Good. That's good.
+VERA(warm): On the corner. Yes.
+MAI(confused): I didn't say it was on the corner.
+: She looks at me for as long as it takes to decide something.
+VERA(ashamed): There is a tram stop across the road. One sits there. The trams come, and one doesn't get on them.
+MAI(sad): Have you done that a lot?
+VERA(ashamed): The first Thursday of the month. There is a cheap ticket.
 : She opens her mouth to say something else. Then she looks at the door, and changes her mind.
 VERA(stern): It's late. You'll be wanting to close.
 @layer 0
@@ -5787,17 +5936,32 @@ VERA(warm): She never wanted *sorry*. I was two weeks late with her birthday cak
 @note "She never wanted *sorry*. I was two weeks late with her birthday cake once, and she just got out two forks."
 * "Whatever it is, it was a long time ago." | vague
 VERA(ashamed): Thirty-six years. That isn't an excuse. That's the thing itself.
-VERA(ashamed): She used to say it didn't matter when a thing came, so long as it came.
+VERA(ashamed): She used to say it didn't matter when a thing came, so long as it came. That was about a birthday cake. I was two weeks late with it. She just got out two forks.
 @note "She used to say it didn't matter when a thing came, so long as it came."
 * "There's no hurry." | clear
 VERA(warm): She used to say that. I missed her birthday once. Her twenty-first. I made the cake two weeks afterwards, and I carried it up to the second floor, and I said, it's no good now, it's late.
-VERA(touched): And she said, late is still a kind of arriving. In that Czech of hers. And she ate half of it standing up.
+VERA(touched): And she said, late is still a kind of arriving. In that Czech of hers. And she got out two forks.
 @note "I said, it's no good now, it's late. And she said, late is still a kind of arriving."
 /?
+@sfx phone
+: It's Mum. The name comes up on the screen, and Věra reads it, and shakes her head at me.
+MAI(normal): Hi, Mum.
+HANH: You're still open.
+MAI(normal): Last customer.
+HANH: What's she wearing?
+MAI(confused): What? A coat.
+HANH: In this heat.
+@sfx sweep
+: Nobody says anything. There's somebody sweeping up at her end. There's somebody sweeping up at mine.
+HANH: Give her something hot to drink.
+@sfx hang
+VERA(ashamed): What did she say?
+MAI(normal): She says to give you something hot.
+: Věra takes off her glasses. It's a while before she finds anything wrong with them.
 MAI(normal): I'll make it now. There's a stool, paní Kovářová.
 VERA(stern): Thank you. I'll stand.
 : She sits down.
-: Twice tonight somebody's told me a thing they couldn't tell the person it was for. I pick up the bamboo. I think she's going to be the third. And I think this one's about me.
+: I put the kettle on, and I pick up the bamboo.
 @hide vera mai
 @craft vera
 @scene shop late vera
@@ -5838,19 +6002,25 @@ VERA(ashamed): No. I had better say it myself.
 : She opens the handbag. She doesn't have to look for it.
 VERA(ashamed): I have something that belongs to your mother.
 @ledger envelope
-: It's an airmail envelope, the thin kind. It's been handled so much that it's gone as soft as cloth. It's never been opened.
-: I know the handwriting. I've been reading it all night.
-VERA(ashamed): It came in October 1990. The mill had let the foreign girls go by then, with two weeks' notice. She'd gone to Prague. She didn't say goodbye to me. I came on shift, and the bed was stripped.
-VERA(ashamed): I had promised them all that I'd send on their post. And I was hurt. So I put it in a drawer. Only until I was less angry.
-VERA(ashamed): Then it was a week, and I would have had to explain the week. And then it was a year.
-VERA(touched): The post office was across the road.
-MAI(sad): Bà thought Mum had got it. All that time, she thought Mum had read it and never answered.
-VERA(ashamed): I know. This spring I had to clear out the flat. I'd run out of drawers. So I wrote to the address on the back, and I thought nobody would be there. She answered in nine days. One line.
+: It's an airmail envelope, the thin kind, gone as soft as cloth. It's never been opened. I know the handwriting. I've been reading it all night.
+: Next to the Vietnamese stamp somebody's stuck six more, in a row. The first one says *Československo*. The others say *Česká republika*, and each one's dearer than the one before. None of the six has a postmark.
+: Under the first address there's a second one, in blue, in somebody else's hand. It's the corner. It's Mum's shop.
+MAI(sad): You put stamps on it.
+VERA(ashamed): The price kept going up.
+: The kettle clicks off. Neither of us gets up.
+VERA(ashamed): The mill had let the foreign girls go, with two weeks' notice. I came on shift, and her bed was stripped. She hadn't said goodbye. And then this came. So I put it in a drawer until I was less angry.
+VERA(ashamed): Then it was a week, and I would have had to explain the week.
+MAI(sad): And then it was a year.
+: I hadn't meant to say that out loud.
+: She looks at me over the top of her glasses.
+VERA(warm): You are very young to know that.
+VERA(stern): This spring they sold my building. I had run out of drawers. So I wrote to the address on the back, and I thought nobody would be there. She answered in nine days. One line.
 VERA(warm): *Bring it when the moon is full. And order something.*
 MAI(smile): That sounds like her.
 MAI(moved): You came all this way to deliver a letter.
 VERA(warm): I'm a porter. It's the job.
 : She holds it out to me with both hands. Nobody's told her that's how you do it here.
+: I take it with both of mine. I haven't had to do that since I was eight.
 @else
 @layer 0
 : I hang it over the counter, where she can see it, and light it.
@@ -5868,10 +6038,12 @@ VERA(warm): Good.
 : I've almost started tidying up when I see it. On the stool where she was sitting there's a page out of a diary, folded in half, and something underneath it.
 @ledger note
 @ledger envelope
-: It's an airmail envelope, the thin kind. It's been handled so much that it's gone as soft as cloth. It's never been opened.
-: I know the handwriting. I've been reading it all night.
-: I run out to the corner. There's nobody there. When I come back, there's a pineapple on the step.
-MAI(sad): Bà thought Mum had got it. All that time, she thought Mum had read it and never answered.
+: It's an airmail envelope, the thin kind, gone as soft as cloth. It's never been opened. I know the handwriting. I've been reading it all night.
+: Next to the Vietnamese stamp somebody's stuck six more, in a row. The first one says *Československo*. The others say *Česká republika*, and each one's dearer than the one before. None of the six has a postmark.
+: Under the first address there's a second one, in blue. It's the corner. It's Mum's shop.
+: I run out to the end of the street. There's nobody there. When I come back, there's a pineapple on the step.
+: *Please be quicker.* I read that one twice.
+: My suitcase is by the counter, where I left it.
 @end
 @music ledger
 @layer 1
@@ -5880,11 +6052,11 @@ MAI(sad): Bà thought Mum had got it. All that time, she thought Mum had read it
 @ledger last
 @if true vera
 VERA(ashamed): What does she say?
-MAI(moved): That you weren't the only one who was late.
+MAI(moved): It's a list. She was getting the house ready.
 @else
-MAI(sad): Seven weeks, Bà. You only needed seven more weeks.
+MAI(sad): Oh, Bà. *After lunch.*
 @end
-: She wrote that on the sixth of August. The calendar on the wall stops on the eighth.
+: The calendar on the wall stops on the eighth.
 : I hold the envelope up to the light. I don't open it. It isn't addressed to me.
 @sfx creak
 : Over my head, in the dark at the top of the ladder, a floorboard settles.
@@ -5897,97 +6069,143 @@ MAI(sad): Seven weeks, Bà. You only needed seven more weeks.
 @clock 23:30
 @amb attic
 @music
-: The ladder complains on every rung. At the top I have to go in on my hands and knees, with my phone in my teeth for a torch.
-: It doesn't reach very far. Some boxes. A smell of dust and bamboo. And over my head, hanging from the beams, one behind another, going back and back into the dark, something folded.
+: I go up with the order book under my arm, and the letter inside my jacket, and my phone in my teeth for a torch.
+: I mind the third stair. It doesn't catch me. Somebody's taken an inch off it, and the cut's still pale.
+: The light doesn't reach very far. Some boxes. A smell of dust and bamboo. And over my head, hanging from the beams, one behind another, going back and back into the dark, something folded.
 @if true vera
 VERAB: What is it? What has she got up there?
 @end
 MAI(moved): Lanterns.
 : They're shut tight, like umbrellas. Each one has a paper tag on it, with a year.
 : The nearest hook's empty. All it's got is a tag. 2026. Behind that there's 2025, and then 2024.
-: I read them backwards, on my knees. 2015. 2010. The silk on 2007 has a little brown thumbprint on it. River mud.
-MAI(sad): That's mine.
-: She never washed it off.
+: I read them backwards, on my knees. 2015. 2010. 2009.
+: Under 2008 there's something else, in tiny letters. *She'll have the other one by now.*
+@hide mai
+@scene attic gap
+: The next hook's empty. It's got its tag, like all the rest. 2007.
+: I knew it would be.
+@sfx click
+: There's nothing wrong with the wheels on my suitcase.
 @scene attic old
 : At the very back there are three that aren't folded. They can't be. They're paper, and they're stiff, and they lean. 1990. 1989. 1988.
 MAI(smile): He did say they were ugly.
-: On the tag of the first silk one, 1991, there's something under the year, in tiny letters. *Learned to make them fold, so it will fit in a suitcase.*
-: I count them twice. Thirty-eight. All of them the same fat little pyramid. All of them pink.
-: The letter's inside my jacket. I sit down on the floor underneath 1988, and I ring Prague.
+: On the first silk one, 1991, it says, *Folds. Will go in a suitcase.*
+: All of them are the same fat little pyramid. All of them are pink.
+@clock 23:38
+: I sit down on the floor underneath 1988, and I ring Mum.
 @sfx dial
 HANH: What's wrong?
-MAI(normal): Nothing. Mum...
-HANH: Have you given them the key?
-MAI(normal): It's still night here. Mum, did Bà ever write to you?
-: It's half past six in Prague. I can hear her sewing machine.
+MAI(normal): Nothing. Are you still at work?
+HANH: I'm still at the shop.
+: It's twenty to seven in Prague. I can't hear the sewing machine.
+MAI(normal): Mum, did Bà ever write to you?
 HANH: No.
-HANH: I waited for it. The first two years. Then I stopped. It's bad for you, waiting.
-MAI(moved): She did write. It's from 1990. It got to the hostel after you'd left, and it never got any further. I've got it here.
-@sfx sew
-: The machine slows down, and stops.
-@if true vera
-MAI(moved): Paní Věra brought it. She's downstairs. She's still got the coat.
-@else
-MAI(moved): Paní Věra brought it. She came all this way by herself, just to bring it.
-@end
-: There's nothing for so long that I look at the screen to see if I've lost her.
+HANH: I waited for it. The first two years. Then I stopped.
+MAI(moved): She did write. It's from 1990. It got to the hostel after you'd left. The lady in the coat had it.
+HANH: I know which lady.
+: Neither of us says anything for a bit.
 HANH: Is it open?
 MAI(normal): It's got your name on it.
-HANH: My hands won't do anything, Mai. Look at them. You open it. You read it to me.
+HANH: My hands won't do anything, Mai. You open it. You read it to me.
 @music letter
 @layer 0
 @ledger letter
-: Nobody says anything.
-: I can hear Prague. A tram, going round the corner by the shop. Somebody's radio. My mother, trying to breathe quietly.
-HANH: Read me the end of it again. Not the lanterns. The sentence.
-MAI(moved): "And when you are tired of being gone, the light is on."
-HANH: She said the first half of that in the doorway. I had my suitcase in my hand.
-HANH: I've been carrying half a sentence for thirty-eight years.
-MAI(sad): She asked me, Mum. When I was eight. She asked me if you ever talked about here, and I told her you'd said the door was shut.
-: I've been trying to say that since ten o'clock.
-HANH: You were eight.
-HANH: She asked you a question, and you told her the truth. That's more than either of us ever managed.
-: I have to put the phone down on my knee for a minute.
-MAI(moved): Mum? There's something else. She didn't only say it the once. Hang on. I'm turning the camera round.
+HANH: Yes.
+HANH: Yes, *Mẹ*. I've eaten.
+: I don't think she's talking to me.
+HANH: Read me the beginning again.
+MAI(moved): "Go warm."
+HANH: That's not a beginning.
+: No. There's no name. There's no *dear*. It starts in the middle, with a small letter.
+: And the top edge is straight. Somebody's laid a ruler along it.
+: I open the order book on the floor, at the twenty-fifth of September 1988, and I put the one against the other.
+@join
+MAI(moved): "What I should have said at the door was, if you go, go warm."
+HANH: That's not what she said.
+MAI(moved): No. It says *should have*.
+HANH: She said, stay gone.
+: She says it quite lightly, like somebody putting down a bag they've had on one shoulder for a long time.
+HANH: I'd have come for less than that, you know. When you got back from there, I stood at those doors in the airport, and I thought, if she's sent anything. A sweet wrapper.
+: I look along the beam, at the empty hook.
+HANH: I asked you.
+MAI(sad): I know.
+HANH: You were so tired. You had your arms round your bag.
+MAI(sad): I said no.
+@sfx sweep
+: Somebody's sweeping the street. I can hear it twice.
+MAI(sad): I'd sat on it. Somewhere over Russia. I was asleep, and there was a crack. And then you looked so... I thought, I'll mend it first. And then it was a week.
+: I don't do the rest of it. She can count.
+MAI(sad): I told Dad it was a surprise. He asked me about it again when I was sixteen. I said it still was.
+MAI(sad): I learned how to mend things, Mum. I got quite good. I just never got to the part where I gave it to you.
+MAI(sad): It's downstairs. It's in my suitcase. I was going to hang it back up and not say.
+: The sweeping stops.
+HANH: What colour was it?
+: I don't tell her. It's easier to show her.
+MAI(normal): Hang on. I'm going to turn the camera round. Hang on.
 @hide mai
 @faces off
 @scene attic open
 @sfx ribs
-: I open them. All of them, one after another, the whole way along the beams, and I read her the years out loud.
-: When I get to the hatch there's a switch on the wall, an old black one, and a wire going up to the roof. She'd wired up every single one of them.
+: I open them. All of them, one after another, the whole way along the beams. She doesn't ask me what the noise is.
+: By the hatch there's a switch on the wall, an old black one, and a wire going up to the roof. She'd wired up every single one of them.
 @sfx switch
 @mood lit
 @music whole
 @layer 2
 @sfx years
 : 1988 comes on first.
-HANH: What's that? Mai, what *is* all that?
-MAI(smile): It's your order, Mum. It says you never collected it.
-HANH: They're pink.
-HANH: They're all *pink*. I wanted a pink one every single year. She always said pink was a waste of paper.
-: She's laughing, and she's crying, and she's doing both of them exactly the way I do. I'd always wondered where I got that.
-HANH: What's that one at the front? The empty one?
-MAI(normal): That's this year's. She got as far as the frame.
-HANH: Then you do it.
-MAI(confused): Mum. I've been making lanterns for *six hours*.
-HANH: You've got her hands. I've always said so.
-: She has never said so. Not once.
+HANH: Pink.
+HANH: They're pink. They're all *pink*.
+: I'm still looking for the button that turns the camera round.
+: I stop looking for it.
+@music
+@scene window
+@clock 23:44
+@amb late
+: There's a shutter in the end wall. It hasn't been opened for a while, and then it opens all at once.
+: The street's empty. It's been swept. There's one woman in it, on the other side, by a stack of plastic stools, with a phone against her ear, and her face is pink.
+: She's looking up at me. Neither of us hangs up.
+MAI: Where are you, Mum?
+HANH: I told you. I'm at the shop.
+MAI: Since when?
+HANH: Tuesday.
+MAI: Don't go anywhere.
+HANH: Where would I go?
 @faces on
 @scene shop late
-@clock 23:45
+@clock 23:46
 @amb shop
 @music craft
 @layer 0
+: I prop the phone up against the pens. Through the door I can see a bit of the street, and a bit of her.
+@if true vera
+: Paní Věra's standing in the middle of the shop with a cup in her hand. She's seen her too. She puts the cup down as if it might go off.
+@end
+: I've got one more *collected* to write tonight. I open the book at tonight's page, to look for the line.
+@ledger orders
+: Tư. The noodle girl. The lady who wrote from far away. I've done all of those.
+: I thought the top line was a heading. *H*, for *hàng*. Goods.
+: I turn back through the book. 2025. 2011. 1994. Every page she ever wrote starts the same way. The date, and then whoever it's for.
+: There were never three orders.
+MAI(moved): "Ask them. Then listen."
+: She wasn't talking to me.
+HANH: What are you doing in there?
+MAI(smile): Reading your post.
+: And since I've got the book open, I go to the page I've been not going to since ten o'clock.
+@ledger y2007
+: The top half's nineteen years old. The last line isn't. That ink's from this spring.
+: I go and look at the flood marks for a minute. They're very interesting.
 : I know where the frame is. I've had it in my hands. I thought it was scrap.
-: There's a hand's width of pink left on the roll, and that's all. There isn't a whole length of anything. There's what I've got left over from tonight, three pieces, all of them the wrong shape.
+: There's a hand's width of pink left on the roll. What I've got is what's left over from tonight, three pieces, all of them the wrong shape.
 @if true vera
 VERA(warm): Give them to me. I know how this is done.
 : She sews them edge to edge, standing up, with red thread. She learned it from the inside of a coat.
 @else
 : So I do what I'd do with a torn page. I put them edge to edge, and I sew.
 @end
+HANH: Smaller stitches.
+: She can see me from there.
 MAI(smile): *Lá lành đùm lá rách.*
-: I've propped the phone up against the pens, so Mum can watch.
 HANH: Who taught you that?
 MAI(smile): A man with a boat.
 @hide vera mai
@@ -5996,36 +6214,132 @@ MAI(smile): A man with a boat.
 @clock 00:00
 @amb late
 @music
-: I carry it out to the door. I was going to hang it next to the other one.
-: The lantern by the door has gone out.
+: I come out with a lantern in each hand.
+: The one by the door has gone out.
 MAI(confused): Huh.
-: I put my hand on it. It's cold. I look for the wire. I look for the place where you'd put a candle.
-MAI(confused): Mum, who would've lit the one by the door?
-HANH: What one by the door?
-: Ông Tư thought it was me. Vy thought it was me. Věra stood underneath it for half an hour. I thought it was the neighbours.
+@if count 2
+@if true vy
+: Somebody's moved table four. It was three doors down. Now it's in the middle of the road, with two bowls on it, and Vy's dad is strolling away from it with his hands in his pockets, looking at the moon.
+: Mum's sitting at it. That's halfway. She's still got the phone to her ear, so I've still got mine.
+@else
+: Mum's across the road, by the stools. She's still got the phone to her ear, so I've still got mine.
+@end
+@else
+: The other side of the street's empty. There's a stack of plastic stools, and a cat.
+: But she hasn't hung up. I can hear water.
+@end
+MAI(normal): Mum, did you light this?
+HANH: Tuesday I did. And Wednesday, and last night. I put a candle in. I had to stand on a bucket.
+MAI(normal): And tonight?
+HANH: It was on when I got here. I thought it was you.
+: It was on when I got here.
+: I find out how things are put together. It's what I do for a living. I put down what I'm carrying, and I lift the old lantern off its hook, and I look inside.
+@pic candles
+: There are three candle ends in a row. Tuesday. Wednesday. Last night.
+: Above them there's a bulb. It's still warm.
+: There's a wire. It goes in over the door, and along the beam, and down the wall by the telephone, behind Vy's big round numbers. It stops at the little white box. The green light isn't blinking any more.
+@pic
+: There's a strip of paper tape along the top.
+@ledger timer
+MAI(moved): It's a timer, Mum. It's Bà's. She set it in August.
+HANH: What did she want with a timer? She was always in.
+MAI(moved): She wasn't going to be in. She was going to the airport, to fetch you.
+: For a while there's nothing in the phone at all.
+HANH: She'd have been there since breakfast.
 : It's two minutes past twelve. So the forty-ninth day was yesterday.
-: I find out how things are put together. It's what I do for a living. I decide not to look for the switch.
 MAI(moved): *Bà đi bình an.*
 : It means *go safely*.
+HANH: *Mẹ đi bình an.*
 @mood hung
 @sfx warm
 @music whole
 @layer 1
-: I take the old lantern down, and I hang the new one on the same hook. It's three pieces sewn together, and it clicks when it turns. It lights up the door, and the step, and a bit of the street.
+: I hang the new one on the same hook. It's three pieces sewn together, and it clicks when it turns.
 @if count 2
-HANH: What are you going to do, Mai? About the key?
-: The envelope's on the counter. It's got the coffee chain's name on it. It's eight hours till morning, and the door's been open all night.
+HANH: What does it say on the tag? I can't read it from here.
+@if last light
+MAI(smile): "The light is on."
+HANH: I can see that.
+@else
+@if last tu
+MAI(smile): "Pleased to meet you."
+: She thinks about it.
+HANH: How do you do.
+@else
+@if last vy
+MAI(smile): "Save me a bowl."
+HANH: I did. It's gone cold.
+@else
+@if last vera
+MAI(smile): "It came late. It came."
+HANH: That's mine. I used to say that.
+@else
+: I turn it round, so that it faces the road.
+HANH: Oh. That's nice. Who's it from?
+MAI(smile): It's a long list.
+@end
+@end
+@end
+@end
+: That leaves me with one lantern. I've carried it nine thousand kilometres, twice. It's about five metres.
+: You give things with both hands here. Bà told me that, when she gave it to me.
+MAI(moved): This is yours.
+: Mum doesn't look at the silk. She turns it over and finds the rib, the way she'd find the bad seam in somebody else's dress.
+MUM(shut): Who mended this?
+MAI(sad): I did.
+MUM(shut): When?
+MAI(sad): Most years.
+: She runs her thumb along it. She does it twice.
+MUM(shaking): I can't find the join.
+: In twenty-seven years I've never heard her say that about anything.
+@if true tu
+: Somebody coughs. He sounds as if he's been standing there for a while.
+TU(quiet): Good evening. I'm Tư. I have a boat.
+MUM(open): I know who you are, chú Tư. You rowed me to the bus.
+: He has to take his hat off and look inside it.
+TU(quiet): She asked me, that night. Did you look back. I said I hadn't noticed.
+MUM(shaking): I was facing the wrong way.
+TU(touched): You were facing me.
+@end
+@if true vera
+: Paní Věra's come out onto the step. She's undone every button on her coat, right down to the last one, so that it can be seen from the road.
+MUM(shaking): You're late.
+VERA(touched): I know.
+MUM(glad): Did she give you something hot?
+@end
+@pic key
+: Mum's got something in her other hand. She's been holding it so long that when she opens her fingers it's left its shape there.
+: It's a key. It's the twin of the one on the nail.
+MUM(shaking): It won't fit any more.
+MAI(moved): She oiled it in August.
+@pic
 ? door
-* Lock the door.
-MAI(normal): I'm going to lock it, Mum.
-HANH: Good. Yes. That's sensible.
-MAI(smile): But I'm not coming back with nothing.
-@hide mai
-@scene front gone
-@clock 08:00
+* "Try it."
+: You have to shut a door before you can try a key in it.
+: She comes as far as the step, and takes hold of the handle. She shuts it the way you'd shut it on somebody who's asleep. The key goes round as if it had been used yesterday.
+MUM(open): Oh.
+: She leaves her hand flat on the wood for a while.
+: Then she unlocks it again, because there are thirty-seven lanterns to come out. I pass them to her over the doorstep, one after another, and she reads me the years. She doesn't come in. I don't ask.
+@hide mai hanh
+@scene front early
+@clock 05:40
 @amb dawn
 @music carried
-: At eight o'clock I give the key to a polite young man from the coffee chain. He asks me about the pale patch over the door, where the sign used to be.
+: At five-forty the bus goes. Vy's on the back seat, on her knees, facing the wrong way.
+: Her dad's found something the matter with the lid of a noodle box. He doesn't look up until the road's empty.
+THANH: Did she look back?
+@if true tu
+TU(touched): The whole way.
+@else
+: Ông Tư opens his mouth, and shuts it again, and looks at Mum.
+TU(quiet): The whole way.
+@end
+@hide tu
+@scene front gone
+@clock 08:00
+: At eight o'clock Mum locks the door herself, and gives both keys to a polite young man from the coffee chain. He asks her how the lock's so smooth, in a building this old.
+MUM(open): My mother looked after it.
+: He asks me about the pale patch over the door, where the sign used to be.
 @if true tu
 : The sign's under my arm, wrapped in a towel. Ông Tư held the ladder. Bà Nhàn held ông Tư.
 @else
@@ -6034,105 +6348,122 @@ MAI(smile): But I'm not coming back with nothing.
 @if true vy
 : Vy sent me a photo from the bus. Six boxes of noodles, and four strangers, eating.
 @else
-: Vy's dad did the screws. He told me what time her bus had got to Nha Trang, and I hadn't even asked.
+: Vy's dad did the screws. He told me her bus had just gone through Tam Kỳ, and I hadn't even asked.
 @end
-: The lanterns are in my suitcase. Thirty-five of them, folded up, in rows. There's exactly enough room. Of course there is. She'd had thirty-five years to get it right.
-: The three paper ones don't fold, so I hold them on my lap, all the way to Prague. The man in the next seat looks after 1989 while I eat.
+: The silk ones are in our suitcases, folded up, in rows. There's room for thirty-five. Of course there is. She'd had thirty-five years to get it right. Mum won't let go of 2007, so I pack my socks in the gap.
+: The three paper ones don't fold. We hold them on our laps, all the way to Prague. The man in the next seat looks after 1989 while we eat.
+@hide hanh mai
 @scene prague before
 @clock 16:55
 @amb prague
-: It takes me till December to get everything ready.
-: Mum's shop is on the corner where the tram goes round. Zips, hems, wedding dresses. I've had a key to it since I was twelve.
+: It takes us till December to get everything up.
+: Mum's shop is on the corner where the tram goes round. Zips, hems, wedding dresses. I've had a key to it since I was twelve. The new sign goes above the old one.
 @if true vera
-: I've told her to stay at home until five. Paní Věra came down on the morning train with her own thimble. She's in charge of the ladder.
-@else
-: I've told her to stay at home until five. She's never in her life done what I told her to, but she's doing it today.
+: Paní Věra came down on the morning train with her own thimble. She's in charge of the ladder.
 @end
 @sfx switch
 @mood lit
 @layer 2
 : At five it's dark, and it's snowing, and I press the switch.
-MUM(shut): ...
-: She's stopped on the other side of the street, in the middle of the tram line, with snow on her scarf. The tram has to ring its bell at her.
-@sfx tram
-MUM(shaking): That's the sign.
-MAI(moved): It's yours. It says *whole*.
-MUM(open): I know what it says.
-: She comes across, and she goes along the window from one end to the other with her finger on the glass, reading the tags. Her lips move. 1988. 1989. 1990.
-: She stops at the one in the middle, the one with the seams.
 MUM(open): That's a terrible seam.
 @if true vera
 VERA(stern): It is a perfectly regular seam.
-: Mum turns round.
-: I've seen my mother argue with a bus driver, and sew a wedding dress in one night. I've never seen her run before.
+@hide mai vera hanh
+@mood stop
+: There's a girl at the tram stop across the road. Twenty or so, with a suitcase, and a coat that isn't warm enough. Three trams come. She doesn't get on any of them. She's looking at the pink.
+VERA(warm): One does not do that for no reason.
+@hide vera
+: Mum puts down her pins. She goes out in her slippers, straight across the line, and the tram has to ring its bell at her.
+@sfx tram
+: I can't hear what she says. I don't need to. You could be on fire.
+@else
+MAI(smile): I did it in the dark.
+@hide mai hanh
+@mood stop
+: It's the first Thursday of the month. There's a grey coat at the tram stop across the road. Three trams come. It doesn't get on any of them.
+: I've seen my mother argue with a bus driver, and sew a wedding dress in one night. I've never seen her run before. The tram has to ring its bell at her.
+@sfx tram
+@mood lit
 MUM(shaking): You're late.
 VERA(touched): I know.
 MUM(glad): Are you warm enough?
-: I go and stand by the tram stop for a while, and look at the timetable.
-@else
-MAI(smile): I did it in the dark.
-: I give her the card that came in the morning post. It's got a grey stamp, and one line on it. *Are you warm enough? V. K.*
-: She reads it three times. Then she stands it up in the window, right in the front, where you can see it from the tram.
-MUM(shaking): Has she got a telephone?
-MAI(smile): She's coming on Thursday. She wouldn't say what time. She said she'd be early.
+@hide hanh vera
+: I go and look for two forks.
 @end
 : Later, when the snow's stopped, Mum asks me for the order book, and a pen.
 @hide mai vera hanh
 @ledger e2
 @ending 2
-* Leave it open.
-MAI(smile): What key?
-HANH: Mai.
-MAI(smile): I'll ring them in the morning. I'll be very polite.
-HANH: And then what? You mend *books*.
-MAI(moved): Paper, thread, glue, patience. I've already had three customers.
-: She doesn't say anything. I can hear her pulling out drawers, one after another.
-HANH: Where did I put my passport?
-@hide mai
-@scene front back
-@clock 19:05
-@amb street
-@music home
-: It takes her three days. The moon's gone a bit flat on one side by the time she gets here.
-@if true tu
-: It's a good evening. There's a couple in the boat by the landing, holding hands, and he's introducing himself.
-@else
-: It's a good evening. Down at the landing, ông Tư has just introduced himself. I can hear her laughing from here.
-@end
-@if true vy
-: There's a plate on the counter, upside down, with something warm underneath it. Vy's dad says it's extra.
-@else
-: Vy's dad has shut the stall for the first time in twenty-two years. He's gone to Saigon for the weekend, with a pan.
-@end
-: I'm on the stool, mending somebody's star. When I look up she's standing on the other side of the street.
+* "There's a nail for it."
 MUM(shut): I didn't bring anything.
 MAI(smile): You've got thirty-nine lanterns on hold. There's a storage fee.
 MUM(shut): How much?
 MAI(moved): Stay for breakfast.
-: She laughs. But she doesn't move. She's looking at the doorstep the way you'd look at very deep water.
+: She laughs. She comes as far as the step. She looks at it the way you'd look at very deep water.
 MUM(shaking): She was standing just there. Where you are.
-@if true vera
-: Somebody comes out onto the step behind me. She was only going to stay for one night. She's taken over the post.
-VERA(warm): *Hạnh.*
-: She says it perfectly. She's been practising.
-MUM(shaking): You've still got that *coat*.
-VERA(touched): It's warm. Come in. You're letting the mosquitoes in.
-@else
-: There's a grey coat hanging on the back of the door. Its owner came back the next morning for her pineapple, and she hasn't left yet. She's in the kitchen now, pretending she can't hear us.
-MUM(shaking): Is that...
-MAI(smile): She says she'll come out when the kettle's boiled. She's boiled it four times.
-@end
-: I hold out my hand, the way you do for somebody who's about to step across water.
+: So I move.
 : It's one step. It takes her thirty-eight years and about a second and a half.
-@hide mai vera hanh
-@scene attic lit
-@clock 21:00
+@hide mai hanh
+@scene shop late
+@clock 00:40
+@amb shop
+@music home
+@layer 1
+: She finds the nail in the dark, without feeling for it. Then there are two keys.
+: She wants to go up by herself. I listen to her on the stairs. One. Two.
+: Then nothing, for a long time.
+: Then the rest of them.
+@scene attic full
+@clock 01:15
 @amb attic
 @layer 2
-: I've left them where they were. She goes up the ladder by herself, and she's gone for a long time.
-: When she comes down again she's got 1988 under one arm, the ugliest one of all, and she wants a pen.
+@sfx year
+: When I go up to look for her she's on the floor, under 1988, with her shoes off. She's hung 2007 on its hook. There isn't a gap in the row any more.
+@scene front early
+@clock 05:40
+@amb dawn
+@layer 1
+: At five-forty the bus goes. Vy's on the back seat, on her knees, facing the wrong way.
+: Her dad's found something the matter with the lid of a noodle box. He doesn't look up until the road's empty.
+THANH: Did she look back?
+@if true tu
+TU(touched): The whole way.
+@else
+: Ông Tư opens his mouth, and shuts it again, and looks at Mum.
+TU(quiet): The whole way.
+@end
+@hide tu
+@clock 06:10
+@layer 2
+: Table four's right outside our door by now. It keeps moving. Mum's got the order book open next to her bowl.
+MUM(open): "Tư, the boatman."
+TU(dodge): What?
+MUM(open): I'm supposed to ask you.
+TU(dodge): Ask me what?
+MUM(glad): It doesn't say.
+@hide hanh
+: He pulls up a stool.
+@if true vera
+: Paní Věra's next on the list. She's sitting up very straight, with her coat over the back of the chair and the red side out, waiting for her turn. She was only going to stay for one night. She's already asked who does the post.
+@else
+: There's a grey coat hanging on the back of the door. Its owner came back at six for her pineapple. She's in the kitchen now, pretending she can't hear us.
+MUM(shaking): Is that...
+MAI(smile): She says she'll come out when the kettle's boiled. She's boiled it four times.
+: Mum doesn't say anything. She goes in, and I hear a drawer, and I hear her take out two forks.
+@end
+@hide mai hanh vera tu
+@clock 08:00
+: At eight o'clock Mum tells the polite young man from the coffee chain that she's changed her mind. It costs her double. She says she's paid more for less.
+MUM(open): And then what? You mend *books*.
+MAI(smile): Paper, thread, glue, patience. I've already had three customers.
+MUM(glad): One.
+MAI(smile): One. She was very slow to collect.
+@hide mai hanh
 @ledger e3
 @scene front back
+@clock 17:30
+@amb street
+: At half past five Mum goes and finds the bucket.
 @clock 23:58
 @amb late
 : That night, when everybody's asleep, I go down to close up. I've got my hand on the door.
@@ -6140,45 +6471,79 @@ MAI(smile): She says she'll come out when the kettle's boiled. She's boiled it f
 @ending 3
 /?
 @else
-HANH: I can't come, Mai.
-MAI(sad): I know.
-HANH: I've got my coat on. I'm standing here at the shop door. But I wouldn't know where to put my feet.
-MAI(moved): It's all right, Mum.
+HANH: I can't, Mai. I've practised for three nights. I get as far as the noodles.
+MAI(sad): It's five metres, Mum.
+HANH: I know how far it is.
+: I've got something in my other hand that's taken me nineteen years. I don't say any more about distances.
+MAI(moved): Where are you now?
+HANH: In a boat. He hasn't said a word. He just moved over.
 HANH: Don't leave them up there, though. She's kept them in the dark for long enough. Somebody ought to have them.
 @hide mai
 @scene front dawn
 @clock 05:10
 @amb dawn
 @music downstream
-: So I carry them down. It takes eleven trips. By five in the morning they're hanging the whole length of the street, thirty-eight of them, all pink, and people are coming out in their slippers to look.
+: So I carry them down. It takes eleven trips. By five in the morning they're hanging the whole length of the street, thirty-seven of them, all pink, and people are coming out in their slippers to look.
 : I tell everybody the same thing. Take one. It's been paid for.
-: Ông Tư takes 1988. He says it's still the ugliest lantern he has ever seen in his life, and he won't hear of swapping it.
+: Bà Nhàn takes 1988. She holds it up by the wire. *That's one of Lành's*, she says. *She never could do pink.*
 @if true vy
 : Vy takes 2008. It's the same age as she is. She's got it on the front of her rucksack, and six boxes of noodles, and a father who won't let go of the strap.
 @else
 : Vy takes 2008. It's the same age as she is. Her dad carries it for her, and the rucksack, and two boxes of noodles. He's asking her how you say *have you eaten yet* in a text message.
 @end
 @if true vera
-: Věra takes 1990. She holds it in both hands. Somebody must have told her.
+: Věra takes 1990. She holds it in both hands.
 @else
 : There's a woman in a grey coat on the corner, not coming any closer. I take 1990 over to her. I don't say anything, and she doesn't either. She undoes her top button.
 @end
-: After that it's children, mostly.
-: I hold the phone up as high as I can, so Mum can see. It's pink all the way down to the river, and it's moving.
-HANH: Look at it. *Look* at it.
-HANH: Read me the end again.
-MAI(moved): "And when you are tired of being gone, the light is on."
-HANH: Yes. All right.
-: And then, after a while:
-HANH: What time does your plane get in? I'll come and fetch you.
-: She's never once come to the airport. She doesn't like the doors.
-@hide mai
+: After that it's children, mostly. They go down to the river with them. It's what you do.
+@scene river dawn
+@clock 05:25
+@amb river
+@layer 2
+: There's a boat out in the middle. Ông Tư isn't rowing. There's somebody sitting at the front of it, facing the wrong way. It's pink all the way down the street to the water, and she's looking at it.
+: I go down the steps until the river's over my shoes.
+MAI(moved): There's one left. It isn't for giving away.
+: He lets the river bring them in. I hold it out over the water with both hands, and she takes it with both of hers.
+: She doesn't look at the silk. She turns it over and finds the rib, the way she'd find the bad seam in somebody else's dress.
+MUM(shaking): Who mended this?
+MAI(sad): I did.
+MUM(shaking): When?
+MAI(sad): Most years.
+: She runs her thumb along it. She does it twice.
+MUM(shaking): I can't find the join.
+: In twenty-seven years I've never heard her say that about anything.
+@if true tu
+TU(quiet): She asked me, that night. Did you look back. I said I hadn't noticed.
+MUM(shaking): I was facing the wrong way.
+TU(touched): You were facing me.
+@end
+@scene front early
+@clock 05:40
+@amb dawn
+@layer 1
+: At five-forty the bus goes. Vy's on the back seat, on her knees, facing the wrong way.
+: Her dad's found something the matter with the lid of a noodle box. He doesn't look up until the road's empty.
+THANH: Did she look back?
+@if true tu
+TU(touched): The whole way.
+@else
+: Ông Tư opens his mouth, and shuts it again, and looks at Mum.
+TU(quiet): The whole way.
+@end
+@hide tu
 @scene front morning
 @clock 08:00
-: At eight o'clock a polite young man from the coffee chain gives me a receipt for the key. He asks if there's anything he ought to know about the building.
+: At eight o'clock a polite young man from the coffee chain gives me a receipt. He asks why there are two keys.
+MAI(smile): There were always two.
+: He asks if there's anything he ought to know about the building.
 MAI(smile): It floods. Keep the good things upstairs.
-: I've got one suitcase, and the order book, and one lantern, with three seams in it. I fold it up like an umbrella. It fits.
-@hide mai
+MUM(open): And mind the third stair. It catches you.
+MAI(moved): It doesn't, Mum. She had an inch off it in August.
+: Mum goes and stands in the road for a bit, with her back to us.
+@hide mai hanh
+: I've got one suitcase, and the order book, and one lantern with three seams in it. I fold it up like an umbrella. It fits.
+: We're in row thirty-one. Mum's got the window, and 2007 on her knees. She spends the first hour turned round in her seat.
 @ledger e1
 @ending 1
 @end
@@ -6193,19 +6558,22 @@ const ORDERS={
   vy:{who:'Vy',title:'For Vy, from the noodle stall',words:['Wish me luck.','I\'m sorry.','Don\'t wait for me.','Save me a bowl.'],ans:{frame:'star',silk:'gold',words:'Save me a bowl.'},said:'What she said'},
   vera:{who:'Věra',title:'For Věra, from far away',words:['Forgive me.','It came late. It came.','Rest in peace.','Thank you for everything.'],ans:{frame:'round',silk:'red',words:'It came late. It came.'},said:'What she said'}};
 ORDERS.last={who:'H.',title:'For H., who hasn\'t collected',words:[],ans:null,said:'Left over'};
-const ENDINGS={1:['Downstream','Two of your three guests, or all of them, go home with a lantern that was made for somebody else.'],2:['Carried','Listen well to at least two of your guests. Then lock the door.'],3:['The Door Stays Open','Listen well to at least two of your guests. Then leave it open.']};
+const ENDINGS={1:['Downstream','Two of your three guests, or all of them, go home with a lantern that was made for somebody else.'],2:['Carried','Listen well to at least two of your guests. Then try the key.'],3:['The Door Stays Open','Listen well to at least two of your guests. Then hang the key up.']};
 const HINTS=['Open the frame. Don\'t force it. Bamboo remembers.','Now the silk. Pull it tight, and then a little more.','Words go last. Keep them short.','That\'s everything it needs. Light it when you\'re ready.'];
 const LEDGER={
-  orders:{date:'Friday 25 September 2026',moon:'full moon, eighth month',rows:[['Tư, the boatman','Paid.'],['The noodle girl','Paid.'],['The lady who wrote from far away','Paid.']],foot:'Ask them. Then listen.'},
-  h1988:{date:'25 September 1988',moon:'full moon, eighth month',lines:['H.','One lantern. Dumpling frame.','Paper. Pink, if I can get it.','Paid.'],stamp:'Not collected'},
-  july:{date:'30 July 2026',lines:['The noodle girl says she failed her exams.','She has H.\'s jaw when she lies.','I told H., if you go, then stay gone.','I have had thirty-eight years','to find the rest of that sentence.']},
-  last:{date:'6 August 2026',lines:['The letter never reached her.','Two stubborn women, each of us waiting','for the other one to speak.','I could telephone. But I said it to her face,','so I will unsay it to her face.','When the moon is full, I will ask her to come.']},
-  letter:{kind:'letter',cue:3,lines:['Hạnh,','I am better with bamboo than with words, so this will be short.','The day you left I said, if you go, then stay gone. I was angry, and I stopped too early. There was more to the sentence. I have been carrying the rest of it for two years.','The rest is: and when you are tired of being gone, the light is on.','I made you a lantern last year, and the year before. They are ugly. This year\'s is less ugly. You do not have to come for them. I only want you to know that there is an order here in your name, and it is paid.'],sign:'Mother'},
-  e1:{date:'26 September 2026',by:'Mai',lines:['H.','Thirty-eight lanterns. Given.','One more, by hand.'],stamp:'Given'},
-  e2:{date:'12 December 2026',by:'Hạnh',lines:['H.','Thirty-nine lanterns.','Paid.','I counted them.'],stamp:'Collected, by hand'},
-  e3:{date:'29 September 2026',by:'Hạnh',lines:['H.','Thirty-nine lanterns.','Paid.','Late.'],stamp:'Collected'},
-  note:{kind:'slip',lines:['It came in October 1990. Your mother had already gone to Prague. I promised to send it on, and I did not.','I was a coward for thirty-six years. Please be quicker.'],sign:'V. K.'},
-  envelope:{kind:'mail',to:['Hạnh','Ubytovna, 2. patro','Československo'],from:'Lành, tiệm đèn, Hội An, Việt Nam',mark:'3.10.1990'}};
+  orders:{who:'H.',date:'Friday 25 September 2026',moon:'full moon, eighth month',rows:[['Tư, the boatman','Paid.'],['The noodle girl','Paid.'],['The lady who wrote from far away','Paid.']],foot:'Ask them. Then listen.'},
+  h1988:{date:'25 September 1988',moon:'full moon, eighth month',lines:['H.','One lantern. Dumpling frame.','Paper. Pink, if I can get it.','Paid.'],ink:'What I should have said at the door was, if you go,',stamp:'Not collected'},
+  july:{date:'30 July 2026',lines:['The noodle girl. One bowl. “Extra.”','Says she failed her exams.','Same jaw as H.','Asked her the number for abroad.']},
+  tally:{date:'H.',tally:[1988,2025],yes:{2007:'Collected, by the girl.'},no:'Not collected.'},
+  last:{date:'1 August 2026',todo:[['Oil the lock',1],['Air the blue blanket',1],['Two bowls, two pairs of chopsticks',1],['Third stair: take an inch off. She trips',1],['Timer for the door, the 25th',1],['Ask the noodle man to drive me to the airport',0],['Pink. Ask Đà Nẵng',0],['Ring H.',0],'6 August',['Ring H.',0],'7 August',['Ring H., after lunch',0]]},
+  y2007:{date:'25 September 2007',moon:'full moon, eighth month',lines:['H.','One lantern. Dumpling frame.','Silk. Pink.','Paid.','Collected, by the girl.'],ink:'Too big for a child\'s bag. Should have measured.'},
+  timer:{kind:'tape',lines:['25 Sept. 5.30 to midnight.','In case the plane\'s late.']},
+  letter:{kind:'letter',lines:['go warm. I put the coat by the stairs. You didn\'t see it, and I didn\'t say.','The river came in this year. We lost the paste but not the paper.','People tell me to change the lock. I haven\'t.','You could never find the keyhole in the dark, so there\'s a lantern by the door now. I light it at half past five.','I made the one you asked for. I\'ve made it three times now. They don\'t fold, so I can\'t post them. I\'m working on that.','Have you eaten?'],sign:'Mẹ'},
+  e1:{date:'26 September 2026',by:'Mai',lines:['H.','Thirty-seven, given.','One, by hand.','Late.'],stamp:'Collected'},
+  e2:{date:'3 December 2026',by:'Hạnh',lines:['H.','Thirty-nine lanterns. I counted them.','One has been mended.','Can\'t find the join.'],stamp:'Collected, by hand'},
+  e3:{date:'26 September 2026',by:'Hạnh',lines:['H.','Thirty-nine lanterns.','Late.'],stamp:'Collected',next:1},
+  note:{kind:'slip',lines:['It came in October 1990. I promised to send it on.','I bought the stamps.','Please be quicker.'],sign:'V. K.'},
+  envelope:{kind:'mail',to:['Hạnh','Ubytovna, 2. patro','Československo'],to2:['Hạnh','Krejčovství na rohu','Praha 2'],from:'Lành, tiệm đèn, Hội An, Việt Nam',mark:'3.10.1990',stamps:['1 Kčs','3 Kč','5 Kč','10 Kč','19 Kč','27 Kč']}};
 
 /* ===== [ÂM] Nhạc và tiếng động tạo bằng Web Audio, không dùng file thu sẵn ===== */
 const AU=(()=>{
@@ -6256,7 +6624,7 @@ const AU=(()=>{
   function start(name){stop(1.6);if(!TR[name])return;const g=G(.0001),t=C.currentTime;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(TR[name].g||1,t+1.8);g.connect(duck);const L=[0,1,2,3].map(i=>{const x=G(i<=lay?1:.0001);x.connect(g);return x;});const tr=TR[name],ev=tr.ev.slice().sort((a,b)=>a[0]-b[0]);cur={name,g,L,ev,sp:60/tr.bpm,len:tr.len,i:0,t0:t+.25};}
   function stop(fd=1.2){if(!cur)return;const c=cur,t=C.currentTime;cur=null;c.g.gain.cancelScheduledValues(t);c.g.gain.setValueAtTime(Math.max(.0001,c.g.gain.value),t);c.g.gain.linearRampToValueAtTime(.0001,t+fd);setTimeout(()=>{try{c.g.disconnect();}catch(e){}},(fd+4)*1000);}
   function sched(){if(!C||!cur||C.state!=='running')return;const c=cur,h=C.currentTime+.32;for(let n=0;n<64;n++){const e=c.ev[c.i],t=c.t0+e[0]*c.sp;if(t>h)break;if(t>C.currentTime-.05&&e[5]<=lay+1)I[e[1]](e[2],Math.max(t,C.currentTime+.005)+(Math.random()*.012),e[3]*c.sp,e[4]*(.93+Math.random()*.14),c.L[e[5]]);if(++c.i>=c.ev.length){c.i=0;c.t0+=c.len*c.sp;}}}
-  // Phần còn lại của câu nhạc: chỉ vang lên khi Mai đọc tới phần còn lại của câu nói
+  // Phần còn lại của câu nhạc: chỉ vang lên khi lá thư được ghép vào trang sổ và câu nói trọn vẹn
   function resolve(){want.m='';stop(1.2);if(!C||C.state!=='running')return;const t=C.currentTime+.5,b=.92;[[65,0],[67,1],[69,2],[67,3],[65,4],[62,6]].forEach(([m,k])=>{const l=m===62;I.ni(m,t+k*b,l?5:.9,l?.95:.7,duck);I.tranh(m,t+k*b+.02,1,l?.9:.55,duck);});for(const m of[50,57,62,65])I.nen(m,t+6*b,7,.85,duck);I.bau(62,t+6*b+.1,5,.45,duck);[293.7,587.3].forEach((h,i)=>bell(t+6*b+i*.05,h,.07,5));}
   function layer(n){lay=n;if(cur)cur.L.forEach((g,i)=>g.gain.setTargetAtTime(i<=n?1:.0001,C.currentTime,.7));}
   /* ---------- tiếng nền ---------- */
@@ -6282,11 +6650,17 @@ const AU=(()=>{
   const FX={
     next:t=>nz(t,2600,1700,.8,.028,.05),pick:t=>{tone(t,920,700,.16,.07,'triangle');nz(t,2400,1500,2,.05,.03);},hover:t=>tone(t,1250,1180,.018,.03),
     clue:t=>{I.tranh(69,t,.4,.75,bS);I.tranh(74,t+.13,.6,.75,bS);},page:t=>{nz(t,900,3800,.8,.13,.24,'white','bandpass',.07);nz(t+.2,3000,900,.8,.07,.14);},stamp:t=>{tone(t,150,62,.5,.13);nz(t,500,180,.8,.22,.09,'brown','lowpass');},
+    // nan gãy trong vali; trống lân nghe trong điện thoại trước, ngoài phố sau; một cái chổi nghe ở hai đầu dây; ghế đổ
+    click:t=>{for(const[q,v]of[[0,1],[.34,.7],[.7,.85]]){tone(t+q,2100,1500,.09*v,.022,'triangle');tone(t+q+.028,1350,900,.07*v,.03,'triangle');nz(t+q,3200,2100,3,.05*v,.018);}},
+    drumfar:t=>{const go=(ty,hz,q,v,t0)=>{const o=G(v),f1=bq(ty,hz,q);o.connect(f1);f1.connect(bS);[0,.42,.63,.84,1.26,1.47,1.68].forEach(x=>I.trong(0,t0+x,.2,.8,o));setTimeout(()=>{o.disconnect();f1.disconnect();},5200);};go('bandpass',1300,1.6,1.5,t);go('lowpass',430,.7,.75,t+.62);},
+    sweep:t=>{const go=(f0,q,v,t0)=>{for(let i=0;i<4;i++){nz(t0+i*.62,f0*.8,f0*1.5,q,v,.3,'white','bandpass',.09);nz(t0+i*.62+.05,f0*2,f0*2.6,2.5,v*.35,.2,'white','bandpass',.06);}};go(1900,2.6,.085,t);go(1100,.7,.055,t+.17);},
+    stool:t=>{for(const[q,hz,v]of[[0,310,1],[.13,240,.8],[.24,390,.45],[.31,330,.25]]){tone(t+q,hz,hz*.62,.22*v,.09,'triangle');nz(t+q,900,380,1.1,.2*v,.07);}},
     ribs:t=>{for(let i=0;i<12;i++){const q=t+i*.043;tone(q,720+i*62,480+i*50,.1,.035,'triangle');nz(q,2100+i*120,1300,3,.07,.022);}},silk:t=>nz(t,1600,4200,.7,.07,.5,'white','bandpass',.2),snap:t=>{nz(t,2600,700,.9,.2,.07);tone(t,310,170,.16,.1,'triangle');},
     brush:t=>{for(let i=0;i<4;i++)nz(t+i*.19,3300,2100,.9,.045,.13,'white','bandpass',.04);},match:t=>{nz(t,1400,6200,.8,.2,.24,'white','bandpass',.05);nz(t+.24,900,420,.6,.16,.8,'brown','lowpass',.08);bell(t+.5,293.7,.09,2.4);},
     warm:t=>[293.7,440,587.3].forEach((h,i)=>bell(t+i*.12,h,.085,3.4)),phone:t=>{for(const q of[0,.42])for(let i=0;i<2;i++)tone(t+q+i*.19,172,168,.16,.15,'square');},hang:t=>{tone(t,480,480,.06,.09);},knock:t=>{tone(t,210,130,.3,.06);tone(t+.19,205,128,.26,.06);nz(t,700,300,1,.12,.04);},run:t=>{for(let i=0;i<17;i++){const q=t+i*.19+(i%2)*.02,v=Math.sin(Math.min(1,(i+2)/6)*1.57)*Math.max(.06,1-i/17);nz(q,1500,520,1.1,.2*v,.05);tone(q,190,110,.1*v,.05);}},gas:t=>{nz(t,2600,900,.8,.05,.5,'white','bandpass',.02);tone(t+.5,900,520,.16,.03,'square');tone(t+.53,240,150,.2,.06);},
-    creak:t=>{for(const[q,h,d]of[[0,150,.34],[.5,118,.5]]){const o=osc('sawtooth',h),b=bq('bandpass',620,5),g=G();o.frequency.setValueAtTime(h,t+q);o.frequency.linearRampToValueAtTime(h*1.35,t+q+d*.6);o.frequency.linearRampToValueAtTime(h*1.1,t+q+d);env(g,t+q,.06,.11,d);o.connect(b);b.connect(g);g.connect(bS);o.start(t+q);o.stop(t+q+d+.1);kill(o,b,g);}},dial:t=>{for(const q of[0,1.5])for(const h of[425])tone(t+q,h,h,.05,.85,'sine',.03);},sew:t=>{let q=t,d=.052;for(let i=0;i<34;i++){nz(q,1500,700,1.4,.07,.03);tone(q,240,170,.06,.03,'triangle');d*=i>14?1.115:1;q+=d;}},switch:t=>{nz(t,2600,1200,1.2,.18,.03);tone(t,420,210,.22,.05,'square');},
-    years:t=>{const S=[50,53,55,57,60,62,65,67,69,72,74,77,79,81];for(let i=0;i<38;i++)I.tranh(S[Math.min(13,(i/38*14|0))]+(i%3===2?0:0),t+.1+i*.085,.3,.24+.2*(i/38),bS);[293.7,440,587.3,880].forEach((h,i)=>bell(t+3.4+i*.07,h,.06,4));},tram:t=>{for(const q of[0,.24,.62,.86])bell(t+q,1180,.075,.7);nz(t,160,90,.7,.24,2.4,'brown','lowpass',.5);},save:t=>{tone(t,150,70,.3,.1);nz(t,600,240,.8,.12,.07,'brown','lowpass');}};
+    creak:t=>{for(const[q,h,d]of[[0,150,.34],[.5,118,.5]]){const o=osc('sawtooth',h),b=bq('bandpass',620,5),g=G();o.frequency.setValueAtTime(h,t+q);o.frequency.linearRampToValueAtTime(h*1.35,t+q+d*.6);o.frequency.linearRampToValueAtTime(h*1.1,t+q+d);env(g,t+q,.06,.11,d);o.connect(b);b.connect(g);g.connect(bS);o.start(t+q);o.stop(t+q+d+.1);kill(o,b,g);}},dial:t=>{for(const q of[0,1.5])for(const h of[425])tone(t+q,h,h,.05,.85,'sine',.03);},switch:t=>{nz(t,2600,1200,1.2,.18,.03);tone(t,420,210,.22,.05,'square');},
+    // mỗi năm một nốt, từ 1988; đến 2007 là một nhịp lặng. "year" trả lại đúng nốt ấy khi chiếc đèn 2007 về móc
+    years:t=>{const S=[50,53,55,57,60,62,65,67,69,72,74,77,79,81];for(let i=0,q=t+.1;i<38;i++){if(i===19){q+=.42;continue;}I.tranh(S[Math.min(13,(i/38*14|0))],q,.3,.24+.2*(i/38),bS);q+=.085;}[293.7,440,587.3,880].forEach((h,i)=>bell(t+3.75+i*.07,h,.06,4));},year:t=>{I.tranh(67,t+.35,1.4,.95,bS);bell(t+.37,392,.07,4);bell(t+.5,587.3,.045,4);},tram:t=>{for(const q of[0,.24,.62,.86])bell(t+q,1180,.075,.7);nz(t,160,90,.7,.24,2.4,'brown','lowpass',.5);},save:t=>{tone(t,150,70,.3,.1);nz(t,600,240,.8,.12,.07,'brown','lowpass');}};
   function sfx(k){if(!C||C.state!=='running'||!FX[k])return;FX[k](C.currentTime+.01);}
   function build(ctx){C=ctx;const cp=C.createDynamicsCompressor();cp.threshold.value=-9;cp.knee.value=8;cp.ratio.value=5;cp.attack.value=.004;cp.release.value=.22;M=G(.9);M.connect(cp);cp.connect(C.destination);bM=G(0);bS=G(0);bA=G(0);duck=G(1);duck.connect(bM);for(const b of[bM,bS,bA])b.connect(M);
     noise={white:mkNoise(C,'white'),brown:mkNoise(C,'brown')};revR=C.createConvolver();revR.buffer=impulse(C,2.2,2.6);const wet=G(.34),ws=G(.16);duck.connect(wet);bS.connect(ws);wet.connect(revR);ws.connect(revR);const rg=G(.8);revR.connect(rg);rg.connect(bM);setVol(vol);}
@@ -6327,7 +6701,8 @@ const OPS=[],LAB={},META={};
 const labOf=pc=>{let b='prologue';for(const k in LAB)if(LAB[k]<=pc&&LAB[k]>=LAB[b])b=k;return b;};
 
 /* ===== [MÁY] Trạng thái và lưu tải ===== */
-const VER=1,ST0=()=>({scene:'',mood:'',gift:'',music:'',amb:'',layer:1,clock:'',pic:'',nf:false,wear:{}}),newState=()=>({pc:LAB.prologue,v:{lis:{},notes:{},made:{}},st:{...ST0(),cast:{}},log:[]});
+const VER=2,ST0=()=>({scene:'',mood:'',gift:'',music:'',amb:'',layer:1,clock:'',pic:'',nf:false,wear:{}}),newState=()=>({pc:LAB.prologue,v:{lis:{},notes:{},made:{}},st:{...ST0(),cast:{}},log:[]});
+if(store.get('ver')!==VER){for(const k of['seen','ends','chap','door'])store.set(k,null);store.set('ver',VER);}   // bản truyện mới: dấu "đã đọc" cũ không còn khớp dòng
 let S=newState(),mode='splash',seen=new Set(store.get('seen')||[]),auto=false,skip=false,typing=null,timer=0,busy=false,runId=0;
 const snap=()=>{const l=labOf(S.pc);return{ver:VER,lab:l,off:S.pc-LAB[l],v:S.v,st:S.st,log:S.log.slice(-60),at:Date.now()};};
 function valid(d){return !!(d&&d.ver===VER&&Object.hasOwn(LAB,d.lab)&&Number.isInteger(d.off)&&d.off>=0&&LAB[d.lab]+d.off<OPS.length&&d.v&&d.v.lis&&d.v.notes&&d.v.made&&d.st&&d.st.cast&&Array.isArray(d.log));}
@@ -6339,8 +6714,9 @@ function halt(){runId++;$('cast').classList.remove('wide','away');clearTimeout(t
 function fade(mid,fast){const f=$('fade'),id=runId;busy=true;f.classList.add('on');const d=fast||skip?60:OPT.rm?120:430;f.style.transitionDuration=d+'ms';setTimeout(()=>{if(id!==runId){f.classList.remove('on');return;}mid&&mid();requestAnimationFrame(()=>setTimeout(()=>{f.classList.remove('on');busy=false;},fast||skip?20:120));},d+20);}
 function applyStage(){const s=S.st;GFX.show(s.scene||'front',s.scene?s.mood:'dusk');$('gl').dataset.scene=s.scene;AU.music(s.music);AU.amb(s.amb);AU.layer(s.layer);$('clock').textContent=s.clock;$('hud').hidden=false;dress();pic(s.pic);$('cast').textContent='';for(const k in s.cast)put(k,s.cast[k]);speak('');}
 // treo những chiếc đèn người chơi đã làm vào cảnh: thuyền, quán mì, giữa tiệm
-const LASTM=['hung','dawn','back'],patchOf=L=>{const m=S.v.made,k=q=>(m[q]&&GFX.SILK[m[q].silk])?m[q].silk:'pink';L.setKind('dumpling');L.patch(k('tu'),k('vy'),k('vera'));};
-function dress(){const c=GFX.scene;if(!c)return;for(const[L,k]of[[c.BL,'tu'],[c.SL,'vy'],[c.GL,S.st.gift]]){if(!L)continue;const m=S.v.made[k];if(L===c.GL)L.g.visible=!!m;if(!m)continue;L.setKind(m.frame);L.color(m.silk);for(const u of['OPEN','WRAP','LIT'])L.u[u].value=1;L.u.WARM.value=m.ok?1:0;if(L===c.GL)L.g.scale.setScalar(m.frame==='star'?.37:.46);L.lay();}
+const LASTM=['hung','dawn','early','back'],patchOf=L=>{const m=S.v.made,k=q=>(m[q]&&GFX.SILK[m[q].silk])?m[q].silk:'pink';L.setKind('dumpling');L.patch(k('tu'),k('vy'),k('vera'));};
+// Hạnh ở đâu trên phố lúc nửa đêm: 0 không còn ai, 1 đứng bên kia đường, 2 ngồi ở bàn số bốn giữa đường
+function dress(){const c=GFX.scene;if(!c)return;if(c.led)c.led(S.v.made.last?0:1);if(c.mid)c.mid(!/^(midnight|hung)$/.test(S.st.mood)?-1:!test(['count',2])?0:test(['true','vy'])?2:1);if(c.stop)c.stop(S.st.mood!=='stop'?'':test(['true','vera'])?'girl':'coat');for(const[L,k]of[[c.BL,'tu'],[c.SL,'vy'],[c.GL,S.st.gift]]){if(!L)continue;const m=S.v.made[k];if(L===c.GL)L.g.visible=!!m;if(!m)continue;L.setKind(m.frame);L.color(m.silk);for(const u of['OPEN','WRAP','LIT'])L.u[u].value=1;L.u.WARM.value=m.ok?1:0;if(L===c.GL)L.g.scale.setScalar(m.frame==='star'?.37:.46);L.lay();}
   const m=S.v.made.last;if(c.DL){const l=m&&LASTM.includes(S.st.mood);c.DL.slow=!!l;if(!l)c.DL.spin=0;if(l)patchOf(c.DL);else{c.DL.setKind('garlic');c.DL.color('red');}c.DL.g.scale.setScalar(l?.52:.42);c.DL.words(l?_(m.words):'');if(l)c.DL.uR.value=1.1;c.DL.lay();}
   if(c.WL){c.WL.slow=true;patchOf(c.WL);c.WL.words(m?_(m.words):'');if(m)c.WL.uR.value=1.1;c.WL.lay();}}
 function pic(k){S.st.pic=k||'';const e=$('pic');if(!k){e.classList.remove('on');return;}e.innerHTML=PICS[k]();requestAnimationFrame(()=>{if(S.st.pic===k)e.classList.add('on');});}
@@ -6351,7 +6727,7 @@ function speak(k){for(const d of $('cast').children)d.classList.toggle('dim',!!k
 setInterval(()=>{if(document.hidden||OPT.rm)return;for(const d of document.querySelectorAll('.ch.on')){if(Math.random()>.33)continue;const k=d.id.slice(3),f=d.dataset.f,h=d.querySelector('.fc');h.innerHTML=CHARS.face(k,f,.02);setTimeout(()=>{if(d.dataset.f===f)h.innerHTML=CHARS.face(k,f);},120);}},1500);
 
 /* ===== [MÁY] Chạy kịch bản ===== */
-function test(c){if(c[0]==='heard')return S.v.lis[c[1]+'.'+c[2]]==='clear';if(c[0]==='count')return['tu','vy','vera'].filter(k=>(S.v.made[k]||{}).ok).length>=+c[1];const m=S.v.made[c[1]]||{};return c[0]==='true'?!!m.ok:c[0]==='hit'?!!(m.hit&&m.hit[c[2]]):false;}
+function test(c){if(c[0]==='heard')return S.v.lis[c[1]+'.'+c[2]]==='clear';if(c[0]==='count')return['tu','vy','vera'].filter(k=>(S.v.made[k]||{}).ok).length>=+c[1];if(c[0]==='last'){const l=(S.v.made.last||{}).words,g=S.v.made[c[1]];return c[1]==='light'?l==='The light is on.':!!(g&&g.hit&&g.hit.words&&g.words===l);}const m=S.v.made[c[1]]||{};return c[0]==='true'?!!m.ok:c[0]==='hit'?!!(m.hit&&m.hit[c[2]]):false;}
 function run(){const id=runId;for(let g=0;g<400;g++){if(id!==runId)return;const o=OPS[S.pc],a=o.a;switch(o.o){
   case'say':say(o);return;
   case'choice':choose(o);return;
@@ -6372,6 +6748,7 @@ function run(){const id=runId;for(let g=0;g<400;g++){if(id!==runId)return;const 
   case'note':{const w=S.v.cur||'tu',n=S.v.notes[w]=S.v.notes[w]||[];if(!n.includes(a))n.push(a);$('b-notes').classList.add('new');break;}
   case'title':title(a);return;
   case'ledger':ledger(a[0]);return;
+  case'join':join();return;
   case'craft':craft(a[0]);return;
   case'ending':ending(+a[0]);return;
   default:throw new Error('Lệnh lạ: '+o.o);}
@@ -6392,15 +6769,28 @@ function next(){if(busy||mode!=='play')return;clearTimeout(timer);if(typing){con
 function choose(o){mode='choice';$('cast').classList.add('wide');autosave();if(o.k==='door')store.set('door',snap());skip=false;hud();$('next').classList.remove('on');const c=$('choices');c.textContent='';c.className=o.k==='door'?'low':'';c.hidden=false;o.opts.forEach((p,i)=>{const b=el('button','strip'+(p.t[0]==='('?' hush':''));b.appendChild(el('i','',i+1));const s=el('span');rich(s,_(p.t));b.appendChild(s);b.style.animationDelay=i*70+'ms';b.onmouseenter=()=>AU.sfx('hover');b.onclick=()=>{if(mode!=='choice')return;mode='play';c.hidden=true;$('cast').classList.remove('wide');AU.sfx(p.q==='clear'?'clue':'pick');if(o.k&&o.k!=='door'){S.v.lis[(S.v.cur||'tu')+'.'+o.k]=p.q;if(p.q==='clear'){S.st.layer=Math.min(3,S.st.layer+1);AU.layer(S.st.layer);}}S.log.push({i:-1,n:'>',t:p.t});S.pc=p.to;run();};c.appendChild(b);});if(document.activeElement&&document.activeElement!==document.body)c.firstChild.focus();}
 function title(a){const cs=store.get('chap')||{};cs[labOf(S.pc)]=snap();store.set('chap',cs);const[x,y]=a.split('|').map(s=>s.trim()),c=$('card'),id=runId;mode='card';$('box').classList.remove('on');c.textContent='';c.appendChild(el('span','',_(x)));c.appendChild(el('h2','',_(y)));c.hidden=false;let gone=false;const go=()=>{if(gone||id!==runId)return;gone=true;clearTimeout(timer);c.classList.add('out');setTimeout(()=>{c.hidden=true;c.classList.remove('out');if(id!==runId)return;mode='play';S.pc++;run();},skip?40:420);};c.onclick=go;title.go=go;timer=setTimeout(go,skip?200:3000);}
 function ledger(k){mode='ledger';autosave();const d=LEDGER[k],b=$('ledger'),p=$('lpage'),id=runId;$('box').classList.remove('on');$('cast').classList.add('away');p.textContent='';p.className=k+' '+(d.kind||'page');
-  if(d.kind==='mail'){const f=el('p','from');d.from.split(', ').forEach(x=>f.appendChild(el('span','',x)));p.append(f,el('i','stamp'),el('i','mark',d.mark));const t=el('p','to');d.to.forEach(x=>t.appendChild(el('span','',x)));p.append(t,el('b','par','PAR AVION'));}
-  else if(d.kind==='letter'){const P=d.lines.map(x=>{const q=el('p','hid',_(x));p.appendChild(q);return q;});P.push(p.appendChild(el('p','sign hid',_(d.sign))));let i=0;const bt=el('button','ghost',_('Read on')),show=()=>{P[i].classList.remove('hid');$('sr').textContent=P[i].textContent;if(i===d.cue)AU.resolve();else AU.sfx('brush');if(i===P.length-2){i++;P[i].classList.remove('hid');}i++;if(i>=P.length)bt.textContent=_('Fold it up');};
-    S.log.push({i:S.pc,n:'Bà',t:d.lines.join(' ')});let last=0;bt.onclick=ledger.go=()=>{const n=performance.now();if(mode!=='ledger'||n-last<(i-1===d.cue?1600:350))return;last=n;if(i<P.length){show();return;}mode='play';AU.sfx('page');b.hidden=true;$('cast').classList.remove('away');S.pc++;run();};$('lfoot').textContent='';$('lfoot').appendChild(bt);b.hidden=false;show();show();return;}
-  else if(d.kind==='slip'){d.lines.forEach(x=>p.appendChild(el('p','',_(x))));p.appendChild(el('p','sign',d.sign));}
-  else{const h=el('header');h.appendChild(el('b','',_(d.date)));if(d.moon)h.appendChild(el('span','',_(d.moon)));p.appendChild(h);
-    if(d.rows){const t=el('ol');d.rows.forEach(r=>{const l=el('li');l.appendChild(el('b','',_(r[0])));const g=el('div','blank');for(const x of['Frame','Silk','Words']){const s=el('span','',_(x));s.appendChild(el('u'));g.appendChild(s);}l.appendChild(g);l.appendChild(el('em','',_(r[1])));t.appendChild(l);});p.appendChild(t);p.appendChild(el('p','foot',_(d.foot)));}
-    else{d.lines.forEach((x,i)=>p.appendChild(el('p','ln l'+i,_(x))));if(d.stamp){p.appendChild(el('div','seal',_(d.stamp)));setTimeout(()=>{if(id===runId&&mode==='ledger')AU.sfx('stamp');},1150);}if(d.by)p.appendChild(el('div','by',d.by));}}
-  if(d.kind!=='mail'&&!S.log.some(q=>q.i===S.pc))S.log.push({i:S.pc,n:d.kind?'Věra':'Bà',t:d.rows?d.foot:d.lines.map(_).join(' ')+(d.stamp?' '+_(d.stamp)+'.':'')});
-  const x=el('button','ghost',_(d.kind?'Put it down':'Close the book'));x.onclick=ledger.go=()=>{if(mode!=='ledger')return;mode='play';AU.sfx('page');b.hidden=true;$('cast').classList.remove('away');S.pc++;run();};$('lfoot').textContent='';$('lfoot').appendChild(x);b.hidden=false;AU.sfx('page');}
+  const add=(c,x,t='p',h=p)=>h.appendChild(el(t,c,_(x))),close=t=>{const x=el('button','ghost',_(t));x.onclick=ledger.go=()=>{if(mode!=='ledger')return;mode='play';AU.sfx('page');b.hidden=true;$('cast').classList.remove('away');S.pc++;run();};$('lfoot').textContent='';$('lfoot').appendChild(x);b.hidden=false;AU.sfx('page');},
+    note=(n,t)=>{if(!S.log.some(q=>q.i===S.pc))S.log.push({i:S.pc,n,t});};
+  if(d.kind==='mail'){const f=add('from','');d.from.split(', ').forEach(x=>add('',x,'span',f));p.append(el('i','stamp'),el('i','mark',d.mark));for(const[c,l]of[['to',d.to],['to two',d.to2]]){const t=add(c,'');l.forEach(x=>add('',x,'span',t));}const s=add('six','','div');d.stamps.forEach((x,i)=>{const q=add('s'+i,x,'i',s);q.style.transform='rotate('+[-3,2,-1,3,-2,1][i]+'deg)';});p.append(el('b','par','PAR AVION'));close('Put it down');return;}
+  if(d.kind==='letter'){const P=d.lines.map(x=>add('hid',x));P.push(add('sign hid',d.sign));let i=0;const bt=el('button','ghost',_('Read on')),show=()=>{P[i].classList.remove('hid');$('sr').textContent=P[i].textContent;AU.sfx('brush');if(i===P.length-2){i++;P[i].classList.remove('hid');}i++;if(i>=P.length)bt.textContent=_('Fold it up');};
+    note('Bà',d.lines.join(' '));let last=0;bt.onclick=ledger.go=()=>{const n=performance.now();if(mode!=='ledger'||n-last<350)return;last=n;if(i<P.length){show();return;}mode='play';AU.sfx('page');b.hidden=true;$('cast').classList.remove('away');S.pc++;run();};$('lfoot').textContent='';$('lfoot').appendChild(bt);b.hidden=false;show();return;}
+  if(d.kind==='slip'||d.kind==='tape'){d.lines.forEach(x=>add('',x));if(d.sign)p.appendChild(el('p','sign',d.sign));note(d.kind==='tape'?'Bà':'Věra',d.lines.map(_).join(' '));close('Put it down');return;}
+  const hd=el('header');add('',d.date,'b',hd);if(d.moon)add('',d.moon,'span',hd);p.appendChild(hd);let t='';
+  if(d.rows){add('for',d.who);const o=el('ol');d.rows.forEach(r=>{const l=el('li');add('',r[0],'b',l);const g=el('div','blank');for(const x of['Frame','Silk','Words']){const s=add('',x,'span',g);s.appendChild(el('u'));}l.appendChild(g);add('',r[1],'em',l);o.appendChild(l);});p.appendChild(o);add('foot',d.foot);t=d.who+' '+d.rows.map(r=>_(r[0])).join('. ')+'. '+_(d.foot);}
+  else if(d.tally){const o=el('div','tal');for(let y=d.tally[0];y<=d.tally[1];y++){const l=add(d.yes[y]?'yes':'','','p',o);l.append(el('b','',y),el('span','',_(d.yes[y]||d.no)));}p.appendChild(o);t=_(d.no)+' 2007: '+_(d.yes[2007]);}
+  else if(d.todo){const o=el('div','todo');d.todo.forEach(x=>typeof x==='string'?add('day',x,'b',o):add(x[1]?'done':'',x[0],'p',o));p.appendChild(o);t=d.todo.map(x=>typeof x==='string'?_(x)+':':_(x[0])+(x[1]?' ✓':'')+'.').join(' ');}
+  else{d.lines.forEach((x,i)=>add('ln l'+i,x));if(d.ink)add('ln ink',d.ink);if(d.next){const n=add('blank next','','div');for(const x of['For','Frame','Silk','Words']){const s=add('',x,'span',n);s.appendChild(el('u'));}}t=d.lines.concat(d.ink||[]).map(_).join(' ');
+    if(d.stamp){add('seal',d.stamp,'div');t+=' '+_(d.stamp)+'.';setTimeout(()=>{if(id===runId&&mode==='ledger')AU.sfx('stamp');},1150);}if(d.by)p.appendChild(el('div','by',d.by));}
+  note(d.by==='Hạnh'?'Mum':d.by||'Bà',t);close('Close the book');}
+// Ghép lá thư vào trang sổ 1988: kéo mảnh dưới lên cho hai mép cắt khít nhau (bấm nút hoặc Enter cũng được)
+function join(){mode='ledger';autosave();const A=LEDGER.h1988,B=LEDGER.letter,b=$('ledger'),p=$('lpage'),id=runId;$('box').classList.remove('on');$('cast').classList.add('away');p.textContent='';p.className='join';
+  const mk=c=>p.appendChild(el('div','half '+c)),a=mk('top'),d=mk('bot'),hd=el('header');hd.appendChild(el('b','',_(A.date)));a.appendChild(hd);A.lines.forEach((x,i)=>a.appendChild(el('p','ln l'+i,_(x))));a.appendChild(el('p','ln ink',_(A.ink)));
+  const f=d.appendChild(el('p','ln ink')),q=_(B.lines[0]),n=q.indexOf('.')+1;f.append(el('b','',q.slice(0,n)),q.slice(n));d.appendChild(el('p','ln ink rest',_(B.lines[1])));
+  let x=46,y=64,g=null,ok=false;const bt=el('button','ghost',_('Put them edge to edge')),u=()=>innerWidth*.00078125<innerHeight*.00138889?innerWidth*.00078125:innerHeight*.00138889,lay=()=>{d.style.transform=`translate(calc(var(--u)*${x.toFixed(1)}),calc(var(--u)*${y.toFixed(1)})) rotate(${(ok?0:Math.min(2.6,Math.hypot(x,y)*.034)).toFixed(2)}deg)`;},
+    fit=()=>{if(ok||id!==runId)return;ok=true;g=null;x=y=0;p.classList.add('fit');lay();AU.sfx('snap');S.st.music='';AU.resolve();$('sr').textContent=_(A.ink)+' '+_(B.lines[0]);bt.textContent=_('Close the book');bt.disabled=true;setTimeout(()=>{if(id===runId)bt.disabled=false;},1500);},
+    go=()=>{if(mode!=='ledger')return;if(!ok){fit();return;}if(bt.disabled)return;mode='play';AU.sfx('page');b.hidden=true;$('cast').classList.remove('away');S.pc++;run();};
+  d.onpointerdown=e=>{if(ok)return;g={x:e.clientX,y:e.clientY,ox:x,oy:y};d.setPointerCapture(e.pointerId);};d.onpointermove=e=>{if(!g||ok)return;x=Math.max(-90,Math.min(120,g.ox+(e.clientX-g.x)/u()));y=Math.max(-6,Math.min(110,g.oy+(e.clientY-g.y)/u()));lay();if(Math.abs(x)<13&&y<13)fit();};d.onpointerup=d.onpointercancel=()=>{g=null;};d.onclick=e=>e.stopPropagation();
+  lay();bt.onclick=ledger.go=go;$('lfoot').textContent='';$('lfoot').appendChild(bt);b.hidden=false;AU.sfx('page');}
 function craft(w){autosave();$('box').classList.remove('on');$('cast').classList.add('away');S.st.music='craft';AU.music('craft');AU.layer(0);const id=runId;fade(()=>{GFX.show('bench','');$('gl').dataset.scene='bench';mode='craft';CRAFT.open(w,r=>{if(id!==runId)return;S.v.made[w]=r;$('cast').classList.remove('away');mode='play';S.pc++;autosave();run();});});}
 function ending(n){mode='end';const E=[...new Set([...(store.get('ends')||[]),n])].sort();store.set('ends',E);store.set('auto',null);$('box').classList.remove('on');S.st.music='whole';AU.music('whole');AU.layer(3);AU.amb('');S.st.amb='';const b=$('endcard'),c=$('ebody');c.textContent='';
   c.appendChild(el('p','moon',_('The moon will next keep this date in 2045.')));c.appendChild(el('span','',_('Ending')));c.appendChild(el('h2','',_(ENDINGS[n][0])));c.appendChild(el('p','seen',E.length===3?_('You have seen all three endings.'):_('Endings seen:')+' '+E.length+' / 3'));
@@ -6467,7 +6857,7 @@ const PANEL={
   pause(b){const B=(t,f,c)=>{const x=el('button',c||'ghost',_(t));x.onclick=f;b.appendChild(x);};B('Keep reading',closeP,'main');B('Save',()=>openP('save'));B('Load',()=>openP('load'));B('Settings',()=>openP('set'));B('About and credits',()=>openP('about'));B('Title screen',()=>openP('quit'));},
   quit(b){b.appendChild(el('p','',_('Your place is saved automatically. Continue will bring you back to this line.')));const y=el('button','main',_('Go to the title screen'));y.onclick=()=>{closeAll();toMenu();};const n=el('button','ghost',_('Stay'));n.onclick=closeP;b.append(y,n);},
   about(b){const P=(t,c)=>b.appendChild(el('p',c,t)),H=t=>b.appendChild(el('h3','',t));P(CREDIT.event,'lead');H(_('Author'));P(CREDIT.author);H(_('Tools'));P(CREDIT.ai);P(_('Graphics engine: three.js r188, used under the MIT License. Copyright © 2010-2026 three.js authors.'));P(_('Lighting, particle and sound code grew out of Relaxing 3D Aquarium, an earlier project by the same author.'));H(_('Pictures and sound'));P(_('Everything you see and hear is generated by code inside this file. There are no outside images, recordings or fonts. The instruments are synthesised and only suggest the real ones: đàn tranh, đàn bầu, bamboo flute and festival drum.'));
-    H(_('A note on the story'));P(_('The people and the shop are invented. The lanterns of Hội An, the floods, the proverb and the nineteen-year moon are real. Folding silk lanterns appeared in Hội An around 1990, so the lanterns of 1974 and 1988 in this story are paper ones. Young people from Vietnam did work in the textile mills of northern Bohemia in the 1980s.'));const d=el('details'),s=el('summary','',_('three.js license (MIT)')),t=el('pre','',$('mit').textContent.trim());d.append(s,t);b.appendChild(d);}};
+    H(_('A note on the story'));P(_('The people and the shop are invented. The lanterns of Hội An, its floods, the proverb and the nineteen-year moon are real. The flooded morning in 1988 is made up. Folding silk lanterns appeared in Hội An around 1990, so the lanterns of 1974 and 1988 in this story are paper ones. Young people from Vietnam did work in the textile mills of northern Bohemia in the 1980s.'));const d=el('details'),s=el('summary','',_('three.js license (MIT)')),t=el('pre','',$('mit').textContent.trim());d.append(s,t);b.appendChild(d);}};
 function slots(b,sv){const A=store.get('auto'),L=store.get('slots')||[];const line=(d,i)=>{const x=el('button','slot');const g=valid(d);x.appendChild(el('i','',i<0?_('Auto'):i+1));const t=el('div');if(g){t.appendChild(el('b','',_(META[d.lab].t||d.lab)+' · '+(d.st.clock||META[d.lab].clock||'')));const q=d.log[d.log.length-1];t.appendChild(el('p','',q?plain(_(q.t)):''));t.appendChild(el('small','',when(d.at)));}else t.appendChild(el('b','em',d?_('Unreadable save'):_('Empty')));x.appendChild(t);x.disabled=!sv&&!g;
       x.onclick=()=>{if(sv){const a=store.get('slots')||[];if(valid(a[i])&&!x.dataset.sure){x.dataset.sure=1;x.classList.add('sure');x.querySelector('b').textContent=_('Overwrite? Click again.');return;}a[i]=snap();for(let k=0;k<6;k++)if(a[k]===undefined)a[k]=null;if(store.set('slots',a)){AU.sfx('save');toast(_('Saved.'));}else toast(_('This browser won\'t let the game save.'));b.textContent='';slots(b,true);}else load(d);};b.appendChild(x);};
   if(!sv)line(A,-1);for(let i=0;i<6;i++)line(L[i],i);if(!store.ok)b.appendChild(el('p','none',_('This browser won\'t let the game save. You can still play to the end.')));}
@@ -6501,7 +6891,7 @@ function act(){if(mode==='play'){if(auto)setAuto(false);if(skip){setSkip(false);
 function begin(){if(!begin.ready||mode!=='splash')return;mode='wait';AU.unlock();$('splash').classList.add('out');setTimeout(()=>{AU.sfx('match');toMenu();},260);}
 async function boot(){document.body.insertAdjacentHTML('afterbegin',CHARS.defs);const L=store.get('lang');if(L&&LANGS[L])LANG=L;document.documentElement.lang=LANG;staticText();$('splan').innerHTML=lanternSVG('garlic','none',{sw:1.6});
   const q=OPT.q==='auto'?store.get('autoq')||'high':OPT.q;GFX.init($('gl'),q);applyOpt();const pg=v=>$('spbar').style.transform='scaleX('+v+')',nap=()=>new Promise(r=>setTimeout(r,16));
-  if(GFX.ok){const l=['river','front','shop','bench','stall','attic','prague'];for(let i=0;i<l.length;i++){pg((i+.3)/l.length);await nap();GFX.warm(l[i]);}}pg(1);begin.ready=true;$('spmsg').textContent=_('Click to begin');$('splash').classList.add('ready');CRAFT.bind();
+  if(GFX.ok){const l=['river','front','shop','bench','stall','attic','window','prague'];for(let i=0;i<l.length;i++){pg((i+.3)/l.length);await nap();GFX.warm(l[i]);}}pg(1);begin.ready=true;$('spmsg').textContent=_('Click to begin');$('splash').classList.add('ready');CRAFT.bind();
   if(GFX.ok&&OPT.q==='auto')setTimeout(()=>tune(q),2600);
   $('splash').onclick=begin;$('m-new').onclick=()=>{AU.sfx('pick');newGame();};$('m-cont').onclick=()=>load(store.get('auto'));$('m-load').onclick=()=>openP('load');$('m-chap').onclick=()=>openP('chap');$('m-set').onclick=()=>openP('set');$('m-about').onclick=()=>openP('about');
   $('b-log').onclick=()=>openP('log');$('b-menu').onclick=()=>openP('pause');$('b-notes').onclick=()=>openP('notes');$('b-auto').onclick=()=>setAuto(!auto);$('b-skip').onclick=()=>setSkip(!skip);$('b-save').onclick=()=>openP('save');$('b-load').onclick=()=>openP('load');$('mclose').onclick=closeP;$('modal').onclick=e=>{if(e.target===$('modal'))closeP();};

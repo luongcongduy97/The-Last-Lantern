@@ -26,8 +26,8 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 | | |
 |---|---|
-| Đóng gói | Một file HTML, 833 KB gồm cả three.js |
-| Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 50 (ven sông, tính cả phản chiếu) |
+| Đóng gói | Một file HTML, 875 KB gồm cả three.js |
+| Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 62 (ven sông, tính cả phản chiếu) |
 | Mở bằng `file://`, ngắt mạng | Chạy, không có yêu cầu mạng nào |
 | Tốc độ | **Chưa đo trên máy Windows thật.** Lần đầu mở, game tự đo và hạ chất lượng nếu máy chậm |
 
@@ -63,7 +63,7 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 | Trắng ngà | `#EFE6D2` | Vân gỗ mờ |
 | Chàm | `#3B4A9C` | Chấm sao |
 
-**Tông theo chương:** mở đầu tím hồng, chương 1 xanh sông và vàng, chương 2 vàng rực, chương 3 lam lạnh với một chấm đỏ, cao trào tối hẳn rồi 39 chiếc đèn lần lượt sáng.
+**Tông theo chương:** mở đầu tím hồng, chương 1 xanh sông và vàng, chương 2 vàng rực, chương 3 lam lạnh với một chấm đỏ, cao trào tối hẳn rồi dãy đèn trên gác lần lượt sáng, hắt hồng xuống phố.
 
 ## 4. Nhân vật
 
@@ -89,16 +89,19 @@ SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung 
 | 1 | **Mặt tiền tiệm** | Mở đầu, chuyển chương, kết 3 | Biển "Lành", chiếc đèn trước cửa |
 | 2 | **Trong tiệm** | Ba chương | Quầy gỗ, đèn treo trần, vạch lụt sơn trên tường, cầu thang lên gác |
 | 3 | **Bàn làm đèn** | Minigame | Cận cảnh, đèn 3D xoay được, ánh sáng đổi theo màu lụa |
-| 4 | **Ven sông Hoài** | Menu, chương 1, kết 1 | Nước phản chiếu, hoa đăng, trăng, thuyền |
-| 5 | **Quán cao lầu** | Chương 2 | Mái bạt sọc, biển "& VY" sơn thêm bị nghiêng, nồi bốc hơi, ghế nhựa |
-| 6 | **Gác xép** | Cao trào | 38 chiếc đèn gấp trong bóng tối, mỗi chiếc có thẻ năm, bung ra rồi sáng dần từ 1988 |
-| 7 | **Cửa sổ Praha** | Kết 2 | Tuyết rơi, khung cửa sổ đầy đèn |
+| 4 | **Ven sông Hoài** | Menu, chương 1, kết 1 | Nước phản chiếu, hoa đăng, trăng, thuyền; bản rạng sáng với đèn hồng dọc bờ và Hạnh ngồi quay lưng trên đò |
+| 5 | **Quán cao lầu** | Chương 2 | Mái bạt sọc, biển "& VY" sơn thêm bị nghiêng, nồi bốc hơi; bàn số bốn với hai tô, một tô úp đĩa |
+| 6 | **Gác xép** | Cao trào, kết 3 | Dãy đèn gấp trong bóng tối, mỗi chiếc có thẻ năm, bung ra rồi sáng dần từ 1988. Móc 2007 trống, chỉ có thẻ; ở kết 3 chiếc 2007 về đúng chỗ |
+| 7 | **Cửa sổ Praha** | Kết 2 | Tuyết rơi, khung cửa sổ đầy đèn, một người ở bến tàu điện phía bên này đường |
+| 8 | **Từ cửa gác nhìn xuống** | Cao trào | Con phố vắng nhuốm hồng, Hạnh đứng bên chồng ghế nhựa, điện thoại áp tai |
 
-Cả bảy cảnh đã xong. Mặt tiền tiệm có thêm bản nửa đêm, rạng sáng với 38 chiếc đèn hồng, và buổi sáng đóng cửa. Sau 19:00 tiệm có tông riêng: đèn điện tắt, chỉ còn đèn lồng. Người ở xa (khách qua phố, ông Tư, bà Nhàn, chú Thành) là hình cắt giấy đặt trong cảnh 3D.
+Cả tám cảnh đã xong. Mặt tiền tiệm có thêm bản nửa đêm nhìn từ trên cao (Hạnh ngồi ở bàn số bốn giữa đường, đứng bên kia đường, hoặc không còn ai, tùy số đèn thật lòng), rạng sáng với đèn hồng, sáng sớm với bàn số bốn trước cửa, và buổi sáng đóng cửa. Trong tiệm có điện thoại, số *00 420* và hộp hẹn giờ nhấp nháy đèn xanh; đèn xanh tắt sau nửa đêm.
 
-**Tranh hồi tưởng** (SVG, hiện giữa màn hình khi nhân vật kể): dãy đèn ông sao méo của Vy, Mai tám tuổi bên sông, vòng tròn trên cửa kính ký túc xá.
+**Hạnh trong nền:** áo tím mận, khăn hồng, tóc búi. Bà đứng yên trên phố (18:57), ở bờ sông bên kia (19:00) và ngồi ở bàn số bốn (21:20). Đây là manh mối, không được xóa khi chỉnh cảnh. Sau 19:00 tiệm có tông riêng: đèn điện tắt, chỉ còn đèn lồng. Người ở xa (khách qua phố, ông Tư, bà Nhàn, chú Thành) là hình cắt giấy đặt trong cảnh 3D.
 
-**Vật chứng** (HTML và CSS): trang sổ, phong bì máy bay đóng dấu 3.10.1990, trang nhật ký của Věra.
+**Tranh** (SVG, hiện giữa màn hình): dãy đèn ông sao méo của Vy, Mai tám tuổi bên sông, đôi tay bà gói chiếc đèn vào giấy báo, vòng tròn trên cửa kính ký túc xá, lòng đèn với ba mẩu nến và một bóng đèn, chìa khóa trong lòng bàn tay.
+
+**Vật chứng** (HTML và CSS): trang sổ, trang 1988 bị cắt bằng thước và nửa còn lại là lá thư, bảng tổng kết từng năm, danh sách việc nhà, băng giấy trên hộp hẹn giờ, phong bì máy bay với sáu con tem chưa đóng dấu, trang nhật ký của Věra. Chữ bà viết sau này luôn là **mực xanh**, để người chơi phân biệt được với mực cũ.
 
 Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, trời. Nhờ vậy file nhẹ và đồng nhất.
 

@@ -1,210 +1,206 @@
 # The Last Lantern: Cốt truyện
 
-> Trạng thái: **đã duyệt**. Toàn bộ truyện, từ mở đầu tới ba kết thúc, đã có trong `index.html`. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
+> Trạng thái: **bản v2, đã duyệt**, toàn bộ đã có trong `index.html`. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game. Bản v1 nằm trong lịch sử git.
+
+**Tài liệu này tiết lộ hết truyện.**
 
 ## 1. Tóm tắt
 
-Đêm Trung Thu, thứ Sáu 25/9/2026, Hội An. Mai, 27 tuổi, sinh ra ở Praha, về đóng cửa tiệm đèn lồng của bà ngoại vừa mất. Tám giờ sáng mai cô phải giao chìa khóa cho người mua. Trong sổ còn ba đơn đặt hàng hẹn đúng đêm nay, và ở cả ba đơn bà đều để trống phần khung, lụa và lời ước, chỉ ghi: *"Ask them. Then listen."* (Hỏi họ. Rồi lắng nghe.)
+Đêm Trung Thu, thứ Sáu 25/9/2026, Hội An. Mai, 27 tuổi, sinh ra ở Praha, về đóng cửa tiệm đèn lồng của bà ngoại vừa mất. Tám giờ sáng mai cô phải giao chìa khóa cho người mua. Trong sổ còn ba đơn hẹn đúng đêm nay, bà để trống phần khung, lụa, lời ước, và chỉ ghi: *"Ask them. Then listen."*
 
-Ba vị khách đến, mỗi người mang một điều chưa nói được. Qua từng trang sổ, Mai nhận ra bà cũng có một điều như thế. Năm nào bà cũng làm một chiếc đèn cho người khách tên "H.", và năm nào cũng ghi: *"Not collected."* (Chưa đến lấy.) H. là Hạnh, mẹ của Mai.
+Suốt đêm, Mai gọi điện cho mẹ ở Praha. Gần nửa đêm, trên gác xép, cô bật sáng những chiếc đèn bà để lại cho mẹ. Cô còn đang tìm nút xoay camera thì mẹ nói qua điện thoại: *"Pink."*
 
-**Chủ đề:** điều nói muộn vẫn là điều đã nói. *"Late is still a kind of arriving."*
+Mẹ không ở Praha. Mẹ đang đứng bên kia đường, và đã ở Hội An từ thứ Ba.
 
-**Tên tiệm là Lành.** Tiếng Việt dùng một chữ "lành" cho áo không rách, vết thương đã khép và người hiền. Câu tục ngữ "lá lành đùm lá rách" xuất hiện ở chương 1 và quay lại ở cảnh kết, khi chiếc đèn cuối cùng được vá từ ba mảnh lụa người chơi đã chọn.
+| | Người chơi tưởng | Sự thật | Lộ ra bằng |
+|---|---|---|---|
+| **Mai** | Cô là người ngoài, đến dọn hộ | Năm tám tuổi, bà trao cho cô một chiếc đèn để đưa mẹ. Cô làm gãy nan, giấu đi, và nói với mẹ là bà không gửi gì. Chiếc đèn đang nằm trong vali | Cái móc trống mang thẻ 2007 |
+| **Hạnh** | Bà không chịu về | Bà đã về. Ba đêm liền bà thắp đèn trước cửa, đi đò, ngồi ở bàn số bốn, và không bước qua nổi ngưỡng cửa | Một chữ: *"Pink."* |
+| **Bà Lành** | Để lại ba đơn hàng cho người kế nghiệp | Chỉ có một đơn, đặt cho H. Ba vị khách là ba người biết phần đời mà hai mẹ con không kể cho nhau. *"Ask them. Then listen."* là lời nhắn cho Hạnh | Chữ "H." ở đầu trang sổ, có trên màn hình ngay ở mở đầu |
 
-## 2. Bí ẩn và lời giải
+**Chủ đề:** không ai muốn làm đau ai. Ai cũng chỉ im đi, hoặc nói bớt một câu, vì thương hoặc vì sợ. Ba mươi tám năm được dựng lên từ những lần nhỏ như thế. Và điều nói muộn vẫn là điều đã nói: *"Late is still a kind of arriving."*
 
-Mọi câu hỏi đều được trả lời trong game, trừ một câu cố ý để ngỏ.
+**Tên tiệm là Lành.** Tiếng Việt dùng một chữ "lành" cho áo không rách, vết thương đã khép và người hiền. Câu "lá lành đùm lá rách" xuất hiện ở chương 1, rồi thành hành động ở nửa đêm, khi những vị khách được lắng nghe cùng thu hẹp con đường cho Hạnh.
 
-| Câu hỏi gợi ra | Gợi ở đâu | Lời giải |
-|---|---|---|
-| H. là ai? | Trang sổ chương 1 | Hạnh, con gái bà Lành, mẹ của Mai |
-| Vì sao mẹ không bao giờ về? | Mở đầu, chương 2 | Năm 1988 bà nói trong lúc giận: *"If you go, then stay gone."* |
-| Sao hai mẹ con im lặng suốt 36 năm? | Chương 2 | Năm 1990 bà đã viết thư xin lỗi, nhưng thư không tới tay Hạnh. Bà tưởng con không tha thứ, Hạnh tưởng mẹ chưa từng viết |
-| Lá thư ở đâu? | Chương 3 | Trong ngăn kéo của Věra, người gác cổng ký túc xá |
-| Những chiếc đèn của H. ở đâu? | Khung đèn "bánh ú" luôn có sẵn trên bàn | Trên gác: 38 chiếc, cùng chiếc thứ 39 còn dang dở |
-| **Ai thắp chiếc đèn trước cửa?** | Khách nào cũng cảm ơn Mai vì đã để đèn sáng, nhưng Mai không thắp | **Để ngỏ.** Đêm nay là ngày thứ 49 sau khi bà mất, theo niềm tin Phật giáo là ngày người đã khuất rời đi hẳn. Nửa đêm đèn tự tắt. Mai: *"I decided not to look for the switch."* |
+**Mặt trăng 19 năm.** Trung Thu rơi đúng ngày 25/9 vào các năm 1988, 2007, 2026 và 2045: năm Hạnh đi, năm Mai nhận chiếc đèn, và đêm nay. Dòng cuối của mọi kết: *"The moon will next keep this date in 2045."*
 
-**Mặt trăng 19 năm.** Trung Thu rơi đúng ngày 25/9 vào các năm 1988, 2007, 2026 và 2045, vì cứ 19 năm trăng lại tròn vào cùng một ngày dương lịch. Đó là năm Hạnh đi, năm Mai tám tuổi về Hội An lần duy nhất, và đêm nay. Dòng chữ cuối cùng của mọi kết thúc: *"The moon will next keep this date in 2045."*
-
-## 3. Nhân vật
-
-| Nhân vật | Mô tả | Điều chưa nói được |
-|---|---|---|
-| **Mai**, 27 | Người chơi. Sinh ở Praha, tiếng Việt còn sứt mẻ, hay pha trò khi lúng túng. Phục chế sách cũ, khéo tay nên học làm đèn nhanh | Năm tám tuổi, cô từng nói với bà: *"Mum says the door is shut."* Giờ cô mới hiểu câu đó đã làm gì |
-| **Bà Lành**, 1946–2026 | Bà ngoại, thợ làm đèn. Chỉ hiện diện qua sổ đặt hàng, bóng trên giấy dó và ký ức. Hóm hỉnh, kiệm lời, bướng | Phần còn lại của câu nói năm 1988 |
-| **Ông Tư**, 76 | Lái đò trên sông Hoài. Nói nhiều để khỏi phải nói điều chính | Vợ ông, bà Nhàn, không còn nhận ra ông |
-| **Vy**, 18 | Con gái chủ quán cao lầu. Nhanh miệng, nói dối rất dở | 5 giờ 40 sáng mai cô đi Sài Gòn học mà chưa dám nói với cha |
-| **Věra**, 66 | Người Séc, từng gác cổng ký túc xá nhà máy dệt ở Bắc Bohemia. Khô khan, chỉn chu, lần đầu đến châu Á | Giữ một lá thư không phải của mình suốt 36 năm |
-| **Hạnh**, 58 | Mẹ của Mai, thợ may ở Praha. Có mặt qua điện thoại, xuất hiện trong kết 2 và kết 3 | *"I have no right to walk through that door."* |
-
-Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha của Vy).
-
-### Dòng thời gian gia đình
+## 2. Sự thật phía sau
 
 | Năm | Sự kiện |
 |---|---|
-| 1946 | Bà Lành sinh |
-| 1968 | Hạnh sinh |
-| 1988 | Hạnh, 20 tuổi, đi lao động ở Tiệp Khắc theo hợp đồng 4 năm. Hai mẹ con cãi nhau. Trung Thu 25/9, bà làm chiếc đèn đầu tiên cho H., bằng giấy dó, không gấp được |
-| 1990 | Trung Thu 3/10, bà viết thư. Nhà máy đã cho lao động nước ngoài nghỉ sớm, Hạnh đã lên Praha. Věra hứa chuyển thư nhưng đang giận vì Hạnh đi không từ biệt, nên cất vào ngăn kéo. Càng để lâu càng khó đưa |
-| 1991 | Bà học làm khung gấp mới có ở Hội An, *"so it will fit in a suitcase"* |
-| 1999 | Mai sinh ở Praha |
-| 2007 | Mai tám tuổi về Hội An 11 ngày cùng cha, được cầm chiếc đèn của năm đó |
-| Xuân 2026 | Věra phải dọn nhà, không còn ngăn kéo nào để giấu lá thư, nên viết cho địa chỉ người gửi. Bà Lành biết sự thật và nhận đơn đặt đèn của Věra |
-| 8/8/2026 | Bà mất. Bà định mời Hạnh về đúng Trung Thu để nói tận mặt |
+| 1988 | Sáng Trung Thu, nước ngập đường. Hạnh, 20 tuổi, đi lao động ở Tiệp Khắc. Cô từng xin một chiếc đèn hồng. Ở cửa, bà nói *"stay gone"*. Bà để chiếc áo khoác cạnh cầu thang nhưng không nói, và Hạnh không thấy. Ông Tư chèo đò chở cô ra xe, cô ngồi quay lưng nhìn lại cửa tiệm suốt quãng đường. Tối đó bà hỏi: "Nó có ngoái lại không?" Ông nói không để ý. **Im lặng thứ nhất** |
+| 1990 | Bà viết thư trên nửa dưới của chính trang sổ 1988, cắt bằng thước để gửi đi. Đường cắt chia đôi câu đầu tiên. Thư tới sau khi Hạnh đã rời ký túc xá. Věra cất vào ngăn kéo. **Im lặng thứ hai** |
+| Các năm sau | Věra tìm ra tiệm may của Hạnh, viết địa chỉ mới lên phong bì, dán thêm tem mỗi lần giá cước tăng. Thứ Năm đầu tháng bà ngồi ở bến tàu điện đối diện và không bước qua đường |
+| 2007 | Mai tám tuổi về Hội An 11 ngày. Bà hỏi mẹ có hay nhắc tới đây không, cô đáp *"Mum says the door's shut."* Ngày cuối, bà gói chiếc đèn 2007 đưa cho cô. Trên máy bay cô ngủ quên, đè gãy một nan. Ở cửa sân bay, Hạnh hỏi bà có gửi gì không. Cô nói không. **Im lặng thứ ba** |
+| 2008 | Bà viết trên thẻ: *"She'll have the other one by now."* Bà tin con đã nhận đèn mà vẫn không gọi. Hạnh tin mẹ không gửi gì, dù chỉ một mẩu giấy kẹo |
+| Sau đó | Mai học phục chế để vá chiếc đèn ấy. Năm nào cô cũng vá lại, và chưa lần nào đưa |
+| Xuân 2026 | Věra viết cho bà. Bà hiểu ra: một món đã thất lạc thì món kia cũng có thể. Bà mở lại trang 2007, viết thêm bằng mực mới: *"Too big for a child's bag. Should have measured."* |
+| Hè 2026 | Bà mời ba người đến đúng Trung Thu, gộp vào một đơn đề tên H. Tra dầu ổ khóa, cưa thấp bậc thang mà Hạnh hay vấp, mua hai cái tô, nhờ Vy viết mã vùng 00 420 lên tường. Tối 25/9 bà định ra sân bay đón con nên hẹn giờ cho ngọn đèn trước cửa. *"Ring H."* thì bà dời hết ngày này sang ngày khác. **Im lặng thứ tư.** 8/8 bà mất |
+| Thứ Ba 22/9 | Hạnh tới Hội An, không báo cho Mai. Tối nào cũng đứng lên xô, đặt một cây nến vào ngọn đèn trước cửa |
+| Thứ Tư 23/9 | Ở Praha, Mai dọn ngăn kéo ở chỗ làm, bỏ chiếc đèn 2007 vào vali, định lén treo trả. Cô ghé chào mẹ thì tiệm đóng: *Back soon* |
+| Thứ Sáu 25/9 | Đêm nay. Hai mẹ con cùng về một chỗ, cùng giấu nhau |
 
-## 4. Dàn ý
+**Ai thắp ngọn đèn trước cửa?** Hai người, và cả hai đều có bằng chứng. Ba tối trước là Hạnh: trong lồng đèn còn ba mẩu nến. Tối nay là bà Lành: phía trên ba mẩu nến có một bóng đèn còn ấm, dây chạy tới chiếc hộp trắng cạnh điện thoại, trên dán chữ của bà: *"25 Sept. 5.30 to midnight. In case the plane's late."* Người đã mất bảy tuần vẫn thắp được đèn đón con, đúng tối bà hẹn, không cần phép màu nào.
 
-Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn. Một lượt chơi hiện dài 5.300–6.000 từ tùy nhánh.
+## 3. Nhân vật
 
-### Mở đầu: "Closing Time" (17:45, khoảng 600 từ)
+| Nhân vật | Mô tả | Món chưa giao |
+|---|---|---|
+| **Mai**, 27 | Người chơi. Sinh ở Praha, tiếng Việt còn sứt mẻ, hay pha trò khi lúng túng. Phục chế sách cũ, và nghề đó bắt đầu từ một chiếc đèn gãy | Chiếc đèn 2007 |
+| **Bà Lành**, 1946–2026 | Bà ngoại, thợ làm đèn. Chỉ hiện diện qua sổ, đôi tay trong tranh, và việc nhà. Không giãi bày ở đâu cả: tình thương nằm trong ổ khóa, bậc thang, chiếc áo, hai cái tô, ngọn đèn hẹn giờ | *"Ring H."* |
+| **Ông Tư**, 76 | Lái đò trên sông Hoài. Vợ ông, bà Nhàn, không còn nhận ra ông. Ông nhận ra Hạnh từ tối thứ Ba nhưng không gọi tên, vì bà Nhàn đã dạy ông: đừng bắt ai phải nhận ra mình | Câu "nó ngoái lại suốt đường" |
+| **Vy**, 18 | Con gái chủ quán cao lầu. Sắp đi Sài Gòn học mà chưa dám nói với cha. Chính là Hạnh của năm 1988, nói dối với đúng cái cằm ấy, chỉ khác là cô kịp nói | *"The bus is at five-forty."* |
+| **Věra**, 66 | Người Séc, từng gác cổng ký túc xá nhà máy dệt. Khô khan, chỉn chu. Không xin tha thứ, chỉ kể giá tem | Lá thư 1990 |
+| **Hạnh**, 58 | Mẹ của Mai, thợ may ở Praha. Có mặt suốt đêm. Không về vì đã chờ một dấu hiệu, và dấu hiệu đó bị chính con gái mình giấu đi | Chiếc chìa khóa 1988 |
 
-- Phố đèn lồng lúc chạng vạng. Đèn trước cửa tiệm đã sáng sẵn. Mai nghĩ là hàng xóm thắp giúp.
-- Trong tiệm: mùi tre luộc và keo, vạch nước lụt sơn trên tường, tờ lịch dừng ở tháng Tám.
-- Điện thoại của mẹ: *"Close it. Give them the key. Don't bring anything back."*
-- Mai mở sổ, thấy ba đơn hẹn đêm nay, đều ghi "đã trả" mà không ghi số tiền. Phần khung, lụa, lời ước để trống.
-- Người chơi học thao tác làm đèn trên một chiếc đèn cũ cần vá.
+Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha của Vy).
 
-> **MAI:** Three orders. One night. No instructions.
-> **MAI:** Thanks, Bà. Very you.
+## 4. Cách kể: cho thấy, không giảng
 
-*Văn hóa: Tết Trung Thu, cách gọi "bà", 49 ngày, nghề làm đèn.*
+Mai là thợ phục chế sách. Nghề của cô là đọc vết cắt, vết gấp, màu mực, mũi khâu, nên cô đọc đồ vật thay cho lời giải thích.
 
-### Chương 1: "Pleased to Meet You" (18:40, ông Tư, khoảng 1.300 từ)
+1. Sổ đặt hàng chỉ ghi món hàng, số đo, việc cần làm. Không ghi tâm sự.
+2. Mỗi sự thật phải hiện ra bằng một đồ vật trước khi có ai nói tới.
+3. Không nhân vật nào gọi tên cảm xúc hay bài học của mình.
+4. Khi sự thật lộ ra, không ai giảng lại. Hạnh chỉ nói thêm một chữ: *"Tuesday."*
 
-Ông Tư đòi một chiếc đèn vàng thật to cho khách du lịch chụp ảnh. Càng nói, ông càng nhắc đến vợ. Hơn năm mươi năm trước, đèn của cô gái ấy rơi xuống sông, ông lặn xuống vớt rồi mang bộ khung ướt đến nhờ bà Lành bồi lại. Giờ bà Nhàn không nhớ ông là ai. Mỗi lần ông nói "tôi là chồng bà", bà khóc như vừa mất thứ gì. Tuần trước ông chỉ nói tên mình, và bà cười.
+Hai luật để người chơi thấy mình được chơi đẹp. **Sửa lời thoại sau này cũng phải giữ:**
 
-> **ÔNG TƯ:** She asked if I had a boat.
-> **ÔNG TƯ:** Two years I've been answering the wrong question.
+- **Hạnh không nói dối câu nào qua điện thoại.** *"I'm at the shop."* Mai hiểu là tiệm may.
+- **Mai không nói dối người chơi.** Cô chỉ lảng đi. *"It clicks. Wheels do that."* *"That's all I've got of hers, really. Eleven days and a lantern."* là sự thật theo nghĩa đen.
 
-| | Đáp án | Manh mối trong lời kể | Bẫy |
+### Thang manh mối
+
+| Lúc | Manh mối | Nghe lần đầu | Chơi lại |
 |---|---|---|---|
-| Khung | **Củ tỏi** (garlic) | Hai bàn tay ông vẽ trong không khí: vai rộng, chân thon, "như thứ treo trong bếp" | Tròn: "to như mặt trăng" |
-| Lụa | **Xanh nước sông** (river teal) | Bà Nhàn từng xin màu "sông trước lúc mặt trời lên, khi chưa phân được đâu là nước đâu là trời" | Vàng: "khách thích vàng" |
-| Lời ước | ***"Pleased to meet you."*** | Lần bà cười là lần ông chỉ giới thiệu tên | *"Remember me."* |
+| Mở đầu | Đèn trước cửa đã sáng lúc 17:45 | Hàng xóm, rồi hồn bà | Bà Lành hẹn giờ từ tháng Tám |
+| | Hộp trắng nhấp nháy đèn xanh cạnh điện thoại | Thiết bị gì đó | Hộp hẹn giờ |
+| | Vali kêu lách cách. *"Wheels do that."* | Bánh xe hỏng | Nan đèn gãy. Mai biết, và lảng đi |
+| | *"I've only ever worked on one lantern."* | Khiêm tốn | Chiếc đèn 2007 |
+| | Chìa khóa dưới chậu hoa sứt miệng, mẹ dặn thế | Mẹ nhớ dai | Mẹ vừa đặt nó ở đó |
+| | Tiệm may đóng cửa hôm thứ Tư, *Back soon* | Mẹ bận | Mẹ đã đi từ trước |
+| | Mẹ không ra sân bay, "vì mấy cánh cửa" | Tật của mẹ | Ở cửa sân bay năm 2007, mẹ đã chờ một thứ không đến |
+| | Tiếng trống lân nghe trong điện thoại **trước**, ngoài phố **sau** | Đường truyền kém | Mẹ đứng gần đám lân hơn Mai |
+| | Hai cái đinh cạnh cửa, một chìa | Chi tiết trang trí | Chìa kia trong tay Hạnh |
+| | "H." ở đầu trang ba đơn hàng. Mai không nhắc tới | Không ai để ý | Tên khách hàng |
+| Chương 1 | Đèn sáng lại từ thứ Ba, Mai thì vừa đến chiều nay | Hàng xóm | Hạnh |
+| | Vị khách đi đò ba tối liền, ngồi quay lưng. *"I've only seen that twice."* | Khách du lịch buồn | Cùng một người, cách nhau 38 năm |
+| | Bà Nhàn: *"Lành's girl went by just now."* | Người lẫn nhớ chuyện cũ | Người duy nhất nói thẳng sự thật |
+| | Ngăn kéo ở chỗ làm nhiều năm không đóng được, thứ Tư vừa rồi cô dọn. *"It shuts now."* | Tả tâm trạng ông Tư | Chiếc đèn từng nằm ở đó |
+| | Trang sổ 1988 bị cắt bằng thước, câu cuối dang dở | Còn một nửa ở đâu đó | Chính là lá thư |
+| | Mai mở danh bạ, dừng ở chữ *Mum*, rồi để màn hình tắt | Mai đoán ra H. là ai | Và biết vì sao mình không dám gọi |
+| Chương 2 | *"Clothes." "Clothes don't click."* | Pha trò | Vy đã đoán gần đúng |
+| | Bàn số bốn: hai tô, một tô úp đĩa, từ thứ Ba | Đang chờ ai | Tô cúng mẹ |
+| | Đồng 20 crown dưới đáy tô | Của Věra | Věra: *"I have eaten nothing in this country but a pineapple."* |
+| | Sổ ghi 2007 là *"Collected, by the girl."* Mai gập sổ | Mai xúc động | Mai có tội |
+| | Mẹ bảo ra xem trăng có quầng. Mai ra xem, có thật | Mẹ quan tâm | Lúc đó trăng ở Praha chưa mọc |
+| Chương 3 | Có người phụ nữ bên kia đường nhìn áo Věra mãi | Áo len giữa trời 28 độ | Hạnh nhận ra chiếc áo |
+| | Věra biết tiệm may "ở góc phố" trước khi Mai kể | Věra từng đến | Tập cho người chơi nhận ra kiểu lộ chuyện của *"Pink."* |
+| | Mẹ gọi: *"What's she wearing?"* Mai chưa hề nói khách là nữ | Câu hỏi lạ | Mẹ đang nhìn |
+| | Tiếng chổi quét ở cả hai đầu dây | Trùng hợp | Cùng một cái chổi |
+| | Mai nói nốt hộ Věra: *"And then it was a year."* | Đồng cảm | Kinh nghiệm |
+| | Danh sách việc nhà: hẹn giờ cho đèn cửa ngày 25, nhờ người chở ra sân bay | Việc lặt vặt | Lời giải cho ngọn đèn đêm nay |
 
-- **Đèn thật lòng:** từ cửa tiệm, Mai thấy bà Nhàn với tay về phía chiếc đèn. *"Whose is this?" "Yours. It fell in the water." "And who are you?" "Tư. I have a boat."*
-- **Đèn đẹp:** bà Nhàn khen đèn đẹp rồi nhìn đi chỗ khác. Ông Tư nói mai ông sẽ tự giới thiệu lại, giọng nhẹ hẳn.
-- **"Đã trả" nghĩa là gì:** trận lụt năm 1999, ông chèo thuyền vào tận trong tiệm cứu bà Lành. Bà đứng trên cầu thang, nước ngang lưng, giơ một tá đèn cũ lên khỏi đầu và không chịu bỏ: *"Those are ordered."* Đó chính là những chiếc đèn của H.
-- **Trang sổ:** *"25 September 1988. H. One lantern. Dumpling frame. Paper. Pink, if I can get it. Paid. Not collected."* Khung bánh ú trên bàn vẫn còn tươi tre: có người mới làm hè này.
+**Hai hướng đánh lạc.** Đêm thứ 49 dẫn người chơi nghĩ tới hồn bà Lành. Đồng crown dẫn tới Věra. Hướng thứ nhất hóa ra đúng một nửa: linh hồn không vào được nhà là một người đang sống, còn người thắp đèn đêm nay đúng là bà, bằng một chiếc hộp hẹn giờ.
 
-*Văn hóa: hoa đăng trên sông Hoài, "lá lành đùm lá rách", vạch nước lụt.*
+**Hạnh có mặt trong hình trước khi có mặt trong lời.** Từ lúc Mai mang đèn ra cho ông Tư tới hết chương 2, bà đứng yên trong cảnh phố, ở bờ sông bên kia, và ngồi ở bàn số bốn: áo tím mận, khăn hồng, tóc búi. Lời kể không nhắc tới lần nào. Cảnh đầu tiên lúc 17:45 thì không có bà, vì lúc đó bà chưa tới. Bấm H hoặc chuột phải để ẩn khung thoại mà nhìn.
 
-### Chương 2: "Save Me a Bowl" (20:30, Vy, khoảng 1.300 từ)
+## 5. Dàn ý
 
-Phố cổ đã tắt điện từ bảy giờ, chỉ còn đèn lồng. Vy ghé lấy một chiếc đèn đỏ "để cầu may thi cử". Kỳ thi đã xong từ lâu. Cô có học bổng ở Sài Gòn, vé xe 5 giờ 40, và một người cha đang trụng mì cách đây ba căn nhà vẫn tưởng tháng sau cô sẽ đứng bếp cùng ông.
+| Giờ | Phần | Diễn biến |
+|---|---|---|
+| 17:45 | **Closing Time** | Mai vào tiệm. Cuộc gọi 1: *"I'm at the shop."* Ba đơn hàng. Học làm đèn trên một chiếc đèn rách |
+| 18:40 | **1. Pleased to Meet You** (ông Tư) | Ông đòi đèn vàng thật to, nhưng hai bàn tay vẽ chiếc đèn củ tỏi của bà Nhàn. Lần bà cười là lần ông chỉ giới thiệu tên mình. Khách ngồi quay lưng. Trang sổ bị cắt |
+| 20:30 | **2. Save Me a Bowl** (Vy) | Vy đòi đèn đỏ "cầu may thi cử". Thật ra 5 giờ 40 sáng mai cô đi. Hai món hành lý. Bàn số bốn. Khi Vy nói với cha, phía sau có tiếng ghế đổ. Đồng crown. Mai gập sổ. Cuộc gọi 2 |
+| 22:40 | **3. Late Is a Kind of Arriving** (Věra) | Věra xin đèn trắng vì trắng là lịch sự. Cô thợ dệt được đặt tên Hana chính là Hạnh. Cuộc gọi 3: ba người phụ nữ đều biết ai đang ở đó, và không ai nói. Sáu con tem. Danh sách việc nhà |
+| 23:30 | **The Last Lantern** | Bậc thang bị cưa thấp. Móc trống 2007. Đọc thư, và Hạnh trả lời: *"Yes, Mẹ. I've eaten."* Ghép trang. Mai thú nhận. *"What colour was it?"* Công tắc. *"Pink."* Cửa gác mở ra phố |
+| 23:46 | **Đơn hàng thật** | Chữ "H." Dòng mực mới của bà. Chiếc đèn thứ 39 khâu từ ba mảnh lụa người chơi đã chọn |
+| 00:00 | **Nửa đêm** | Đèn tắt. Ba mẩu nến, một bóng đèn, hộp hẹn giờ. Mai băng qua đường, giao chiếc đèn 2007 bằng hai tay. *"When?" "Most years." "I can't find the join."* |
+| 05:40 | **Chuyến xe của Vy** | Vy quỳ trên ghế sau, nhìn lại. Cha cô không dám ngẩng lên: *"Did she look back?"* Ông Tư, lần này: *"The whole way."* |
 
-> **VY:** I'm going to tell him. After the lunch rush. After dinner. After the festival.
-> **VY:** I'm running out of afters.
+**Lá thư và trang sổ.** Trang 1988 dừng ở *"What I should have said at the door was, if you go,"*. Lá thư mở đầu giữa chừng, bằng chữ thường. Người chơi kéo hai mép giấy cho khít:
 
-| | Đáp án | Manh mối | Bẫy |
-|---|---|---|---|
-| Khung | **Ông sao** (star) | Năm nào cha cũng tự làm cho cô một chiếc đèn méo bằng que tre và giấy bóng kính, "năm cánh dài năm kiểu" | Kim cương: "cái nào trông người lớn ấy" |
-| Lụa | **Vàng sợi mì** (noodle gold) | "Cả tuổi thơ của em màu đó", nói xong thì nghẹn | Đỏ: "cho may" |
-| Lời ước | ***"Save me a bowl."*** | Mỗi lần cô về muộn, cha để phần một tô, úp đĩa lên, không nói gì | *"Wish me luck."* |
-
-- **"Đã trả" nghĩa là gì:** mùa hè bà ốm, tối nào Vy cũng mang sang một tô và bảo là "dư ra". Cô cũng kể bà cứ leo lên gác làm nốt thứ gì đó, không cho ai cầm đèn theo.
-- **Đèn thật lòng:** Vy nói với cha ngay tối đó. Ông im một lúc rồi hỏi: *"What time is the bus?"* và đi gói mì.
-- **Đèn đẹp:** Vy treo đèn ở quán, kẹp tờ vé bên dưới. Cha cô thấy và gọi. Mai nghe tiếng dép ông chạy qua cửa tiệm. Lúc quay lại, ông đeo chiếc ba lô của con và hỏi con ăn gì chưa.
-- **Trang sổ (30/7):** *"The noodle girl says she failed her exams. She has H.'s jaw when she lies. I told H., if you go, then stay gone. I have had thirty-eight years to find the rest of that sentence."* Vy đã nói dối cả nhà là thi trượt.
-- Mai nhớ lại năm 2007: bà hỏi *"Does your mother ever speak of here?"*, và cô đã trả lời *"She says the door is shut."* Mai nhìn ra: cửa tiệm vẫn mở từ lúc ông Tư đến, cô chưa từng nghĩ tới việc đóng nó.
-
-*Văn hóa: cao lầu, sợi mì ngâm nước tro, đèn ông sao, múa lân.*
-
-### Chương 3: "Late Is a Kind of Arriving" (22:40, Věra, khoảng 1.500 từ)
-
-Phố vắng dần. Một phụ nữ châu Âu đứng rất lâu dưới chiếc đèn trước cửa. Mai nghe giọng và trả lời bằng tiếng Séc. Věra xin một chiếc đèn trắng vì trắng là màu lịch sự. Mai phải giải thích rằng ở đây trắng là màu tang.
-
-Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòng tròn lên cửa kính bếp đầy hơi nước và nói ở nhà ai cũng đang nhìn cùng một thứ. Cô gái ấy từng may lớp lót đỏ vào chiếc áo khoác xám của Věra: *"So something is warm where the supervisor can't see."* Ở ký túc xá cô gái được đặt tên Séc là Hana. Věra tập nói tên thật của cô, *Hạnh*, và Mai nhận ra người đang được kể là mẹ mình.
-
-| | Đáp án | Manh mối | Bẫy |
-|---|---|---|---|
-| Khung | **Tròn** (round) | Vòng tròn trên cửa kính đầy hơi nước | Ông sao: "như trên cây thông Noel" |
-| Lụa | **Đỏ son** (vermilion) | Lớp lót đỏ bên trong áo khoác | Trắng: màu tang |
-| Lời ước | ***"It came late. It came."*** | Věra từng mang bánh sinh nhật muộn hai tuần, Hạnh cười: "Muộn cũng là một cách đến" | *"Forgive me."* |
-
-- **Bà Lành đã biết:** mùa xuân Věra viết cho địa chỉ người gửi, chín ngày sau có trả lời: *"Bring it when the moon is full. And order something."*
-- **Đèn thật lòng:** Věra tự lấy lá thư ra, tự kể, và ở lại phụ Mai.
-- **Đèn đẹp:** Věra chỉ hỏi *"Is she warm enough?"* rồi về trước. Trên ghế còn lá thư và mẩu giấy: *"I was a coward for thirty-six years. Please be quicker."*
-- **Trang sổ cuối:** *"The letter never reached her. Two stubborn women, each waiting for the other to speak. I could telephone. But I said it to her face, so I will unsay it to her face. When the moon is full, I will ask her to come."*
-
-*Văn hóa: màu trắng trong tang lễ, lao động Việt ở Tiệp Khắc, chu kỳ 19 năm của trăng.*
-
-### Cao trào: "The Last Lantern" (23:30, khoảng 850 từ)
-
-1. Trên gác: 38 chiếc đèn hồng, mỗi năm một chiếc. Mai đọc thẻ năm ngược về trước. Chiếc 2007 còn dấu tay lấm bùn của cô. Ba chiếc trong cùng bằng giấy dó, cứng và méo. Trên thẻ 1991 có dòng: *"Learned to make them fold, so it will fit in a suitcase."*
-2. Mai không mở thư, vì thư đề tên mẹ. Cô gọi về Praha, và mẹ bảo cô mở ra đọc.
-3. Mai thú nhận câu nói năm tám tuổi. Mẹ đáp: *"You told her the truth. That's more than either of us ever managed."*
-4. Mai bung hết các đèn rồi bật công tắc. Đèn sáng dần từ năm 1988 ra phía cửa gác.
-5. Chiếc thứ 39 mới có khung. Mai căng lên đó ba mảnh lụa thừa của đêm nay, **đúng ba màu người chơi đã chọn**. Nếu Věra ở lại thì bà là người khâu.
-6. Nửa đêm. Đèn trước cửa tắt, sờ vào thấy lạnh. Mai treo chiếc đèn vá lên đúng cái móc đó.
-
-**Lá thư:**
-
-> Hạnh,
+> *What I should have said at the door was, if you go,*
+> *go warm.* I put the coat by the stairs. You didn't see it, and I didn't say.
 >
-> I am better with bamboo than with words, so this will be short.
+> The river came in this year. We lost the paste but not the paper.
 >
-> The day you left I said, if you go, then stay gone. I was angry, and I stopped too early. There was more to the sentence. I have been carrying the rest of it for two years.
+> People tell me to change the lock. I haven't.
 >
-> The rest is: and when you are tired of being gone, the light is on.
+> You could never find the keyhole in the dark, so there's a lantern by the door now. I light it at half past five.
 >
-> I made you a lantern last year, and the year before. They are ugly. This year's is less ugly. You do not have to come for them. I only want you to know that there is an order here in your name, and it is paid.
+> I made the one you asked for. I've made it three times now. They don't fold, so I can't post them. I'm working on that.
 >
-> Mother
+> Have you eaten?
+>
+> Mẹ
 
-## 5. Ba kết thúc
+### Đáp án ba chiếc đèn
 
-Hai yếu tố quyết định: số **đèn thật lòng** (0–3) và lựa chọn cuối ở cửa tiệm. Kết nào cũng có đủ lá thư, lời hòa giải và số phận của tiệm. Không có kết "thua".
+| Khách | Khung | Lụa | Lời ước | Trong đời Hạnh |
+|---|---|---|---|---|
+| Ông Tư | Củ tỏi | Xanh nước sông | *Pleased to meet you.* | Con sông ngày bà đi |
+| Vy | Ông sao | Vàng sợi mì | *Save me a bowl.* | Căn bếp bà bỏ lại |
+| Věra | Tròn | Đỏ son | *It came late. It came.* | Lớp lót bà tự khâu cho ấm |
+
+Nếu người chơi nghe đúng cả ba, chiếc đèn thứ 39 chính là đời của Hạnh, khâu từ lời kể của ba người chứng kiến. Manh mối và bẫy của từng phần nằm trong `gameplay.md`.
+
+**Đèn thật lòng và đèn đẹp.** Đèn thật lòng: bà Nhàn hỏi *"And who are you?"* và nhận đèn; Vy nói với cha ngay tối đó; Věra tự trao thư và ở lại. Đèn đẹp: bà Nhàn khen rồi nhìn đi chỗ khác; cha Vy tự tìm thấy tấm vé và chạy theo; Věra để thư lại rồi về.
+
+## 6. Ba kết thúc
+
+Hai yếu tố quyết định: số đèn thật lòng (0–3) và lựa chọn cuối. Kết nào cũng có cú lật, có giao chiếc đèn 2007, và Mai gặp mẹ. Khác nhau ở chỗ Hạnh đi được bao xa. Không có kết "thua".
+
+**Vì sao đèn thật lòng quan trọng:** mỗi vị khách được lắng nghe sẽ thu hẹp con đường giúp Hạnh. Cha Vy khiêng bàn số bốn ra giữa đường. Ông Tư ngồi xuống, tự giới thiệu, và lần này có người đáp: *"I know who you are, chú Tư."* Věra ra đứng ở bậc cửa, cởi hết cúc áo. Nghe chưa đủ thì con đường quá rộng.
+
+**Lựa chọn cuối là một vật.** Hạnh xòe tay, trong đó là chiếc chìa khóa 1988. *"It won't fit any more."*
 
 | | 1. Downstream | 2. Carried | 3. The Door Stays Open |
 |---|---|---|---|
-| Điều kiện | 0–1 đèn thật lòng | Từ 2 đèn, chọn *"Lock the door."* | Từ 2 đèn, chọn *"Leave it open."* |
-| Tiệm | Đóng cửa, giao chìa khóa | Đóng cửa, tấm biển "Lành" theo Mai về Praha | Mai gọi cho người mua, từ chối bán |
-| 38 chiếc đèn | Mai treo dọc phố, hàng xóm và trẻ con mỗi người nhận một chiếc | 35 chiếc gấp nằm gọn trong vali, ba chiếc giấy ôm trên tay | Chờ đúng người đến lấy |
-| Hạnh | Xem cả con phố sáng đèn qua điện thoại, nhờ Mai đọc lại câu cuối của thư, và lần đầu tiên hứa ra sân bay đón con | Mở cửa tiệm may, thấy cửa sổ đầy đèn trong tuyết tháng Mười Hai | Ba đêm sau đứng trước cửa, chưa dám bước vào |
-| Câu chốt trong sổ | *"H. Thirty-eight lanterns. Given."* | *"H. Collected, by hand."* | *"H. Collected."*, do chính Hạnh ký |
-| Cảm xúc | Buông nhẹ | Ấm, đoàn tụ | Trở về |
+| Điều kiện | 0–1 đèn thật lòng | Từ 2 đèn, *"Try it."* | Từ 2 đèn, *"There's a nail for it."* |
+| Vì sao thành ra thế | Bên kia đường trống không, trong điện thoại có tiếng nước | Muốn thử chìa thì phải khép cửa. Chìa vẫn vừa | Muốn treo chìa thì phải bước vào nhà |
+| Hạnh | Trên đò, ngồi quay lưng, nhìn 37 chiếc đèn hồng chảy dọc phố ra sông. Mai lội xuống đưa bà chiếc cuối | Đứng ở bậc cửa đón từng chiếc đèn, không vào. Tự tay khóa cánh cửa từng đóng lại sau lưng mình | Bước qua. Mai nghe bà lên thang: một, hai, rồi rất lâu không có tiếng nào. Bà treo chiếc 2007 lên đúng móc |
+| Tiệm | Đóng cửa, giao cả hai chìa | Đóng cửa, tấm biển "Lành" theo về Praha | Ở lại. Hạnh trả gấp đôi tiền cọc |
+| Hình cuối | Hai mẹ con ngồi cạnh nhau trên máy bay, Hạnh xoay người nhìn lại cả tiếng đồng hồ | Thứ Năm đầu tháng Mười Hai ở Praha, có người đứng ở bến tàu điện không dám qua đường. Hạnh chạy ra | Hạnh mở sổ trước mặt ông Tư: *"I'm supposed to ask you." "Ask me what?" "It doesn't say."* |
+| Người viết sổ | Mai: *"Thirty-seven, given. One, by hand. Late."* | Hạnh: *"One has been mended. Can't find the join."* | Hạnh: *"Late."*, và một đơn mới để trống |
 
-Kết 3, trước cửa tiệm:
+Ở kết 2, người đứng bên kia đường là Věra nếu bà đã về trước, hoặc một cô gái xách vali nếu Věra đã ở lại.
 
-> **HẠNH:** I didn't bring anything.
-> **MAI:** You have thirty-nine lanterns on hold. There's a storage fee.
-> **HẠNH:** How much?
-> **MAI:** Stay for breakfast.
+## 7. Đoạn giới thiệu nộp bài (tiếng Anh)
 
-Kết 1 giữ lại chiếc đèn vá: Mai gấp nó vào vali mang về cho mẹ. Kết 3 khép bằng câu: *"I go to bed, and I leave the light on."*
-
-Trong mỗi kết, cả ba vị khách đều xuất hiện lại, lời kể khác nhau tùy chiếc đèn họ nhận. Věra gặp lại Hạnh trong kết 2 và 3.
-
-## 6. Đoạn giới thiệu nộp bài (tiếng Anh)
+Không nhắc tới cú lật.
 
 **Ngắn (43 từ):**
 
 > On the night of the full moon, Mai has until morning to close her late grandmother's lantern shop in Hội An. Three customers are still coming. A fourth has not collected her order in thirty-eight years. Listen closely, and finish the last lantern.
 
-**Dài (123 từ):**
+**Dài (128 từ):**
 
 > Hội An, Vietnam, the night of the Mid-Autumn Festival. Mai has flown in from Prague to close the lantern shop of the grandmother she barely knew. The keys are due at eight in the morning, but three orders are still open, and her grandmother left the details blank on purpose: "Ask them. Then listen."
 >
-> The Last Lantern is a complete visual novel of about thirty minutes. Hear out a boatman, a runaway daughter and a stranger with a Czech accent, then build each of them a lantern from what they said, and what they almost said. In the order book, a quieter story is waiting: one customer, one lantern a year, never collected.
+> The Last Lantern is a complete visual novel of about forty minutes. Hear out a boatman, a runaway daughter and a stranger with a Czech accent, then build each of them a lantern from what they said, and what they almost said. In the order book, a quieter story is waiting: one customer, one lantern a year, never collected. And somebody has already lit the light by the door.
 >
-> Three endings. No wrong ones. Playable in English and Czech.
+> Three endings. No wrong ones.
 
-## 7. Ghi chú dữ kiện
+## 8. Ghi chú dữ kiện
 
 **Đã kiểm tra**
 
 - Ngày Trung Thu 1988, 1990, 2007, 2026, 2045: tính bằng thuật toán âm lịch Việt Nam, múi giờ +7.
+- Ngày 25/9/2026 trăng ở Praha mọc khoảng 18:15, tức 23:15 giờ Việt Nam, nên manh mối quầng trăng lúc 21:58 đúng. Hội An hơn Praha 5 giờ.
+- 8/8 là ngày thứ nhất thì 25/9 là ngày thứ 49. Thứ Năm đầu tháng 12/2026 là ngày 3/12.
 - Đèn Hội An ban đầu làm bằng giấy dó, không gấp được. Kiểu gấp ra đời khoảng 1990–1991, do nghệ nhân Huỳnh Văn Ba sáng chế; mỗi đèn 12 nan dọc ([Tiền Phong](https://tienphong.vn/gap-cha-de-cua-den-long-gap-noi-pho-co-post1854743.tpo)). Năm 1990–1991 là suy ra từ bài báo, bài không ghi năm chính xác. Truyện không nhắc tên ông.
 - Tên kiểu đèn củ tỏi, bánh ú, kim cương, tròn: [Tiền Phong](https://tienphong.vn/gap-cha-de-cua-den-long-gap-noi-pho-co-post1854743.tpo), [SGGP](https://www.sggp.org.vn/hon-di-san-qua-sac-den-long-hoi-an-post885395.html).
 - Lao động Việt ở Tiệp Khắc thập niên 1980: 18–45 tuổi, hợp đồng 4 năm, ở ký túc xá ([Varianty, 2002](https://old.pf.jcu.cz/stru/katedry/pgps/ikvz/podkapitoly/b05cizinci/01/07.pdf)).
 
 **Cần người rà lại**
 
+- Nước ngập đường ở Hội An sáng 25/9/1988 là hư cấu. Màn About có ghi rõ.
+- Tục dọn thêm một tô úp đĩa cho người đã khuất ở quán ăn: hợp với tục cúng cơm, nhưng cần người Quảng Nam xác nhận.
+- Bán nhà trong bảy tuần sau khi bà mất là quá nhanh theo thủ tục thừa kế, nên hiểu là mới đặt cọc. Trả gấp đôi tiền cọc khi đổi ý: theo Điều 328 Bộ luật Dân sự 2015, viết theo trí nhớ, chưa đối chiếu văn bản.
+- Giá trên sáu con tem Tiệp Khắc và Séc là minh họa, chưa đối chiếu với giá cước thật.
 - Giờ phố cổ tắt điện đêm Trung Thu. Truyện để 19:00 theo một trang du lịch, chưa có nguồn chính thức.
 - Các năm lũ sơn trên tường tiệm: 1964, 1999, 2009, 2013, 2017, 2020. Mực nước cao thấp là minh họa.
 - Tuyến xe Hội An đi Sài Gòn lúc 5:40 là chi tiết hư cấu.
 - Tục đặt tên Séc cho lao động Việt Nam, và việc nhà máy báo nghỉ trước hai tuần.
-- Nhà máy dệt để không tên, chỉ nói "northern Bohemia". Nhờ người Séc xem giọng của Věra và việc lao động nước ngoài bị cho nghỉ sớm khoảng năm 1990.
+- Nhà máy dệt để không tên, chỉ nói "northern Bohemia" trong màn About. Nhờ người Séc xem giọng của Věra.

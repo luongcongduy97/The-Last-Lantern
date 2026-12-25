@@ -4,13 +4,13 @@
 
 ## 1. Ý tưởng chính: một câu nhạc chưa hết
 
-Cả game xoay quanh một câu nói bị bỏ dở, nên nhạc cũng vậy. Chủ đề **"Lành"** luôn dừng trước nốt cuối. Nốt đó chỉ vang lên một lần, khi Mai đọc đến phần còn lại của câu nói trong lá thư.
+Cả game xoay quanh một câu nói bị bỏ dở, nên nhạc cũng vậy. Chủ đề **"Lành"** luôn dừng trước nốt cuối. Nốt đó chỉ vang lên một lần, khi hai mép giấy khít nhau và câu nói bị cắt đôi thành trọn vẹn.
 
 Thang ngũ cung Rê (D F G A C), nhịp 4/4, 66 BPM:
 
 ```
 | D4  F4  G4  A4 | C5  A4  G4  -  | F4  G4  A4  G4 | F4  -  (D4) - |
-                                                          ^ để trống cho tới lá thư
+                                                          ^ để trống cho tới lúc ghép trang
 ```
 
 ## 2. Nhạc cụ
@@ -37,7 +37,7 @@ Thang ngũ cung Rê (D F G A C), nhịp 4/4, 66 BPM:
 | Chương 3 | *Red Lining* | 56 | Piano nỉ, đàn bầu vào sau | Lạnh rồi ấm |
 | Làm đèn | *Bamboo and Silk* | 66 | Ba bè mở dần theo khung, lụa, lời ước | Tập trung, dễ chịu |
 | Đọc sổ | *Not Collected* | 50 | Đàn bầu độc tấu | Riêng tư |
-| Lá thư | *The Rest of the Sentence* | 54 | Bắt đầu gần như im lặng, **nốt D4 cuối vang lên** | Khép lại |
+| Lá thư, ghép trang | *The Rest of the Sentence* | 54 | Bắt đầu gần như im lặng; **nốt D4 cuối vang lên khi hai mép giấy khít nhau**, rồi im hẳn tới lúc bật đèn | Khép lại |
 | Kết 1 | *Downstream* | 62 | Đàn tranh, sáo, tiếng phố | Buông |
 | Kết 2 | *Carried* | 62 | Piano nỉ và đàn tranh cùng chơi "Lành" | Hai nơi thành một |
 | Kết 3 | *The Door Stays Open* | 72 | Đủ bè | Trở về |
@@ -76,8 +76,13 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 | Đèn trước cửa tắt | Tắt mọi tiếng nền trong 1,5 giây |
 | Chú Thành tắt bếp, chạy theo Vy | Bếp ga tắt; dép nhựa đập trên đá, nhỏ dần |
 | Cuối chương 3 | Ván gác xép kêu |
-| Gọi về Praha | Chuông chờ; máy may chậm dần rồi dừng |
-| 38 chiếc đèn sáng | Công tắc, rồi 38 nốt đàn tranh đi lên theo từng năm |
+| Gọi cho mẹ | Chuông chờ. Không có tiếng máy may, và đó là một manh mối |
+| Dãy đèn trên gác sáng | Công tắc, rồi mỗi năm một nốt đàn tranh đi lên từ 1988. **Đến 2007 là một nhịp lặng** |
+| Chiếc 2007 về móc (kết 3) | Đúng nốt đã thiếu |
+| Vali | Tiếng nan gãy lách cách: mở đầu, chương 2, và khi Mai thấy móc trống |
+| Trống lân ở cuộc gọi 1 | Nghe qua điện thoại trước (lọc hẹp, cao), ngoài phố sau 0,6 giây (trầm, xa) |
+| Chổi quét | Nghe hai lần, lệch nhau 0,17 giây: một ở đầu dây bên kia, một ngoài phố |
+| Ghế ở bàn số bốn đổ | Nhựa va đá, nảy nhỏ dần |
 | Praha | Chuông tàu điện |
 | Lưu xong | Con dấu đóng xuống giấy |
 
