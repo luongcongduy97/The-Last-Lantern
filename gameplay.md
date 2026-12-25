@@ -83,6 +83,8 @@ Tên lụa trong game là tên trung tính (*Teal*, *Marigold*) chứ không ph�
 
 **Ghép trang giấy:** ở cao trào, người chơi kéo lá thư lên cho mép trên khít với mép dưới của trang sổ 1988. Khi khít, câu bị cắt đôi thành trọn vẹn và nốt nhạc còn thiếu của cả game vang lên.
 
+**Chạm vào cảnh:** rê chuột qua đèn, rèm lụa thì chúng đu theo; bấm gần chiếc đèn hay mặt sông thì đèn lắc, nước gợn. Chỉ để vui mắt, không ảnh hưởng tới truyện và cú bấm vẫn đọc tiếp như thường.
+
 **Không bắt buộc khéo tay:** thao tác kéo và giữ đều thay được bằng một cú bấm hoặc phím Enter.
 
 ### Đáp án
@@ -167,8 +169,8 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 
 - Tốc độ chữ, tốc độ tự chạy, cỡ chữ (3 mức).
 - Âm lượng nhạc, hiệu ứng, tiếng nền.
-- Chất lượng hình: Thấp, Vừa, Cao (tự chọn theo máy ở lần đầu).
-- Giảm chuyển động: tắt lắc đèn và chuyển cảnh trượt, mặc định theo cài đặt của Windows.
+- Chất lượng hình: Thấp, Vừa, Cao (tự chọn theo máy ở lần đầu; đã chọn tay thì game không tự đổi nữa). Từng mức có gì: xem mục 2 của `graphic.md`.
+- Giảm chuyển động: tắt gió, đèn lắc, hạt bay, chuyển động của chân dung và giao diện, mặc định theo cài đặt của Windows.
 - Màu lụa luôn kèm tên và họa tiết riêng, người mù màu vẫn chơi được.
 
 ## 9. Menu và màn About
@@ -205,5 +207,10 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Chơi trọn 5 lượt bằng mỗi thứ tiếng, tới cả ba kết. Không câu nào rơi về tiếng Anh, không lỗi console.
 - Đổi ngôn ngữ khi đang đọc, đang chọn câu, ở từng trang sổ, đang đọc thư, đang ghép giấy, đang làm đèn và ở màn kết: chữ đổi ngay, tiến độ giữ nguyên.
 - Lưu bằng tiếng Anh rồi tải bằng tiếng Séc; bản lưu cũ từ trước khi có tiếng Séc vẫn tải được.
+
+**Đã chạy cho bản nâng cấp hình ảnh, trên Chromium:**
+
+- Chơi trọn bằng giao diện thật tới cả ba kết: tiếng Anh bằng chuột, tiếng Việt bằng phím, tiếng Séc trên trình duyệt không có WebGL. Không lỗi console, không có yêu cầu mạng.
+- Đổi mức hình, đổi cỡ cửa sổ, bật *Giảm chuyển động*, và làm mất WebGL của chân dung giữa chừng: game chạy tiếp bình thường.
 
 **Chưa chạy:** Edge, Firefox, máy Windows thật, và người chơi thật.
