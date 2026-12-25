@@ -4828,7 +4828,7 @@ const GFX=(()=>{
       for(let i=0;i<20;i++)K.add('grain',cyl(.016,.016,2.3,6,'#b8965a',[-3.08+rr(-.13,.1),1.2,-2.2+rr(-.12,.12)],[rr(-.05,.05),0,rr(-.07,.07)]));
       K.done();
       // vạch lụt trên tường trái, lịch, cửa sổ
-      const fl=tex(700,900,(x,w,h)=>{x.clearRect(0,0,w,h);[[1964,.13],[1999,.24],[2009,.5],[2020,.6],[2017,.68],[2013,.8]].forEach(([y,k],i)=>{const Y=k*h;x.strokeStyle=['#2b5f7a','#a3261f','#2b5f7a','#33502f','#5a3a24','#2b5f7a'][i];x.lineWidth=7;x.beginPath();x.moveTo(40,Y);for(let j=0;j<=20;j++)x.lineTo(40+j*20,Y+Math.sin(j*1.7+i)*2.4);x.stroke();x.fillStyle=x.strokeStyle;x.font=`bold 62px ${SERIF}`;x.textBaseline='middle';x.fillText(String(y),470,Y);});});
+      const fl=tex(700,900,(x,w,h)=>{x.clearRect(0,0,w,h);[[1964,.15],[2007,.3],[1999,.41],[2009,.53],[2017,.67],[1998,.81],[2025,.075]].forEach(([y,k],i)=>{const Y=k*h;x.strokeStyle=['#2b5f7a','#a3261f','#2b5f7a','#33502f','#5a3a24','#2b5f7a','#c8261c'][i];x.lineWidth=7;x.beginPath();x.moveTo(40,Y);for(let j=0;j<=20;j++)x.lineTo(40+j*20,Y+Math.sin(j*1.7+i)*2.4);x.stroke();x.fillStyle=x.strokeStyle;x.font=`bold 62px ${SERIF}`;x.textBaseline='middle';x.fillText(String(y),470,Y);});});
       const fm=panel(E,1.12,1.5,fl,[-2.24,1.62,-2.485],[0,0,0],{tr:1});s.add(fm);
       const ca=tex(400,560,(x,w,h)=>{x.fillStyle='#f3e7cf';x.fillRect(0,0,w,h);x.fillStyle='#a3261f';x.fillRect(0,0,w,92);x.fillStyle='#f7e9cc';x.textAlign='center';x.font=`bold 42px ${SERIF}`;x.fillText('THÁNG TÁM 2026',w/2,60);x.fillStyle='#a3261f';x.font=`bold 290px ${SERIF}`;x.fillText('8',w/2,370);x.fillStyle='#3a2414';x.font=`italic 46px ${SERIF}`;x.fillText('Thứ Bảy',w/2,452);x.font=`32px ${SERIF}`;x.fillText('26 tháng Sáu, Bính Ngọ',w/2,510);});
       s.add(panel(E,.42,.59,ca,[1.72,2.0,-2.31],[0,0,.03]));
@@ -5273,18 +5273,17 @@ MAI(normal): I'm there. Mum, it's full of lanterns.
 HANH: It's a lantern shop.
 MAI(normal): Are you at work?
 HANH: I'm at the shop.
-: It's one in the afternoon in Prague. I went round on Wednesday to say goodbye, and the blind was down. *Back soon*, it said. Mum has never in her life shut on a Wednesday.
-: She rang me at the gate instead. She doesn't do airports. She says it's the doors.
+: It's one in the afternoon in Prague. She rang me at the gate as well, to ask if I'd eaten. She doesn't do airports. She says it's the doors.
 MAI(normal): Is there anything you want me to look for? Photos, or...
 HANH: Close it. Give them the key. Don't bring anything back.
 : She said that the last time, too. She was doing up my coat.
 @sfx drumfar
-: Somewhere a drum starts. I hear it in the phone, and then I hear it in the street.
+: Somewhere a drum starts. I hear it in the phone and in the street, one on top of the other.
 MAI(confused): This line's terrible.
 HANH: Mind the third stair. It catches you.
 MAI(sad): Mum, it's the Mid-Autumn Festival. The whole town's out. There are lion dancers, and the moon's...
 HANH: I know what night it is.
-: She always hangs up first. But before she does there's a second when neither of us talks, and I can tell she's listening to the street.
+: She always hangs up first. But before she does there's a second when neither of us talks, and I can tell she's listening to the street behind me.
 @sfx hang
 : The buyer is a coffee chain. They've been very polite. Eight o'clock tomorrow morning, the key in an envelope, and that's that.
 MAI(normal): Right. Counter. Let's see what you left me.
@@ -5347,8 +5346,10 @@ MAI(normal): When was the other time?
 TU(dodge): Oh, long before you. What has she got me down for?
 MAI(normal): A lantern. It says you've paid.
 TU(dodge): Paid? She wrote that? See those lines on the wall, with the years next to them?
-: I'd taken them for somebody's growth chart. The top one is well over my head.
-TU(smile): That's the river. Every few years it comes in to look at the lanterns. In '99 I came through that door in my boat, and there she was on the loft stairs, up to her waist, holding a dozen old lanterns over her head.
+: I'd taken them for somebody's growth chart. The top one is well over my head, and the paint's still bright.
+TU(smile): That's the river. Every few years it comes in to look at the lanterns. The top one's last October.
+: I remember last October. Mum had it on in the shop all day, with the sound off.
+TU(smile): But in '99! I came through that door in my boat, and there she was on the loft stairs, up to her waist, holding a dozen old lanterns over her head.
 TU(jolly): Ugly ones! I said, Lành, let them go, you can make new ones. And she said no. She said, those are ordered.
 MAI(confused): Ordered by who?
 TU(dodge): It'll be in the book. She sent me back in for that as well.
@@ -5509,7 +5510,7 @@ TU: It's a very good boat.
 NHAN: Lành's girl went by just now.
 TU: Did she?
 NHAN: She hadn't got a coat on.
-: He doesn't laugh. He looks across at the far bank for a while, and then he helps her into the boat.
+: He doesn't laugh. He takes the towel off his shoulder and puts it round hers, as if she was the one who was cold, and he helps her into the boat.
 : My mother left here in 1988. I suppose if you've put all your years down in one place, it's easy to pick up the wrong one.
 @else
 : A woman is sitting on the steps with her hands in her lap. He rows past slowly, so that the light falls on her.
@@ -5520,7 +5521,7 @@ TU: It is, isn't it?
 NHAN: Lành's girl went by just now.
 TU: Did she?
 NHAN: She hadn't got a coat on.
-: He doesn't laugh. He looks across at the far bank for a while.
+: He doesn't laugh. He takes the towel off his shoulder and puts it round hers, as if she was the one who was cold.
 : My mother left here in 1988. I suppose if you've put all your years down in one place, it's easy to pick up the wrong one.
 : When he comes to say goodnight he looks tired, and lighter than he did.
 TU: I'll introduce myself again tomorrow.
@@ -5542,6 +5543,7 @@ MAI(normal): One down. That one counts.
 MAI(normal): "What I should have said at the door was, if you go,"
 : And that's where the ruler went.
 : *Dumpling frame.* I look round at the workbench. There's one there that I'd taken for scrap, a fat little pyramid like the rice dumplings in the market. I pick it up. The bamboo is still green. Somebody made this in the summer.
+: I went round to see her on Wednesday. I had something to say. The blind was down. *Back soon*, it said, and I was so relieved that I ran for the tram.
 : I get my phone out. I go down the list as far as *Mum*. I look at it until the screen goes dark.
 : By the door the lantern dips, once, as if something has walked past it. Then it steadies.
 @hide mai
@@ -5674,7 +5676,8 @@ VY(sly): I've got to go. Table four wants chopsticks. Two pairs.
 VY(sly): She's been in every night since Tuesday. She orders two bowls. She eats one, and she puts a plate on top of the other one, and sits there with it till we shut.
 MAI(normal): Is she waiting for somebody?
 VY(soft): That's what I thought. I went to clear it, and Dad nearly took my hand off. He says you don't clear that.
-VY(sly): And don't tell him. About the bus.
+VY(soft): My gran puts one out by our door when the moon's full. For people who haven't got a house to go to.
+VY(sly): Anyway. Don't tell him. About the bus.
 MAI(confused): I've never met him.
 VY(sly): He'll feed you. That's when people tell him things.
 @hide vy
@@ -5770,15 +5773,6 @@ THANH: Vy?
 @scene shop dark
 @clock 21:50
 @amb shop
-: Vy puts her head round the door. Her eyes are red, and she's chewing.
-VY(sly): Dad wants to know if this is real money. Table four left it under the bowl. With enough for ten.
-: It's a coin. There's a man on a horse.
-MAI(smile): That's twenty crowns. It's Czech.
-VY(sly): Is it worth anything?
-MAI(smile): About half a bowl.
-VY(glad): Tourists!
-@hide vy
-: I drop it in the jar with the dead pens. Half of Europe comes here for the festival.
 @music ledger
 @layer 1
 : I write *collected* next to the second name.
@@ -5803,18 +5797,18 @@ MAI(smile): Two.
 HANH: Have you eaten?
 MAI(normal): People keep feeding me. Have you?
 HANH: I had noodles.
-MAI(smile): Any good?
-HANH: Too much for one.
+MAI(smile): Again?
+HANH: Again.
 MAI(normal): Are you still at work?
 HANH: I'm still at the shop.
 : Neither of us says anything. There's a lot of noise on the line. I suppose there's a lot of noise on mine.
 MAI(sad): Mum. What did she say to you? When you left?
-HANH: Go and look at the moon. It's got a ring round it. It'll rain on Sunday.
+HANH: Go and look at the moon. It'll rain on Sunday.
 @sfx hang
 @hide mai
 @scene front night
 @amb street
-: I go to the door and look. It has.
+: I go to the door and look. It's gone soft at the edges, as if somebody had breathed on it. That means rain, if I remember right.
 
 # ch3 | Late Is a Kind of Arriving | 22:40
 @title Chapter Three | Late Is a Kind of Arriving
@@ -5858,10 +5852,17 @@ MAI(moved): Yes. But I don't think it's for her, is it?
 MAI(smile): She left it blank. She did that with all of them. It says, "Ask them. Then listen."
 VERA(stern): That is no way to run a shop.
 MAI(smile): No.
-: She puts her handbag on the counter, and keeps hold of it. That reminds me. I tip out the pen jar.
-MAI(normal): Is this yours? Somebody left it at the noodle stall.
+: She puts her handbag on the counter, and keeps hold of it.
+: Vy puts her head round the door. She looks at the coat, and at me, and at the coat.
+VY(sly): Dad wants to know if this is real money. Table four left it under the bowl. With enough for ten.
+: There's a man on a horse. It's twenty crowns. I hold it out to paní Kovářová. It seems the obvious thing to do.
 VERA(stern): I have eaten nothing in this country but a pineapple.
-: I put the coin back.
+VY(sly): What did she say?
+MAI(smile): It isn't hers.
+VY(sly): Is it worth anything?
+MAI(smile): About half a bowl.
+@hide vy
+: I drop it in the jar with the dead pens.
 VERA(stern): I was on the door. At a hostel, up in the north, for the girls from the cotton mill. They came on contracts, four years at a time. We had forty Vietnamese girls on the second floor. I had the keys and the heating.
 VERA(ashamed): And the post.
 : She says the last part to the handbag.
@@ -5946,13 +5947,13 @@ VERA(touched): And she said, late is still a kind of arriving. In that Czech of 
 @sfx phone
 : It's Mum. The name comes up on the screen, and Věra reads it, and shakes her head at me.
 MAI(normal): Hi, Mum.
-HANH: You're still open.
+HANH: Are you still working?
 MAI(normal): Last customer.
 HANH: What's she wearing?
 MAI(confused): What? A coat.
 HANH: In this heat.
 @sfx sweep
-: Nobody says anything. There's somebody sweeping up at her end. There's somebody sweeping up at mine.
+: Nobody says anything. I can hear somebody sweeping.
 HANH: Give her something hot to drink.
 @sfx hang
 VERA(ashamed): What did she say?
@@ -6295,7 +6296,7 @@ MUM(shaking): I can't find the join.
 @if true tu
 : Somebody coughs. He sounds as if he's been standing there for a while.
 TU(quiet): Good evening. I'm Tư. I have a boat.
-MUM(open): I know who you are, chú Tư. You rowed me to the bus.
+MUM(open): I know who you are, chú Tư. You rowed me to the bus. There was water all over Bạch Đằng.
 : He has to take his hat off and look inside it.
 TU(quiet): She asked me, that night. Did you look back. I said I hadn't noticed.
 MUM(shaking): I was facing the wrong way.
@@ -6436,6 +6437,7 @@ TU(quiet): The whole way.
 @clock 06:10
 @layer 2
 : Table four's right outside our door by now. It keeps moving. Mum's got the order book open next to her bowl.
+: The other bowl's indoors now, at the end of the counter, with its plate on. Nobody's going to clear that one.
 MUM(open): "Tư, the boatman."
 TU(dodge): What?
 MUM(open): I'm supposed to ask you.
@@ -6857,7 +6859,7 @@ const PANEL={
   pause(b){const B=(t,f,c)=>{const x=el('button',c||'ghost',_(t));x.onclick=f;b.appendChild(x);};B('Keep reading',closeP,'main');B('Save',()=>openP('save'));B('Load',()=>openP('load'));B('Settings',()=>openP('set'));B('About and credits',()=>openP('about'));B('Title screen',()=>openP('quit'));},
   quit(b){b.appendChild(el('p','',_('Your place is saved automatically. Continue will bring you back to this line.')));const y=el('button','main',_('Go to the title screen'));y.onclick=()=>{closeAll();toMenu();};const n=el('button','ghost',_('Stay'));n.onclick=closeP;b.append(y,n);},
   about(b){const P=(t,c)=>b.appendChild(el('p',c,t)),H=t=>b.appendChild(el('h3','',t));P(CREDIT.event,'lead');H(_('Author'));P(CREDIT.author);H(_('Tools'));P(CREDIT.ai);P(_('Graphics engine: three.js r188, used under the MIT License. Copyright © 2010-2026 three.js authors.'));P(_('Lighting, particle and sound code grew out of Relaxing 3D Aquarium, an earlier project by the same author.'));H(_('Pictures and sound'));P(_('Everything you see and hear is generated by code inside this file. There are no outside images, recordings or fonts. The instruments are synthesised and only suggest the real ones: đàn tranh, đàn bầu, bamboo flute and festival drum.'));
-    H(_('A note on the story'));P(_('The people and the shop are invented. The lanterns of Hội An, its floods, the proverb and the nineteen-year moon are real. The flooded morning in 1988 is made up. Folding silk lanterns appeared in Hội An around 1990, so the lanterns of 1974 and 1988 in this story are paper ones. Young people from Vietnam did work in the textile mills of northern Bohemia in the 1980s.'));const d=el('details'),s=el('summary','',_('three.js license (MIT)')),t=el('pre','',$('mit').textContent.trim());d.append(s,t);b.appendChild(d);}};
+    H(_('A note on the story'));P(_('The people and the shop are invented. The lanterns of Hội An, its floods, the proverb and the nineteen-year moon are real. The high water of 1988 in this story is an ordinary wet-season flood, and its date is invented. Folding silk lanterns appeared in Hội An around 1990, so the lanterns of 1974 and 1988 in this story are paper ones. Young people from Vietnam did work in the textile mills of northern Bohemia in the 1980s.'));const d=el('details'),s=el('summary','',_('three.js license (MIT)')),t=el('pre','',$('mit').textContent.trim());d.append(s,t);b.appendChild(d);}};
 function slots(b,sv){const A=store.get('auto'),L=store.get('slots')||[];const line=(d,i)=>{const x=el('button','slot');const g=valid(d);x.appendChild(el('i','',i<0?_('Auto'):i+1));const t=el('div');if(g){t.appendChild(el('b','',_(META[d.lab].t||d.lab)+' · '+(d.st.clock||META[d.lab].clock||'')));const q=d.log[d.log.length-1];t.appendChild(el('p','',q?plain(_(q.t)):''));t.appendChild(el('small','',when(d.at)));}else t.appendChild(el('b','em',d?_('Unreadable save'):_('Empty')));x.appendChild(t);x.disabled=!sv&&!g;
       x.onclick=()=>{if(sv){const a=store.get('slots')||[];if(valid(a[i])&&!x.dataset.sure){x.dataset.sure=1;x.classList.add('sure');x.querySelector('b').textContent=_('Overwrite? Click again.');return;}a[i]=snap();for(let k=0;k<6;k++)if(a[k]===undefined)a[k]=null;if(store.set('slots',a)){AU.sfx('save');toast(_('Saved.'));}else toast(_('This browser won\'t let the game save.'));b.textContent='';slots(b,true);}else load(d);};b.appendChild(x);};
   if(!sv)line(A,-1);for(let i=0;i<6;i++)line(L[i],i);if(!store.ok)b.appendChild(el('p','none',_('This browser won\'t let the game save. You can still play to the end.')));}
