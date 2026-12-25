@@ -1,0 +1,157 @@
+# The Last Lantern: Cách chơi
+
+> Trạng thái: **bản nháp chờ duyệt**.
+
+## 1. Vòng chơi
+
+Mỗi chương gồm bốn bước:
+
+1. **Nghe:** khách kể chuyện, người chơi bấm để đọc tiếp và chọn cách đáp lời.
+2. **Làm đèn:** chọn khung, lụa, lời ước dựa trên điều đã nghe.
+3. **Trao đèn:** xem khách nhận đèn.
+4. **Đọc sổ:** một trang sổ của bà hé thêm chuyện gia đình.
+
+Không có đồng hồ đếm ngược, không có điểm số trên màn hình, không có "game over".
+
+## 2. Sơ đồ rẽ nhánh
+
+```mermaid
+flowchart TD
+  P["Mở đầu<br/>học thao tác làm đèn"] --> C1["Chương 1: ông Tư"]
+  C1 --> L1{"Làm đèn 1"}
+  L1 -->|"đúng 2–3 phần"| T1["Đèn thật lòng"]
+  L1 -->|"đúng 0–1 phần"| F1["Đèn đẹp"]
+  T1 --> C2["Chương 2: Vy"]
+  F1 --> C2
+  C2 --> L2{"Làm đèn 2"}
+  L2 -->|"đúng 2–3 phần"| T2["Đèn thật lòng"]
+  L2 -->|"đúng 0–1 phần"| F2["Đèn đẹp"]
+  T2 --> C3["Chương 3: Věra"]
+  F2 --> C3
+  C3 --> L3{"Làm đèn 3"}
+  L3 -->|"đúng 2–3 phần"| T3["Věra tự trao thư"]
+  L3 -->|"đúng 0–1 phần"| F3["Věra để thư lại"]
+  T3 --> K["Cao trào: lá thư và chiếc đèn thứ 39"]
+  F3 --> K
+  K --> Q{"Số đèn thật lòng"}
+  Q -->|"0–1"| E1["Kết 1: Downstream"]
+  Q -->|"2–3"| D{"Đứng trước cửa tiệm"}
+  D -->|"Lock the door."| E2["Kết 2: Carried"]
+  D -->|"Leave it open."| E3["Kết 3: The Door Stays Open"]
+```
+
+## 3. Lắng nghe
+
+Mỗi cuộc trò chuyện có **ba khoảnh khắc lắng nghe**, mỗi khoảnh khắc gắn với một phần của chiếc đèn. Người chơi chọn một trong ba cách đáp:
+
+| Kiểu đáp | Kết quả |
+|---|---|
+| Hỏi đúng chỗ, hoặc im lặng đúng lúc | Khách nói ra manh mối rõ |
+| Đáp lịch sự | Khách chỉ gợi ý mờ |
+| Đổi chủ đề hoặc pha trò | Khách lảng đi, manh mối mờ và có thêm bẫy |
+
+- Chọn cách đáp nào thì **manh mối mờ vẫn luôn xuất hiện**, nên người chơi để ý vẫn có thể làm đúng. Đáp hay chỉ khiến việc đó dễ hơn.
+- **Sổ tay của Mai** tự ghi lại nguyên văn câu khách nói, không ghi đáp án. Mở được bất cứ lúc nào, kể cả khi đang làm đèn.
+- "Im lặng" là một lựa chọn thật, hiển thị là *(Say nothing.)*, và đôi khi là lựa chọn tốt nhất.
+
+## 4. Minigame làm đèn
+
+Chiếc đèn 3D nằm giữa bàn, đổi ngay theo từng lựa chọn. Kéo chuột để xoay.
+
+| Bước | Lựa chọn | Thao tác |
+|---|---|---|
+| **Khung** | Tròn · Củ tỏi · Kim cương · Ông sao | Chọn khung, 12 nan tre bung ra như chiếc ô (riêng ông sao ghép từ các thanh tre) |
+| **Lụa** | Đỏ son · Vàng sợi mì · Xanh nước sông · Hồng sen · Trắng ngà · Chàm | Chọn lụa, kéo ngang để căng quanh khung |
+| **Lời ước** | 4 câu, riêng cho từng khách | Chọn câu, chữ hiện dần trên dải giấy |
+| **Thắp đèn** | Xác nhận hoặc quay lại sửa | Giữ để châm lửa |
+
+**Quy tắc tính** (ẩn với người chơi):
+
+- Mỗi phần đúng được 1 điểm, tối đa 3 điểm mỗi đèn.
+- Từ 2 điểm là **đèn thật lòng**, dưới 2 điểm là **đèn đẹp**.
+- Có 96 cách ghép mỗi đèn (4 × 6 × 4). Chọn bừa thì 12,5% ra đèn thật lòng.
+
+**Phản hồi:** đèn thật lòng có ngọn lửa ấm hơn, nhạc thêm một bè và khách ngừng nói một nhịp. Không hiện chữ "đúng" hay "sai".
+
+**Màu lụa không phải trang trí:** ba màu người chơi chọn sẽ được ghép thành chiếc đèn cuối cùng.
+
+**Không bắt buộc khéo tay:** thao tác kéo và giữ đều thay được bằng một cú bấm hoặc phím Enter.
+
+### Đáp án
+
+| Khách | Khung | Lụa | Lời ước |
+|---|---|---|---|
+| Ông Tư | Củ tỏi | Xanh nước sông | *Pleased to meet you.* |
+| Vy | Ông sao | Vàng sợi mì | *Save me a bowl.* |
+| Věra | Tròn | Đỏ son | *It came late. It came.* |
+
+Ba câu còn lại của mỗi khách:
+
+- Ông Tư: *Remember me.* / *Come home safely.* / *Fifty years of happiness.*
+- Vy: *Wish me luck.* / *I'm sorry.* / *Don't wait for me.*
+- Věra: *Forgive me.* / *Rest in peace.* / *Thank you for everything.*
+
+## 5. Điều khiển
+
+| Việc | Chuột | Bàn phím |
+|---|---|---|
+| Đọc tiếp, hiện hết câu | Bấm vào màn hình | Space, Enter |
+| Chọn câu trả lời | Bấm | 1–4, hoặc mũi tên rồi Enter |
+| Xem lại lời thoại | Lăn chuột lên | L |
+| Sổ tay manh mối | Nút sổ | N |
+| Tự chạy | Nút Auto | A |
+| Tua lời đã đọc | Nút Skip | S (Ctrl để tua tạm) |
+| Lưu nhanh, tải nhanh | Nút | F6, F9 |
+| Ẩn khung thoại để ngắm cảnh | Chuột phải | H |
+| Menu | Nút | Esc |
+
+Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn.
+
+## 6. Lưu và tải
+
+- **Tự lưu** sau mỗi câu thoại, thêm **6 ô lưu tay** có tên cảnh, giờ trong truyện và ngày lưu.
+- Lưu bằng `localStorage` của trình duyệt. Đã thử với file mở bằng `file://` trên Chromium: đóng trình duyệt mở lại vẫn còn. Edge và Firefox sẽ thử ở bước 5.
+- Nếu trình duyệt chặn lưu, game báo rõ và vẫn chơi được đến hết.
+- Mỗi bản lưu có số phiên bản và được kiểm tra trước khi tải. Bản lưu hỏng bị bỏ qua, không làm treo game.
+- Bản lưu ghi mã câu thoại thay vì nội dung chữ, nên đổi ngôn ngữ giữa chừng vẫn đúng chỗ.
+
+**Chơi lại:** sau khi xem một kết, menu mở phần *Chapters* để vào thẳng từng chương, giữ nguyên các đèn đã làm trước đó.
+
+## 7. Ngôn ngữ
+
+- Bản gốc tiếng Anh. Tiếng Séc thêm sau khi chốt kịch bản.
+- Nút đổi ngôn ngữ ở menu chính và menu tạm dừng, đổi ngay không cần tải lại.
+- Lần đầu mở, trình duyệt tiếng Séc hoặc Slovak sẽ được đề nghị bản tiếng Séc.
+- Tên riêng và từ Việt giữ nguyên dấu: Hội An, bà, cao lầu, Tết Trung Thu.
+- Màn About ghi rõ bản tiếng Séc do AI dịch. **Cần nhờ người bản ngữ rà lại trước khi nộp.**
+
+## 8. Tùy chọn
+
+- Tốc độ chữ, tốc độ tự chạy, cỡ chữ (3 mức).
+- Âm lượng nhạc, hiệu ứng, tiếng nền.
+- Chất lượng hình: Thấp, Vừa, Cao (tự chọn theo máy ở lần đầu).
+- Giảm chuyển động: tắt lắc đèn và chuyển cảnh trượt, mặc định theo cài đặt của Windows.
+- Màu lụa luôn kèm tên và họa tiết riêng, người mù màu vẫn chơi được.
+
+## 9. Menu và màn About
+
+**Menu chính:** Continue · New Game · Load · Chapters (sau khi có một kết) · Settings · Language · **About / Credits**
+
+**About / Credits** gồm:
+
+- Tác giả: *[chờ bạn cho tên hiển thị]*
+- Dòng bắt buộc: *"Made for the Ren'Ai competition at Akicon 2027."* (sẽ sửa nếu ban tổ chức trả lời khác)
+- Công cụ: three.js r188 (giấy phép MIT, kèm nguyên văn), Web Audio API
+- Mã nền tảng đồ họa và âm thanh: của tác giả, phát triển từ dự án *Relaxing 3D Aquarium*
+- Hình và nhạc: tạo bằng code trong file, không dùng tài nguyên bên ngoài
+- Khai báo AI: *[chờ bạn chốt; thể lệ bắt buộc ghi rõ tên dịch vụ và mô hình]*
+- Bản tiếng Séc: dịch bằng AI, tên người rà lại nếu có
+
+## 10. Tiêu chí kiểm tra (bước 5)
+
+- Chạy tự động mọi tổ hợp nhánh: 3 đèn × 2 kết quả × lựa chọn cuối. Cả ba kết đều tới được, không có câu thoại mồ côi.
+- Mọi câu có đủ bản tiếng Anh và tiếng Séc.
+- Lưu và tải ở mọi điểm, trong cả hai ngôn ngữ.
+- Mở bằng `file://` khi ngắt mạng: không có yêu cầu mạng nào, không có lỗi trong console.
+- Chơi trọn vẹn chỉ bằng chuột, rồi chỉ bằng bàn phím.
+- Đo thời lượng một lượt chơi: 25–30 phút.
