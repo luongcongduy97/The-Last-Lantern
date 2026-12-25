@@ -4,7 +4,7 @@
 
 ## 1. Phong cách
 
-**Sân khấu đèn giấy.** Bối cảnh 3D có chiều sâu và ánh sáng thật. Nhân vật 2D vẽ kiểu cắt giấy, mảng màu phẳng, viền sáng ấm phía có đèn, như con rối bóng đứng trước đèn lồng.
+**Sân khấu đèn giấy.** Bối cảnh 3D có chiều sâu và ánh sáng thật, người trong cảnh cũng là hình 3D. Chân dung lúc thoại là tranh SVG nhiều lớp: có khối sáng tối, từng lọn tóc, chất vải, viền sáng ấm phía có đèn.
 
 - Nguồn sáng chính luôn là đèn lồng, màu ấm. Trăng và bóng tối màu lạnh.
 - Mỗi cảnh có một điểm sáng để mắt tìm tới, phần còn lại lặng.
@@ -22,14 +22,27 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 **Lấy từ file công nghệ của bạn:** cách bố trí ánh sáng theo tâm trạng (hoàng hôn, trăng) và hòa màu giữa hai trạng thái, chất liệu giấy phát sáng của chiếc đèn Zen, lửa chập chờn, hạt sáng instanced, các mức chất lượng tự chọn theo máy, màn chờ có thanh tiến độ. File gốc viết shader bằng TSL cho WebGPU, nên phần shader được viết lại bằng GLSL.
 
+**Lấy thêm từ file *Relaxing 3D Aquarium* cho phần dựng model:**
+
+| Kỹ thuật | Dùng cho |
+|---|---|
+| Lưới tham số `grid()`, thân nối tiết diện `loft()`, ống theo đường cong `limb()`, tiện tròn `lathe()` | Người, thuyền, gốm, đồ gỗ tiện, mái ngói |
+| Nhiễu làm méo hình và tô màu từng đỉnh `tint()` | Nếp vải, rêu trên ngói, khe sậm, mép bạc màu |
+| Hộp vát cạnh `box()` | Mọi đồ gỗ, đá: mép bắt sáng mà vẫn chỉ 24 đỉnh |
+| Một shader cho mười chất liệu, ghi ở từng đỉnh (`PM`) | Men gốm, kim loại, vải, da, tóc, lá, mây tre, nhựa. Cả đống đồ chỉ tốn một lệnh vẽ |
+| Viền sáng theo góc nhìn, phản chiếu giả | Người, kim loại, men |
+
+Phần làm thêm cho game này: **trường che khuất** `bake()`. Lúc dựng cảnh, mọi khối tĩnh được rải vào một lưới ô rồi làm nhòe, nhờ đó gầm mái, khe kệ, chân cột đều có bóng tiếp xúc. Thêm cảnh mới thì gọi `bake()` sau khi `Kit.done()`.
+
 **Số đo hiện tại:**
 
 | | |
 |---|---|
-| Đóng gói | Một file HTML, 875 KB gồm cả three.js |
-| Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 62 (ven sông, tính cả phản chiếu) |
+| Đóng gói | Một file HTML, 1,31 MB gồm cả three.js và ba thứ tiếng |
+| Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 50 (phố đông người) |
+| Tam giác mỗi khung | 34 nghìn (bàn làm đèn) đến 420 nghìn (phố rạng sáng) |
 | Mở bằng `file://`, ngắt mạng | Chạy, không có yêu cầu mạng nào |
-| Tốc độ | **Chưa đo trên máy Windows thật.** Lần đầu mở, game tự đo và hạ chất lượng nếu máy chậm |
+| Tốc độ | **Chưa đo trên máy Windows thật.** Đo bằng bộ vẽ phần mềm (không có card), mỗi khung nặng hơn bản model cũ khoảng 1,1 đến 2 lần tùy cảnh. Lần đầu mở, game tự đo và hạ chất lượng nếu máy chậm; mức Thấp bỏ luôn ánh bóng |
 
 **Giấy phép:** three.js dùng MIT, được phát hành miễn phí, chỉ cần giữ nguyên dòng bản quyền. Dòng này nằm trong mã và trong màn About.
 
@@ -67,7 +80,7 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 ## 4. Nhân vật
 
-SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung thoại. Viền sáng và bóng của từng lớp giấy do bộ lọc SVG tự tạo. Mỗi người có một hình khối và một màu để nhận ra ngay.
+SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung thoại. Viền sáng và bóng của từng lớp do bộ lọc SVG tự tạo. Mỗi người có một hình khối và một màu để nhận ra ngay. Công cụ vẽ chung: `Fc` (khối mặt), `St` (lọn tóc), `Fo` (nếp vải), `Bt` (cúc), cùng các họa tiết denim, len đan, dạ xương cá, vải khăn.
 
 | Nhân vật | Hình khối | Trang phục, đạo cụ | Màu | Biểu cảm |
 |---|---|---|---|---|
@@ -97,7 +110,11 @@ SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung 
 
 Cả tám cảnh đã xong. Mặt tiền tiệm có thêm bản nửa đêm nhìn từ trên cao (Hạnh ngồi ở bàn số bốn giữa đường, đứng bên kia đường, hoặc không còn ai, tùy số đèn thật lòng), rạng sáng với đèn hồng, sáng sớm với bàn số bốn trước cửa, và buổi sáng đóng cửa. Trong tiệm có điện thoại, số *00 420* và hộp hẹn giờ nhấp nháy đèn xanh; đèn xanh tắt sau nửa đêm.
 
-**Hạnh trong nền:** áo tím mận, khăn hồng, tóc búi. Bà đứng yên trên phố (18:57), ở bờ sông bên kia (19:00) và ngồi ở bàn số bốn (21:20). Đây là manh mối, không được xóa khi chỉnh cảnh. Sau 19:00 tiệm có tông riêng: đèn điện tắt, chỉ còn đèn lồng. Người ở xa (khách qua phố, ông Tư, bà Nhàn, chú Thành) là hình cắt giấy đặt trong cảnh 3D.
+**Hạnh trong nền:** áo tím mận, khăn hồng, tóc búi. Bà đứng yên trên phố (18:57), ở bờ sông bên kia (19:00) và ngồi ở bàn số bốn (21:20). Đây là manh mối, không được xóa khi chỉnh cảnh. Sau 19:00 tiệm có tông riêng: đèn điện tắt, chỉ còn đèn lồng. 
+
+**Người trong cảnh** là hình 3D có khớp (`human()`, danh sách ở `HM`): khách đi bộ, người giơ điện thoại, áo dài, gánh hàng rong, trẻ em rước đèn, và các nhân vật ông Tư, bà Nhàn, chú Thành, Vy, Věra, Hạnh, cô gái ở Praha. Tay chân tự đung đưa khi đi. Đổi dáng tay bằng cách đổi điểm đích của bàn tay (`L`, `R`).
+
+**Chi tiết theo lời kể, đừng bỏ khi chỉnh cảnh:** chậu hoa sứt miệng trước tiệm (chìa khóa nằm dưới), hai tô ở bàn số bốn với một tô úp đĩa, ống tay áo thò ra khỏi ba lô của Vy, đèn ông sao năm cánh dài ngắn khác nhau, Hạnh ngồi ngược trên đò.
 
 **Tranh** (SVG, hiện giữa màn hình): dãy đèn ông sao méo của Vy, Mai tám tuổi bên sông, đôi tay bà gói chiếc đèn vào giấy báo, vòng tròn trên cửa kính ký túc xá, lòng đèn với ba mẩu nến và một bóng đèn, chìa khóa trong lòng bàn tay.
 
@@ -107,7 +124,7 @@ Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, 
 
 ### Đèn lồng
 
-- Thân tạo bằng `LatheGeometry`, 12 nan dọc đúng như đèn Hội An thật. Riêng ông sao dựng từ khung năm cánh.
+- Thân dựng từ đường viền xoay tròn, 12 nan dọc đúng như đèn Hội An thật, lụa căng hơi lõm giữa hai nan. Đầu đèn tiện gỗ nẹp đồng, tua có nút thắt và hạt. Riêng ông sao dựng từ khung năm cánh.
 - Shader lụa: sợi dệt mảnh, sáng ở tâm và sậm ở mép, nan tre hắt bóng tối, lửa chập chờn nhẹ.
 - Bung khung bằng một biến số 0→1, dùng chung cho minigame và cảnh gác xép.
 - Đèn của H. luôn là kiểu **bánh ú**. Chiếc thứ 39 chia ba múi màu theo lựa chọn của người chơi, có đường khâu lộ ra.
