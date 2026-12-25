@@ -4,7 +4,7 @@ A music-only trailer with English on screen, filmed frame by frame from the real
 
 | File | What it is |
 |---|---|
-| `the-last-lantern-trailer.mp4` | the finished video |
+| `the-last-lantern-trailer.mp4` | the finished video, made by `render.mjs` (91 MB, not in git) |
 | `thumbnail.jpg` / `thumbnail.png` | the YouTube thumbnail (1280x720 / 1920x1080), also the first shot |
 | `storyboard.md` | what the viewer sees and hears, and what was left out |
 | `shots.mjs` | the timeline: order, length in beats, transitions, captions |
