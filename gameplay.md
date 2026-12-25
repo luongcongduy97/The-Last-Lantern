@@ -1,6 +1,6 @@
 # The Last Lantern: Cách chơi
 
-> Trạng thái: **đã duyệt**. Toàn bộ game đã có trong `index.html`, trừ bản tiếng Séc và tiếng Việt.
+> Trạng thái: **đã duyệt**. Toàn bộ game đã có trong `index.html`, gồm bản tiếng Anh và tiếng Séc. Chưa có bản tiếng Việt.
 
 ## 1. Vòng chơi
 
@@ -129,12 +129,24 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 
 ## 7. Ngôn ngữ
 
-- Bản gốc tiếng Anh. Tiếng Séc thêm sau khi chốt kịch bản. **Tiếng Việt bổ sung sau tiếng Séc**, bạn tự rà được.
-- Bản dịch là bảng tra theo câu tiếng Anh trong `index.html` (`TR`). Câu nào chưa dịch thì tự hiện tiếng Anh.
-- Nút đổi ngôn ngữ ở menu chính và menu tạm dừng, đổi ngay không cần tải lại. Nút chỉ hiện khi có từ hai ngôn ngữ.
-- Lần đầu mở, trình duyệt tiếng Séc hoặc Slovak sẽ được đề nghị bản tiếng Séc.
+- Bản gốc tiếng Anh. **Đã có bản tiếng Séc đầy đủ.** Tiếng Việt bổ sung sau, bạn tự rà được.
+- Bản dịch là bảng tra theo câu tiếng Anh trong `index.html` (tìm `[TIẾNG SÉC]`). Câu nào chưa dịch thì tự hiện tiếng Anh, nên **sửa câu tiếng Anh thì phải sửa cả khóa trong bảng**.
+- Nút đổi ngôn ngữ **English | Čeština** nằm ở góc trên bên phải của màn hình mở đầu và menu chính, trong menu tạm dừng (Esc) và trong Settings. Đổi ngay, không cần tải lại, giữ nguyên chỗ đang đọc, kể cả khi đang chọn câu, đọc sổ hay làm đèn. Game nhớ lựa chọn cho lần sau.
+- Lần đầu mở, trình duyệt tiếng Séc hoặc Slovak vào thẳng bản tiếng Séc, các ngôn ngữ khác vào bản tiếng Anh.
 - Tên riêng và từ Việt giữ nguyên dấu: Hội An, bà, cao lầu, Tết Trung Thu.
-- Màn About ghi rõ bản tiếng Séc do AI dịch. **Cần nhờ người bản ngữ rà lại trước khi nộp.**
+- Màn About ghi rõ bản tiếng Séc do AI dịch. **Cần nhờ người bản ngữ rà lại trước khi nộp**, rồi sửa hoặc bỏ dòng đó.
+
+**Quy ước của bản tiếng Séc** (sửa bản dịch thì giữ, vì cú lật dựa vào đây):
+
+| Chỗ | Bản Séc | Lý do |
+|---|---|---|
+| *I'm at the shop.* | *Jsem v krámě.* | Tiệm đèn và tiệm may đều gọi là *krám*, nên Hạnh không nói dối câu nào |
+| *Last customer. / What's she wearing?* | *Poslední zákazník. / Co má **ta paní** na sobě?* | Tiếng Séc bỏ đại từ. Không có *ta paní* thì mất manh mối: Mai chưa hề nói khách là nữ |
+| *facing the wrong way* | *obráceně* | Dùng cùng một chữ cho Hạnh trên đò và Vy trên xe |
+| *after / afters* (Vy) | *potom / ta potom* | Giữ trò chơi chữ |
+| *Late is still a kind of arriving.* | *Pozdě je taky přijít.* | Cố ý hơi sai ngữ pháp: đó là thứ tiếng Séc của Hạnh |
+| *if you go, / go warm.* | *když už jdeš, / obleč se teple.* | Câu bị cắt đôi vẫn khít, nửa sau bắt đầu bằng chữ thường |
+| Xưng hô | Mai gọi *vy* với ông Tư và Věra, *ty* với mẹ và Vy. Ông Tư gọi Mai và Hạnh là *ty*, nhưng gọi bà Nhàn là *vy* khi tự giới thiệu. Věra và Hạnh gọi nhau *ty* | |
 
 ## 8. Tùy chọn
 
@@ -156,7 +168,7 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mã nền tảng đồ họa và âm thanh: của tác giả, phát triển từ dự án *Relaxing 3D Aquarium*
 - Hình và nhạc: tạo bằng code trong file, không dùng tài nguyên bên ngoài
 - Khai báo AI: đúng một dòng ghi cả dịch vụ lẫn mô hình, nằm ở `CREDIT.ai` trong `index.html`, hiện ở màn About và màn kết
-- Bản tiếng Séc: dịch bằng AI, tên người rà lại nếu có
+- Bản tiếng Séc: dịch bằng AI, thêm tên người rà lại nếu có
 
 ## 10. Tiêu chí kiểm tra (bước 5)
 
@@ -172,5 +184,11 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mô phỏng 12.288 lượt: đủ 512 tổ hợp kết quả ba chiếc đèn, nhân với lời ước cuối, lựa chọn cuối và cách đáp lời. Câu nào cũng tới được, cả ba kết đúng điều kiện.
 - Chơi trọn bằng giao diện thật 5 lượt, tới cả ba kết: chỉ bằng chuột và chỉ bằng bàn phím, có WebGL2 và không có WebGL2. Không có yêu cầu mạng, không có lỗi console.
 - Kéo ghép trang giấy bằng chuột và bằng phím; lưu nhanh, tải lại trang rồi chơi tiếp; quay lại lựa chọn cuối; từ chối bản lưu của v1.
+
+**Đã chạy cho bản tiếng Séc, trên Chromium:**
+
+- Chơi trọn 5 lượt bằng tiếng Séc, tới cả ba kết. Không câu nào rơi về tiếng Anh, không lỗi console.
+- Đổi ngôn ngữ khi đang đọc, đang chọn câu, ở từng trang sổ, đang đọc thư, đang ghép giấy, đang làm đèn và ở màn kết: chữ đổi ngay, tiến độ giữ nguyên.
+- Lưu bằng tiếng Anh rồi tải bằng tiếng Séc; bản lưu cũ từ trước khi có tiếng Séc vẫn tải được.
 
 **Chưa chạy:** Edge, Firefox, máy Windows thật, và người chơi thật.
