@@ -1,6 +1,6 @@
 # The Last Lantern: Hình ảnh
 
-> Trạng thái: **đã duyệt**. Mở đầu và chương 1 đã có trong `index.html`.
+> Trạng thái: **đã duyệt**. Mở đầu và ba chương đã có trong `index.html`.
 
 ## 1. Phong cách
 
@@ -22,11 +22,11 @@ Chỉ dùng **WebGL2**, theo yêu cầu của bạn.
 
 **Lấy từ file công nghệ của bạn:** cách bố trí ánh sáng theo tâm trạng (hoàng hôn, trăng) và hòa màu giữa hai trạng thái, chất liệu giấy phát sáng của chiếc đèn Zen, lửa chập chờn, hạt sáng instanced, các mức chất lượng tự chọn theo máy, màn chờ có thanh tiến độ. File gốc viết shader bằng TSL cho WebGPU, nên phần shader được viết lại bằng GLSL.
 
-**Số đo hiện tại** (mở đầu và chương 1):
+**Số đo hiện tại** (mở đầu và ba chương):
 
 | | |
 |---|---|
-| Đóng gói | Một file HTML, 728 KB gồm cả three.js |
+| Đóng gói | Một file HTML, 789 KB gồm cả three.js |
 | Lệnh vẽ mỗi khung | 12 (bàn làm đèn) đến 50 (ven sông, tính cả phản chiếu) |
 | Mở bằng `file://`, ngắt mạng | Chạy, không có yêu cầu mạng nào |
 | Tốc độ | **Chưa đo trên máy Windows thật.** Lần đầu mở, game tự đo và hạ chất lượng nếu máy chậm |
@@ -73,8 +73,8 @@ SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung 
 |---|---|---|---|---|
 | **Mai** | Mảnh, tóc buộc vội, nơ đỏ | Áo khoác jean, tạp dề của bà quá khổ | Chàm, nâu đất | Thường, cười, bối rối, buồn, xúc động |
 | **Ông Tư** | Vai rộng, lưng còng, nón lá sau lưng | Áo bà ba bạc màu, khăn vắt vai | Xanh sông | Hồ hởi, lảng tránh, lặng, cười thật, rưng rưng |
-| **Vy** | Góc cạnh, hay nghiêng người | Áo thun quán mì, ba lô căng phồng | Vàng, đỏ | Láu lỉnh, nói dối, vỡ òa, nhẹ nhõm |
-| **Věra** | Khối thẳng như cánh cửa | Áo khoác xám cài kín, túi xách ôm trước ngực | Xám, **lót đỏ** | Nghiêm, ngạc nhiên, xấu hổ, ấm |
+| **Vy** | Hơi nghiêng người, tóc đuôi ngựa cao | Áo thun in tô cao lầu có vết mì, ba lô đỏ thò tay áo | Vàng, đỏ | Láu lỉnh, nói dối, dịu, vỡ òa, cười |
+| **Věra** | Khối thẳng như cánh cửa | Áo khoác xám cài kín, túi xách ôm trước ngực | Xám, **lót đỏ** | Nghiêm, ngạc nhiên, xấu hổ, ấm, rưng rưng |
 | **Hạnh** | Giống Mai, chậm hơn | Khăn len, thước dây trên cổ | Hồng sen trầm | Khép, run, mở |
 | **Bà Lành** | Chỉ là bóng trên giấy dó | Búi tóc, đôi tay chẻ tre | Mực nâu | Không có mặt |
 
@@ -90,10 +90,17 @@ SVG nửa người, cao gần bằng màn hình, phần dưới nằm sau khung 
 | 2 | **Trong tiệm** | Ba chương | Quầy gỗ, đèn treo trần, vạch lụt sơn trên tường, cầu thang lên gác |
 | 3 | **Bàn làm đèn** | Minigame | Cận cảnh, đèn 3D xoay được, ánh sáng đổi theo màu lụa |
 | 4 | **Ven sông Hoài** | Menu, chương 1, kết 1 | Nước phản chiếu, hoa đăng, trăng, thuyền |
-| 5 | **Gác xép** | Cao trào | 38 chiếc đèn gấp trong bóng tối, bung và sáng dần theo năm |
-| 6 | **Cửa sổ Praha** | Kết 2 | Tuyết rơi, khung cửa sổ đầy đèn |
+| 5 | **Quán cao lầu** | Chương 2 | Mái bạt sọc, biển "& VY" sơn thêm bị nghiêng, nồi bốc hơi, ghế nhựa |
+| 6 | **Gác xép** | Cao trào | 38 chiếc đèn gấp trong bóng tối, bung và sáng dần theo năm |
+| 7 | **Cửa sổ Praha** | Kết 2 | Tuyết rơi, khung cửa sổ đầy đèn |
 
-Cảnh 1 đến 4 đã xong. Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, trời. Nhờ vậy file nhẹ và đồng nhất.
+Cảnh 1 đến 5 đã xong. Sau 19:00 tiệm có tông riêng: đèn điện tắt, chỉ còn đèn lồng. Người ở xa (khách qua phố, ông Tư, bà Nhàn, chú Thành) là hình cắt giấy đặt trong cảnh 3D.
+
+**Tranh hồi tưởng** (SVG, hiện giữa màn hình khi nhân vật kể): dãy đèn ông sao méo của Vy, Mai tám tuổi bên sông, vòng tròn trên cửa kính ký túc xá.
+
+**Vật chứng** (HTML và CSS): trang sổ, phong bì máy bay đóng dấu 3.10.1990, trang nhật ký của Věra.
+
+Các cảnh dùng chung một bộ phận: nhà, đèn, bàn gỗ, hạt sáng, trời. Nhờ vậy file nhẹ và đồng nhất.
 
 ### Đèn lồng
 

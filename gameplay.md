@@ -1,6 +1,6 @@
 # The Last Lantern: Cách chơi
 
-> Trạng thái: **đã duyệt**. Mở đầu và chương 1 đã có trong `index.html`.
+> Trạng thái: **đã duyệt**. Mở đầu và ba chương đã có trong `index.html`.
 
 ## 1. Vòng chơi
 
@@ -117,7 +117,7 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Mỗi bản lưu có số phiên bản và được kiểm tra trước khi tải. Bản lưu hỏng bị bỏ qua, không làm treo game.
 - Bản lưu ghi mã câu thoại thay vì nội dung chữ, nên đổi ngôn ngữ giữa chừng vẫn đúng chỗ.
 
-**Chơi lại (làm ở bước 4):** sau khi xem một kết, menu mở phần *Chapters* để vào thẳng từng chương, giữ nguyên các đèn đã làm trước đó.
+**Chơi lại:** menu chính có phần *Chapters*, mở dần theo chương đã tới. Vào lại chương nào thì giữ nguyên các đèn đã làm trước chương đó.
 
 ## 7. Ngôn ngữ
 
@@ -159,4 +159,4 @@ Tua chỉ chạy qua những câu đã đọc, và luôn dừng ở lựa chọn
 - Chơi trọn vẹn chỉ bằng chuột, rồi chỉ bằng bàn phím.
 - Đo thời lượng một lượt chơi: 25–30 phút.
 
-**Đã chạy cho mở đầu và chương 1:** 432 đường đi, câu nào cũng tới được; chơi trọn chỉ bằng chuột và chỉ bằng bàn phím; lưu, tải, tua, từ chối bản lưu hỏng; chơi trọn khi máy không có WebGL2; không có yêu cầu mạng, không có lỗi console. Tất cả trên Chromium.
+**Đã chạy cho mở đầu và ba chương:** đủ 512 tổ hợp kết quả ba chiếc đèn, câu nào cũng tới được; chơi trọn chỉ bằng chuột và chỉ bằng bàn phím; vào lại chương cũ; lưu, tải, tua, từ chối bản lưu hỏng; chơi trọn khi máy không có WebGL2; không có yêu cầu mạng, không có lỗi console. Tất cả trên Chromium.

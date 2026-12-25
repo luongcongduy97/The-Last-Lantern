@@ -1,6 +1,6 @@
 # The Last Lantern: Nhạc và âm thanh
 
-> Trạng thái: **đã duyệt**. Đã có trong `index.html`: *Lành*, *Closing Time*, *The Boatman*, *Bamboo and Silk*, *Not Collected*, ba tiếng nền (phố, tiệm, sông) và các hiệu ứng của chương 1. Toàn bộ âm thanh tạo bằng Web Audio trong `index.html`, không dùng file thu sẵn. Giai điệu đều viết mới.
+> Trạng thái: **đã duyệt**. Đã có trong `index.html`: *Lành*, *Closing Time*, *The Boatman*, *Afters*, *Red Lining*, *Bamboo and Silk*, *Not Collected*, năm tiếng nền và các hiệu ứng của ba chương. Còn *The Rest of the Sentence* và nhạc ba kết. Toàn bộ âm thanh tạo bằng Web Audio trong `index.html`, không dùng file thu sẵn. Giai điệu đều viết mới.
 
 ## 1. Ý tưởng chính: một câu nhạc chưa hết
 
@@ -54,6 +54,8 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 | Phố hội | Rì rầm đám đông (nhiễu nâu lọc 300–900 Hz, dao động chậm), trống lân xa, chuông xe đạp thưa |
 | Ven sông | Nước vỗ (nhiễu nâu, lọc 260 Hz, lên xuống chậm), mái chèo, dế |
 | Trong tiệm | Phố nghe qua vách (lọc thấp 500 Hz), quạt trần, gỗ cọt kẹt thưa |
+| Quán cao lầu | Nồi nước sôi, tiếng khách, trống xa |
+| Phố khuya | Gần như im, dế thưa |
 | Gác xép | Gần như im, tiếng mưa bụi trên ngói |
 | Praha mùa đông (kết 2) | Gió khẽ, tàu điện xa |
 
@@ -71,6 +73,8 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 | Châm đèn | Diêm quẹt, lửa bén, một nốt chuông trầm |
 | Đèn thật lòng | Hợp âm chuông ba nốt, ngân dài |
 | Đèn trước cửa tắt | Tắt mọi tiếng nền trong 1,5 giây |
+| Chú Thành tắt bếp, chạy theo Vy | Bếp ga tắt; dép nhựa đập trên đá, nhỏ dần |
+| Cuối chương 3 | Ván gác xép kêu |
 | Lưu xong | Con dấu đóng xuống giấy |
 
 ## 6. Kỹ thuật
@@ -89,4 +93,4 @@ Mỗi bài là vòng lặp 16–32 ô nhịp. Chuyển cảnh bằng cách mờ 
 - Vang bằng `ConvolverNode`, dùng một xung tự sinh dài 2,2 giây.
 - Ba bus riêng cho nhạc, hiệu ứng, tiếng nền, nối với ba thanh âm lượng.
 
-**Giới hạn:** đỉnh không vượt −1 dBFS. Khi có lời thoại, nhạc giảm 3 dB. Đã đo: năm bản nhạc có đỉnh từ −10 đến −7 dB và độ lớn đều nhau (RMS −23 đến −20 dB).
+**Giới hạn:** đỉnh không vượt −1 dBFS. Khi có lời thoại, nhạc giảm 3 dB. Đã đo: bảy bản nhạc có đỉnh từ −10 đến −6 dB và độ lớn đều nhau (RMS −23 đến −20 dB).

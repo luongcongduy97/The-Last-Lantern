@@ -1,6 +1,6 @@
 # The Last Lantern: Cốt truyện
 
-> Trạng thái: **đã duyệt**. Mở đầu và chương 1 đã có trong `index.html`. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
+> Trạng thái: **đã duyệt**. Mở đầu và ba chương đã có trong `index.html`. Còn cao trào và ba kết thúc. Lời thoại mẫu viết bằng tiếng Anh vì đó là bản gốc của game.
 
 ## 1. Tóm tắt
 
@@ -56,7 +56,7 @@ Nhân vật phụ chỉ có bóng hoặc giọng: bà Nhàn, chú Thành (cha c�
 
 ## 4. Dàn ý
 
-Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn. Mở đầu và chương 1 hiện dài 1.760–1.900 từ tùy nhánh.
+Độ dài mục tiêu cho một lượt chơi: khoảng 5.500 từ tiếng Anh, 25–30 phút tính cả ba lần làm đèn. Mở đầu và ba chương hiện dài 4.000–4.560 từ tùy nhánh.
 
 ### Mở đầu: "Closing Time" (17:45, khoảng 600 từ)
 
@@ -104,10 +104,11 @@ Phố cổ đã tắt điện từ bảy giờ, chỉ còn đèn lồng. Vy ghé
 | Lụa | **Vàng sợi mì** (noodle gold) | "Cả tuổi thơ của em màu đó", nói xong thì nghẹn | Đỏ: "cho may" |
 | Lời ước | ***"Save me a bowl."*** | Mỗi lần cô về muộn, cha để phần một tô, úp đĩa lên, không nói gì | *"Wish me luck."* |
 
+- **"Đã trả" nghĩa là gì:** mùa hè bà ốm, tối nào Vy cũng mang sang một tô và bảo là "dư ra". Cô cũng kể bà cứ leo lên gác làm nốt thứ gì đó, không cho ai cầm đèn theo.
 - **Đèn thật lòng:** Vy nói với cha ngay tối đó. Ông im một lúc rồi hỏi: *"What time is the bus?"* và đi gói mì.
-- **Đèn đẹp:** Vy treo đèn ở quán, kẹp tờ vé bên dưới. Cha cô thấy và gọi. Mai nghe tiếng dép ông chạy qua cửa tiệm.
+- **Đèn đẹp:** Vy treo đèn ở quán, kẹp tờ vé bên dưới. Cha cô thấy và gọi. Mai nghe tiếng dép ông chạy qua cửa tiệm. Lúc quay lại, ông đeo chiếc ba lô của con và hỏi con ăn gì chưa.
 - **Trang sổ:** *"The noodle girl has H.'s jaw when she lies. I told H., if you go, then stay gone. I have had thirty-eight years to find the rest of that sentence."*
-- Mai nhớ lại năm 2007: bà hỏi *"Does your mother ever speak of here?"*, và cô đã trả lời *"She says the door is shut."*
+- Mai nhớ lại năm 2007: bà hỏi *"Does your mother ever speak of here?"*, và cô đã trả lời *"She says the door is shut."* Mai nhìn ra: cửa tiệm mở suốt đêm nay, cô chưa từng nghĩ tới việc đóng nó.
 
 *Văn hóa: cao lầu, sợi mì ngâm nước tro, đèn ông sao, múa lân.*
 
@@ -115,7 +116,7 @@ Phố cổ đã tắt điện từ bảy giờ, chỉ còn đèn lồng. Vy ghé
 
 Phố vắng dần. Một phụ nữ châu Âu đứng rất lâu dưới chiếc đèn trước cửa. Mai nghe giọng và trả lời bằng tiếng Séc. Věra xin một chiếc đèn trắng vì trắng là màu lịch sự. Mai phải giải thích rằng ở đây trắng là màu tang.
 
-Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòng tròn lên cửa kính bếp đầy hơi nước và nói ở nhà ai cũng đang nhìn cùng một thứ. Cô gái ấy từng may lớp lót đỏ vào chiếc áo khoác xám của Věra: *"So something is warm where the supervisor can't see."* Mai nhận ra người đang được kể là mẹ mình.
+Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòng tròn lên cửa kính bếp đầy hơi nước và nói ở nhà ai cũng đang nhìn cùng một thứ. Cô gái ấy từng may lớp lót đỏ vào chiếc áo khoác xám của Věra: *"So something is warm where the supervisor can't see."* Ở ký túc xá cô gái được đặt tên Séc là Hana. Věra tập nói tên thật của cô, *Hạnh*, và Mai nhận ra người đang được kể là mẹ mình.
 
 | | Đáp án | Manh mối | Bẫy |
 |---|---|---|---|
@@ -123,8 +124,9 @@ Věra kể về một cô thợ dệt trẻ, mùa thu nào cũng vẽ một vòn
 | Lụa | **Đỏ son** (vermilion) | Lớp lót đỏ bên trong áo khoác | Trắng: màu tang |
 | Lời ước | ***"It came late. It came."*** | Věra từng mang bánh sinh nhật muộn hai tuần, Hạnh cười: "Muộn cũng là một cách đến" | *"Forgive me."* |
 
+- **Bà Lành đã biết:** mùa xuân Věra viết cho địa chỉ người gửi, chín ngày sau có trả lời: *"Bring it when the moon is full. And order something."*
 - **Đèn thật lòng:** Věra tự lấy lá thư ra, tự kể, và ở lại phụ Mai.
-- **Đèn đẹp:** Věra về trước. Trên ghế còn lá thư và mẩu giấy: *"I was a coward for thirty-six years. Please be quicker."*
+- **Đèn đẹp:** Věra chỉ hỏi *"Is she warm enough?"* rồi về trước. Trên ghế còn lá thư và mẩu giấy: *"I was a coward for thirty-six years. Please be quicker."*
 - **Trang sổ cuối:** *"The letter never reached her. Two stubborn women, each waiting for the other to speak. I could telephone. But I said it to her face, so I will unsay it to her face. When the moon is full, I will ask her to come."*
 
 *Văn hóa: màu trắng trong tang lễ, lao động Việt ở Tiệp Khắc, chu kỳ 19 năm của trăng.*
@@ -200,4 +202,5 @@ Trong mỗi kết, những vị khách đã nhận đèn thật lòng xuất hi�
 - Giờ phố cổ tắt điện đêm Trung Thu. Truyện để 19:00 theo một trang du lịch, chưa có nguồn chính thức.
 - Các năm lũ sơn trên tường tiệm: 1964, 1999, 2009, 2013, 2017, 2020. Mực nước cao thấp là minh họa.
 - Tuyến xe Hội An đi Sài Gòn lúc 5:40 là chi tiết hư cấu.
+- Tục đặt tên Séc cho lao động Việt Nam, và việc nhà máy báo nghỉ trước hai tuần.
 - Nhà máy dệt để không tên, chỉ nói "northern Bohemia". Nhờ người Séc xem giọng của Věra và việc lao động nước ngoài bị cho nghỉ sớm khoảng năm 1990.
