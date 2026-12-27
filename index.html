@@ -7751,7 +7751,7 @@ const store={ok:true,get(k){try{return JSON.parse(localStorage.getItem('tll_'+k)
 // Thêm ngôn ngữ: khai báo ở LANGS, rồi điền bảng TR[mã] = {'câu tiếng Anh':'bản dịch'} như [TIẾNG SÉC] ngay dưới. Thiếu câu nào thì tự dùng tiếng Anh.
 const LANGS={en:'English',cs:'Čeština',vi:'Tiếng Việt'},TR={};let LANG='en';const _=s=>(TR[LANG]&&TR[LANG][s])||s;
 const lineOf=(who,s)=>(TR[LANG]&&TR[LANG][who+'|'+s])||_(s);   // lời thoại: ưu tiên bản dịch riêng của người nói
-/* ===== [TIẾNG SÉC] Bảng dịch theo câu tiếng Anh, xếp theo thứ tự truyện. Quy ước dịch nằm ở mục 7 của gameplay.md.
+/* ===== [TIẾNG SÉC] Bảng dịch theo câu tiếng Anh, xếp theo thứ tự truyện. Quy ước dịch nằm ở mục 2.7 của design.md.
    Khóa phải giống hệt câu gốc: sửa câu tiếng Anh thì sửa cả khóa. Khóa 'HANH|câu' chỉ dùng khi đúng nhân vật đó nói. ===== */
 TR.cs={
   // Mở đầu
@@ -8838,7 +8838,7 @@ TR.cs={
 // Tiếng Séc không để giới từ một chữ cái, hoặc con số, đứng lẻ ở cuối dòng: nối vào từ sau bằng dấu cách không ngắt
 for(const k in TR.cs)TR.cs[k]=TR.cs[k].replace(/(^|[^\p{L}\d])([kvszouai]|\d+\.?) (?=\S)/giu,'$1$2\u00a0').replace(/(\u00a0[kvszouai]) (?=\S)/giu,'$1\u00a0');
 
-/* ===== [TIẾNG VIỆT] Bảng dịch theo câu tiếng Anh, cùng cách làm với [TIẾNG SÉC]. Quy ước xưng hô nằm ở mục 7 của gameplay.md. ===== */
+/* ===== [TIẾNG VIỆT] Bảng dịch theo câu tiếng Anh, cùng cách làm với [TIẾNG SÉC]. Quy ước xưng hô nằm ở mục 2.7 của design.md. ===== */
 TR.vi={
   // Mở đầu
   "Closing Time":"Giờ đóng cửa",
